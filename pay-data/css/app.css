@@ -104,3 +104,41 @@ body.pdr-standalone{margin:0;background:var(--pdr-bg);color:var(--pdr-ink);font:
 .pdr-app a.btn-mail{color:#fff}
 @media (max-width:960px){.pdr-app .price-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:560px){.pdr-app .price-grid{grid-template-columns:1fr}}
+
+/* ---- Storefront, pricing, license unlock (Dec 2026 staging) ---- */
+.pdr-app .top-links{display:flex;gap:16px;margin-left:auto;margin-right:18px;font-size:14px}
+.pdr-app .top-links a{color:var(--pdr-brand);text-decoration:none;font-weight:600}
+.pdr-app .top-links a:hover{text-decoration:underline}
+.pdr-app .pdr-hero{padding-top:26px}
+.pdr-app .hero-kicker{margin:0 0 6px;font-size:13px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--pdr-brand)}
+.pdr-app h1.hero-title{margin:0 0 8px;font-size:2.1rem;line-height:1.15;letter-spacing:-.02em;color:#0f172a;max-width:980px}
+.pdr-app .hero-sub{font-size:19px!important;max-width:900px}
+.pdr-app .hero-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:14px 0 10px}
+.pdr-app button.hero-btn{font-size:16px;padding:11px 20px;font-weight:650}
+.pdr-app .hero-link{color:var(--pdr-brand);font-weight:600}
+.pdr-app .store{padding:4px 28px 8px;max-width:1400px;display:grid;grid-template-columns:minmax(0,2fr) minmax(280px,1fr);gap:16px;align-items:start}
+.pdr-app .store .pricing-early{margin:0;max-width:none}
+.pdr-app .price-grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.pdr-app .price-card.featured{border-color:#0f6b5c;box-shadow:0 0 0 1px #0f6b5c inset;background:#f3faf8}
+.pdr-app .plan-tag{margin:0 0 6px!important;font-size:12px!important;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#0f6b5c!important}
+.pdr-app .price-card p.price-amt s{color:#64748b;margin-left:8px;font-size:18px}
+.pdr-app ul.plan-list{margin:6px 0 12px;padding-left:18px;font-size:13.5px;color:#334155}
+.pdr-app ul.plan-list li{margin:3px 0;color:#334155}
+.pdr-app a.buy-btn{display:inline-block;background:var(--pdr-brand);color:#fff;text-decoration:none;padding:10px 16px;border-radius:8px;font-weight:650;font-size:15px}
+.pdr-app a.buy-btn[data-placeholder="true"]{cursor:default}
+.pdr-app .price-card p.buy-note{margin:6px 0 0;font-size:12.5px;color:#64748b}
+.pdr-app .license-box{background:#fff;border:1px solid var(--pdr-line);border-radius:12px;padding:16px 18px}
+.pdr-app .license-box h3{margin:0 0 6px}
+.pdr-app .license-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.pdr-app .license-row textarea{flex:1 1 100%;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;resize:vertical}
+.pdr-app .license-status{margin:10px 0 0;font-size:13.5px;padding:8px 10px;border-radius:8px;background:#f8fafc;border:1px solid var(--pdr-line)}
+.pdr-app .license-status.ok{background:#ecfdf3;border-color:#abefc6;color:#067647;font-weight:600}
+.pdr-app .license-status.bad{background:#fef3f2;border-color:#fecdca;color:#b42318;font-weight:600}
+.pdr-app .license-status.warn{background:#fffaeb;border-color:#fedf89;color:#b54708}
+.pdr-app .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.pdr-app .gate-box{background:#f8fafc;border:1px dashed #98a2b3;border-radius:10px;padding:10px 14px;margin:10px 0;font-size:14px}
+.pdr-app .gate-box a{color:var(--pdr-brand);font-weight:600}
+.pdr-app button.locked{background:#e4e7ec;color:#475569;border:1px solid #cbd5e1}
+.pdr-app button.secondary.locked{background:#f1f5f9;color:#475569;border:1px solid #cbd5e1}
+@media (max-width:900px){.pdr-app .store{grid-template-columns:1fr}.pdr-app .price-grid.two{grid-template-columns:1fr} }
+@media (max-width:640px){.pdr-app h1.hero-title{font-size:1.6rem}.pdr-app .top{flex-wrap:wrap;gap:8px}.pdr-app .top-links{margin-left:0;width:100%;flex-wrap:wrap}.pdr-app .pdr-hero,.pdr-app .store,.pdr-app main,.pdr-app .intro-panel{padding-left:16px;padding-right:16px}}

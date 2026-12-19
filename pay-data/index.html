@@ -120,57 +120,81 @@
   </defs></svg>
 
   <div class="pdr-app" id="main">
-    <header class="top">
-      <div class="brand">Steadfeed <span>Pay Data Report Builder</span></div>
-      <div class="badge-free">Free · browser-only</div>
-    </header>
-<section class="intro-panel" id="intro">
-  <p class="lede">Prep California’s May 12, 2027 pay-data report and a first look at EU Article 9 indicators — in your browser, with no payroll leaving your computer.</p>
+<header class="top">
+  <div class="brand">Steadfeed <span>Pay Data Report Builder</span></div>
+  <nav class="top-links"><a href="soc-lookup/">Free SOC code lookup</a> <a href="#pricing">Pricing</a> <a href="#licenseBox">Have a license key?</a></nav>
+  <div class="badge-free" id="tierBadge">Free · browser-only</div>
+</header>
+
+<div class="privacy-bar" id="privacyBar">
+  <strong>Your payroll never leaves your browser — 100% client-side calculation.</strong> Files are read and calculated on your device. Nothing is uploaded, stored on a server or sent anywhere. Closing or refreshing the tab clears your payroll; only a license key you unlock is remembered, in this browser. Zero network requests during payroll processing.
+</div>
+
+<div class="disclaimer" id="disclaimerTop">
+  <strong>Analysis and formatting aid, not legal advice; you upload to CRD yourself.</strong> This tool does not file with CRD or any EU authority, and it does not yet build the labor-contractor employee report. Check results against official guidance and your counsel before you file or publish.
+</div>
+
+<section class="intro-panel pdr-hero" id="intro">
+  <p class="hero-kicker">Early-bird advance orders open · Reporting Year 2026</p>
+  <h1 class="hero-title">California SB 464 now requires 23 SOC groups by May 12, 2027.</h1>
+  <p class="lede hero-sub">Drop your payroll sheet — or click Try Demo Data — in 30 seconds. <strong>Your file never leaves your browser.</strong></p>
+  <div class="hero-actions">
+    <button type="button" id="btnHeroDemo" class="hero-btn">Try Demo Data</button>
+    <button type="button" id="btnHeroDrop" class="hero-btn secondary">Drop your payroll sheet</button>
+    <a class="hero-link" href="#pricing">See early-bird pricing</a>
+  </div>
   <ul class="intro-points">
-    <li>Map job titles to the 23 preliminary California job categories (human confirmation and an audit log).</li>
-    <li>Preview the 22-column preliminary payroll layout. <strong>Preliminary planning format — do not file with CRD; official RY2026 filing template scheduled for Feb 2027.</strong></li>
-    <li>View EU Pay Transparency Directive Article 9 indicators, including the 5% flag. First reports are due June 7, 2027.</li>
+    <li>Free: readiness check, pay-gap headlines, SOC mapping preview and data validation.</li>
+    <li>Paid pass: full California preliminary 23-category workbook (CSV/Excel) and a defensible SOC mapping audit trail. <strong>Preliminary planning format — do not file with CRD; official RY2026 filing template scheduled for Feb 2027.</strong> Early-bird buyers get the official CRD upload file free when California releases it.</li>
+    <li>Bundle: everything above plus the EU Pay Transparency Directive Article 9 export and printable report. First EU reports are due June 7, 2027.</li>
   </ul>
+</section>
+
+<section class="store" id="pricing">
   <div class="pricing-early" id="early-access">
-    <div class="price-free">
-      <p class="price-kicker">Free right now</p>
-      <p>Browser-only readiness check, preliminary 23-category job-title mapper, and EU Article 9 preview. No payroll ever leaves your computer.</p>
-    </div>
     <div class="price-plans">
-      <p class="price-kicker">Launching with the official February 2027 CRD template</p>
-      <p class="no-pay-note">No payment today. These passes open when California publishes the official filing template.</p>
-      <div class="price-grid">
-        <article class="price-card">
-          <h3>California 2027 Filing Pass</h3>
-          <p class="price-amt"><b>$149</b> <span>one-time</span></p>
-          <p>Official CRD-ready export, methodology PDF, and unlimited re-runs for Reporting Year 2026.</p>
+      <p class="price-kicker">Early-bird advance order pricing</p>
+      <p class="no-pay-note">Lock in the early-bird price now. Prices shown in US dollars. Company buyers in the EU can add their VAT ID at checkout.</p>
+      <div class="price-grid two">
+        <article class="price-card" id="planCa">
+          <h3>California Pay Data Pass (SB 464)</h3>
+          <p class="price-amt"><b>$149</b> <span>early bird</span> <s>$179</s> <span>regular</span></p>
+          <ul class="plan-list">
+            <li>Map job titles to the 23 SOC job categories and export the preliminary workbook (CSV/Excel)</li>
+            <li>Defensible SOC mapping audit trail (JSON + printable record)</li>
+            <li>Free upgrade to the official RY2026 CRD upload file when California releases it (Feb 2027)</li>
+            <li>Unlimited re-runs for Reporting Year 2026</li>
+          </ul>
+          <a class="buy-btn" id="buyCa" data-plan="ca" href="#pricing">Buy California Pass — $149</a>
+          <p class="buy-note" id="buyCaNote"></p>
         </article>
-        <article class="price-card">
-          <h3>EU Article 9 Pass</h3>
-          <p class="price-amt"><b>$99</b> <span>one-time</span></p>
-          <p>Full EU Directive Article 9 report package and re-runs.</p>
-        </article>
-        <article class="price-card">
-          <h3>CA + EU Bundle</h3>
-          <p class="price-amt"><b>$199</b> <span>one-time</span></p>
-          <p>Both reports from one upload.</p>
-        </article>
-        <article class="price-card">
-          <h3>Advisor Plan</h3>
-          <p class="price-amt"><b>$399</b> <span>/ year</span></p>
-          <p>Up to 10 employers — for fractional HR consultants, PEOs, and payroll/HR advisory firms.</p>
+        <article class="price-card featured" id="planBundle">
+          <p class="plan-tag">California + EU</p>
+          <h3>California + EU Bundle Pass (SB 464 + EU Article 9)</h3>
+          <p class="price-amt"><b>$199</b> <span>early bird</span> <s>$229</s> <span>regular</span></p>
+          <ul class="plan-list">
+            <li>Everything in the California Pass</li>
+            <li>Full EU Article 9 gender pay gap export: mean/median, variable pay, quartiles, 5% category flags</li>
+            <li>Printable EU report</li>
+          </ul>
+          <a class="buy-btn" id="buyBundle" data-plan="bundle" href="#pricing">Buy CA + EU Bundle — $199</a>
+          <p class="buy-note" id="buyBundleNote"></p>
         </article>
       </div>
+      <p class="muted small">One-time passes, billed in USD by Steadfeed through Stripe. Early-bird pricing runs through the February 2027 official CRD template release; after that, $179 and $229. Your license key arrives by email from hello@getsteadfeed.com right after purchase.</p>
     </div>
-    <div class="notify-box" id="notifyIntro">
-      <h3>Join early access — no payment today</h3>
-      <p>Raise your hand and we’ll email you when the official 2027 filing export opens. We reply within one business day. Emailing us does not send your payroll — everything you load here stays in this browser.</p>
-      <p class="notify-actions">
-        <a class="btn-mail" href="mailto:hello@getsteadfeed.com?subject=Pay%20Data%202027%20early%20access&amp;body=I'd%20like%20to%20join%20early%20access%20for%20the%20Steadfeed%20Pay%20Data%202027%20filing%20passes.%20No%20payment%20today.%20Please%20email%20me%20when%20the%20official%20exports%20open.">Join early access — no payment today</a>
-        <button type="button" class="secondary copy-hello">Copy address</button>
-        <span class="hello-addr">hello@getsteadfeed.com</span>
-      </p>
+  </div>
+
+  <div class="license-box" id="licenseBox">
+    <h3>Have a license key?</h3>
+    <p class="muted small">Paste the key from your receipt email. It is checked inside this browser and saved only in this browser.</p>
+    <div class="license-row">
+      <label class="sr-only" for="licenseInput">License key</label>
+      <textarea id="licenseInput" rows="2" spellcheck="false" autocomplete="off" placeholder="SFPD1.…"></textarea>
+      <button type="button" id="btnUnlock">Unlock</button>
+      <button type="button" id="btnClearLicense" class="secondary">Clear</button>
     </div>
+    <p id="licenseStatus" class="license-status" role="status" aria-live="polite">Free mode: readiness check, SOC preview and validation. Exports unlock with a license key.</p>
   </div>
 </section>
 
@@ -193,7 +217,7 @@
     <label class="file">Employee file (.csv, .xlsx)<input type="file" id="fileEmployees" accept=".csv,.xlsx,.xls"></label>
     <label class="file">Establishments file (optional .csv)<input type="file" id="fileEsts" accept=".csv,.xlsx"></label>
   </div>
-  <p><button id="btnDemo" class="secondary">Load synthetic demo data</button> <span class="muted">(fictional company, made-up people)</span></p>
+  <p><button id="btnDemo" class="secondary">Try Demo Data</button> <span class="muted">(fictional company, made-up people)</span></p>
   <p class="muted">Establishment file columns: establishment_id, name, address1, address2, city, state, zip, naics, activity, filed_last_year, hq. You can also type these in at step 5.</p>
   <div id="loadStatus" class="status"></div>
 </section>
@@ -219,10 +243,13 @@
     <button id="btnConfirmHigh">Confirm all suggestions ≥ 85% confidence</button>
     <label class="file small">Import a saved mapping record (.csv)<input type="file" id="fileMapping" accept=".csv"></label>
     <button id="btnExportMapping">Export mapping record (.csv)</button>
+    <button id="btnAuditJson" class="secondary">SOC audit trail (.json)</button>
+    <button id="btnAuditPrint" class="secondary">Print SOC audit trail / PDF</button>
     <input id="socFilter" placeholder="Filter titles…">
     <select id="socStatusFilter"><option value="">All</option><option value="pending">Needs review</option><option value="confirmed">Confirmed</option><option value="overridden">Changed by you</option></select>
   </div>
   <div id="socSummary" class="status"></div>
+  <div id="socGate" class="gate"></div>
   <div class="table-wrap"><table id="socTable" class="data"></table></div>
 </section>
 
@@ -252,6 +279,7 @@
     <button id="btnCaXlsx">Download preliminary planning preview (Excel)</button>
   </div>
   <div class="table-wrap"><table id="caTable" class="data small"></table></div>
+  <div id="caGate" class="gate"></div>
   <div id="caLock"></div>
 </section>
 
@@ -274,6 +302,7 @@
     <button id="btnEuCsv">Download Article 9 indicators (.csv)</button>
     <button id="btnEuPrint">Print / save as PDF</button>
   </div>
+  <div id="euGate" class="gate"></div>
 </section>
 
 <section id="step-method" class="step">
@@ -284,36 +313,20 @@
 </section>
 </main>
 
-    <section class="faq" id="faq">
-      <h2>Questions</h2>
-      <details>
-        <summary>What is the California SB 464 pay data report 2027?</summary>
-        <p>Starting with Reporting Year 2026, due May 12, 2027, California SB 464 requires covered employers to classify employees into 23 SOC-based job categories instead of the 10 EEO-1 categories. Official CRD filing templates are scheduled for February 2027. CRD published preliminary planning templates on November 16, 2026; they should not be filed.</p>
-      </details>
-      <details>
-        <summary>What are the 23 SOC job categories?</summary>
-        <p>CRD’s November 16, 2026 preliminary Job Category Mapping Table uses <code>11-1010</code> for chief executives, <code>11-M000</code> for other management occupations, then <code>13-0000</code> through <code>53-0000</code> for the remaining groups. Military (SOC 55) is not a reporting category.</p>
-      </details>
-      <details>
-        <summary>Is this a browser-only pay data tool?</summary>
-        <p>Yes. Everything runs in your browser. Payroll never leaves your computer. Nothing is uploaded or stored on a server. This page uses no cookies and no analytics. It is an analysis aid, not legal advice, and it does not file with CRD or any EU authority. There is no labor-contractor report in this version.</p>
-      </details>
-      <details>
-        <summary>What does the EU gender pay gap Article 9 calculator include?</summary>
-        <p>From the same payroll file, it computes EU Pay Transparency Directive Article 9 indicators: mean and median gaps, variable-pay gaps, quartile bands, and the 5% flag by worker category. First reports are due June 7, 2027 (yearly for 250+ workers; every three years for 150–249). This is a preview and does not file with any EU authority.</p>
-      </details>
-    </section>
+<footer class="app-footer">
+  <p><strong>Analysis and formatting aid, not legal advice; you upload to CRD yourself.</strong> Steadfeed isn’t a law firm and doesn’t file with CRD or any EU authority. There is no labor-contractor report in this version. You would upload any future official file to the CRD portal yourself.</p>
+  <p class="muted">Job title suggestions use the O*NET 30.0 Database by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), under CC BY 4.0, modified by Steadfeed. O*NET® is a trademark of USDOL/ETA. Spreadsheet reading and writing uses SheetJS Community Edition (Apache 2.0). Preliminary job categories and the 22-column payroll layout follow California CRD materials published Nov 16, 2026, for planning only.</p>
+  <p class="muted">Steadfeed · getsteadfeed.com · hello@getsteadfeed.com · Cottage Grove, Oregon</p>
+</footer>
 
-    <footer class="app-footer">
-      <p><strong>Analysis aid, not legal advice.</strong> Steadfeed isn’t a law firm and doesn’t file with CRD or any EU authority. There is no labor-contractor report in this version. You would upload any future official file to the CRD portal yourself.</p>
-      <p class="muted">Job title suggestions use the O*NET 30.0 Database by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), under CC BY 4.0, modified by Steadfeed. O*NET® is a trademark of USDOL/ETA. Spreadsheet reading and writing uses SheetJS Community Edition (Apache 2.0). Preliminary job categories and the 22-column payroll layout follow California CRD materials published Nov 16, 2026, for planning only.</p>
-      <p class="muted">Steadfeed · getsteadfeed.com · hello@getsteadfeed.com · Cottage Grove, Oregon</p>
-    </footer>
-    <div id="printArea" class="print-only"></div>
-    <script src="vendor/xlsx.full.min.js"></script>
-    <script src="js/engine.js"></script>
-    <script src="js/app.js"></script>
-  </div>
+<div id="printArea" class="print-only"></div>
+<script src="vendor/xlsx.full.min.js"></script>
+<script src="js/store-config.js"></script>
+<script src="js/license.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/app.js"></script>
+<script src="js/store.js"></script>
+</div>
 
   <footer class="site-footer">
     <div class="wrap">

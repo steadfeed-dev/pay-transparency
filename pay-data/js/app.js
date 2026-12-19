@@ -214,11 +214,12 @@
   // ---------- California ----------
   function notifyBoxHtml() {
     return `<div class="notify-box" id="notifyOfficial">
-      <h3>Join early access — no payment today</h3>
-      <p>This preview follows California CRD’s Nov 16, 2026 preliminary planning format. It is <strong>not a filing file</strong>. Official 2027 filing passes ($149 California, $99 EU, $199 bundle, $399/year advisor) open with the official February 2027 CRD template. Raise your hand and we’ll email you — we reply within one business day.</p>
+      <h3>Early-bird advance orders are open</h3>
+      <p class="early-access-note">Already bought? Paste your license key in the <a href="#licenseBox">Have a license key?</a> box to unlock exports.</p>
+      <p>This preview follows California CRD’s Nov 16, 2026 preliminary planning format. It is <strong>not a filing file</strong>. The California Pass ($149 early bird) unlocks this preliminary workbook and your SOC audit trail now, and includes the official RY2026 CRD upload file free when California releases it in February 2027.</p>
       <p>Emailing us does not send your payroll. Everything you load here stays in this browser.</p>
       <p class="notify-actions">
-        <a class="btn-mail" href="${NOTIFY_MAILTO}">Join early access — no payment today</a>
+        <a class="btn-mail" href="#pricing">See early-bird pricing</a>
         <button type="button" class="secondary copy-hello">Copy address</button>
         <span class="hello-addr">hello@getsteadfeed.com</span>
       </p>
@@ -342,6 +343,7 @@
   function renderMethod() { $('methodOut').innerHTML = methodHtml(); }
   $('btnMethodPrint').addEventListener('click', () => printHtml(methodHtml()));
 
+  window.PDRApp = { download, printHtml, state: S, esc, go, mappingHeaders: MAP_HEADERS };
   bindNotify(document);
   renderCaSchemaInfo();
   ensureMatcher();
