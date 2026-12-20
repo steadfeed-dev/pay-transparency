@@ -138,7 +138,7 @@
       <a class="wordmark" href="/" aria-label="Steadfeed home"><img class="logo" src="/assets/getsteadfeed-logo-light.png" alt="getsteadfeed" width="210" height="42"></a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg class="icon i-open" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg><svg class="icon i-close" aria-hidden="true" focusable="false"><use href="#i-x"/></svg></button>
       <nav class="nav" id="site-nav" aria-label="Primary">
-        <span class="nav-links"><a href="/#products">Products</a><a href="/#hr">For HR</a><a href="/autopilot/">Autopilot</a><a href="/pay-data/" aria-current="page">Pay data</a></span>
+        <span class="nav-links"><a href="/#products">Products</a><a href="/#hr">For HR</a><a href="/pay-data/" aria-current="page">Pay data</a></span>
         <a class="btn btn-sm" href="mailto:hello@getsteadfeed.com">Email us <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
       </nav>
     </div>
@@ -154,7 +154,7 @@
   <div class="pdr-app" id="main">
 <header class="top">
   <div class="brand">Steadfeed <span>Pay Data Report Builder</span></div>
-  <nav class="top-links"><a href="soc-lookup/">Free SOC code lookup</a> <a href="illinois/">Illinois EPRC Builder</a> <a href="illinois/preflight/">Free Illinois Pre-Flight Checker</a> <a href="#pricing">Pricing</a> <a href="#licenseBox">Have a license key?</a></nav>
+  <nav class="top-links"><a href="soc-lookup/">Free SOC code lookup</a> <a href="illinois/">Illinois EPRC Builder</a> <a href="illinois/preflight/">Free Illinois Pre-Flight Checker</a> <a href="massachusetts/">Massachusetts Report Builder</a> <a href="massachusetts/preflight/">Free Massachusetts Pre-Flight Checker</a> <a href="#pricing">Pricing</a> <a href="#licenseBox">Have a license key?</a></nav>
   <div class="badge-free" id="tierBadge">Free · browser-only</div>
 </header>
 
@@ -225,14 +225,28 @@
           <a class="buy-btn" id="buyIl" data-plan="il" href="https://buy.stripe.com/cNicN50vr3ILfDC96A38402" rel="noopener">Buy Illinois EPRC Pass — $149</a>
           <p class="buy-note" id="buyIlNote"></p>
         </article>
+        <article class="price-card" id="planMa">
+          <p class="plan-tag">Massachusetts · Due Feb 1, 2027</p>
+          <h3>Massachusetts Workforce Data Pass</h3>
+          <p class="price-amt"><b>$149</b> <span>early bird</span> <s>$179</s> <span>regular</span></p>
+          <ul class="plan-list">
+            <li>EEO-1 Component 1 workforce matrix built from your payroll data</li>
+            <li>Portal-ready PDF with a compliant file name, plus Excel/CSV working copies</li>
+            <li>Mass.gov portal submission checklist</li>
+            <li><a href="massachusetts/">Open the Massachusetts Report Builder</a> · <a href="massachusetts/preflight/">Free Pre-Flight Checker</a></li>
+          </ul>
+          <a class="buy-btn" id="buyMa" data-plan="ma" href="https://buy.stripe.com/eVq5kDfqlcfhaji0A438404" rel="noopener">Buy Massachusetts Pass — $149</a>
+          <p class="buy-note" id="buyMaNote">Secure checkout by Stripe. Your license key arrives by email from hello@getsteadfeed.com.</p>
+        </article>
         <article class="price-card featured" id="planSuite">
-          <p class="plan-tag">Best value · CA + IL + EU</p>
-          <h3>Steadfeed Compliance Suite (CA + IL + EU)</h3>
+          <p class="plan-tag">Best value · CA + IL + MA + EU</p>
+          <h3>Steadfeed Compliance Suite (CA + IL + MA + EU)</h3>
           <p class="price-amt"><b>$249</b> <span>early bird</span> <s>$299</s> <span>regular</span></p>
           <ul class="plan-list">
             <li>Everything in the California + EU Bundle</li>
             <li>Full Illinois EPRC builder and Compliance Statement prep sheet</li>
-            <li>One license key unlocks both builders</li>
+            <li>Full Massachusetts Workforce Data Report builder</li>
+            <li>One license key unlocks every builder in the suite</li>
             <li>Unlimited re-runs for Reporting Year 2026</li>
           </ul>
           <a class="buy-btn" id="buySuite" data-plan="suite" href="https://buy.stripe.com/28EeVdgup5QT9febeI38403" rel="noopener">Buy Compliance Suite — $249</a>
@@ -396,7 +410,6 @@
         </div>
         <nav class="footer-nav" aria-label="Footer">
           <a href="/#products">Products</a>
-          <a href="/autopilot/">Autopilot</a>
           <a href="/pay-data/">Pay data</a>
           <a href="/pay-transparency/laws/">Laws by state</a>
           <a href="/pay-transparency/checker/">Free checker</a>

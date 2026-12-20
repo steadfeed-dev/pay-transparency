@@ -1,0 +1,58 @@
+/* Steadfeed Compliance Suite — Massachusetts Workforce Data Report Builder styles (extends ../css/app.css and mirrors illinois/il-app.css) */
+.pdr-app .il-hero { background: linear-gradient(180deg, #ffffff 0%, #f1f8f6 100%); border-bottom: 1px solid var(--pdr-line); padding: 24px 28px 20px; }
+.pdr-app .il-hero h1 { margin: 6px 0 10px; font-size: 1.85rem; line-height: 1.22; letter-spacing: -0.02em; color: #0f172a; }
+.pdr-app .il-kicker { display: inline-block; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--pdr-brand); background: var(--pdr-brand2); padding: 3px 10px; border-radius: 999px; margin: 0 0 6px; }
+.pdr-app .il-warm-note { margin: 10px 0 0; font-size: 14px; color: #0b4d42; background: #ffffff; border: 1px solid #cfe7e1; border-left: 4px solid var(--pdr-brand); border-radius: 8px; padding: 10px 14px; max-width: 860px; }
+.pdr-app .ma-deadline-callout { margin: 14px 20px 0; padding: 14px 18px; background: #eff8ff; border: 1px solid #b2ddff; border-left: 5px solid #1570ef; border-radius: 10px; color: #0c3b66; font-size: 14.5px; line-height: 1.5; }
+.pdr-app .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 12px; margin: 14px 0 18px; }
+.pdr-app .kpi-card { background: #fff; border: 1px solid var(--pdr-line); border-radius: 10px; padding: 12px 14px; }
+.pdr-app .kpi-card .kpi-num { font-size: 1.5rem; font-weight: 700; color: #0f172a; line-height: 1.2; }
+.pdr-app .kpi-card .kpi-lbl { font-size: 12.5px; color: var(--pdr-muted); margin-top: 2px; }
+.pdr-app .kpi-card.is-bad { border-color: #fecdca; background: #fef3f2; }
+.pdr-app .kpi-card.is-bad .kpi-num { color: var(--pdr-bad); }
+.pdr-app .kpi-card.is-ok { border-color: #abefc6; background: #ecfdf3; }
+.pdr-app .kpi-card.is-ok .kpi-num { color: var(--pdr-ok); }
+.pdr-app .kpi-card.is-warn { border-color: #fedf89; background: #fffaeb; }
+.pdr-app .kpi-card.is-warn .kpi-num { color: var(--pdr-warn); }
+.pdr-app .alert-box { border-radius: 10px; padding: 14px 16px; margin: 12px 0; border: 1px solid var(--pdr-line); background: #fff; }
+.pdr-app .alert-box.bad { border-color: #fecdca; background: #fef3f2; color: #7a271a; }
+.pdr-app .alert-box.ok { border-color: #abefc6; background: #ecfdf3; color: #065f46; }
+.pdr-app .alert-box.warn { border-color: #fedf89; background: #fffaeb; color: #7a2e0e; }
+.pdr-app .alert-box.info { border-color: #b2ddff; background: #eff8ff; color: #0c3b66; }
+.pdr-app .price-grid.four { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin: 14px 0; }
+.pdr-app .staged-pill { display: inline-block; font-size: 11px; font-weight: 700; text-transform: uppercase; background: #fef3c7; color: #92400e; border: 1px solid #fcd34d; border-radius: 999px; padding: 2px 8px; margin-left: 6px; vertical-align: middle; }
+.pdr-app .price-card.staged .buy-btn { background: #475569; cursor: default; }
+.pdr-app .table-wrap { overflow-x: auto; background: #fff; border: 1px solid var(--pdr-line); border-radius: 10px; margin: 10px 0; }
+.pdr-app table.data { width: 100%; border-collapse: collapse; font-size: 13px; }
+.pdr-app table.data th, .pdr-app table.data td { padding: 8px 10px; border-bottom: 1px solid #edf0f4; text-align: left; vertical-align: top; }
+.pdr-app table.data th { background: #f8fafc; font-weight: 600; color: #334155; white-space: nowrap; }
+.pdr-app table.matrix th { text-align: center; white-space: normal; font-size: 12px; border: 1px solid #e4e7ec; }
+.pdr-app table.matrix th .sub { font-weight: 400; color: var(--pdr-muted); font-size: 11px; }
+.pdr-app table.matrix td { border: 1px solid #edf0f4; }
+.pdr-app table.matrix td.num { text-align: center; font-variant-numeric: tabular-nums; }
+.pdr-app table.matrix td.total { font-weight: 700; }
+.pdr-app table.matrix tr.total-row td { font-weight: 700; background: #f1f8f6; }
+.pdr-app .report-block { margin: 18px 0; }
+.pdr-app .report-block h3 { margin-bottom: 4px; }
+.pdr-app .map-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px; margin: 12px 0; }
+.pdr-app .map-item { background: #fff; border: 1px solid var(--pdr-line); border-radius: 8px; padding: 8px 10px; }
+.pdr-app .map-item label { display: block; font-weight: 600; font-size: 13px; margin-bottom: 4px; }
+.pdr-app .map-item select { width: 100%; }
+.pdr-app .map-item.missing { border-color: #fedf89; background: #fffdf5; }
+.pdr-app .setting-card { background: #fff; border: 1px solid var(--pdr-line); border-radius: 10px; padding: 14px 16px; margin: 12px 0; }
+.pdr-app .setting-card label { display: inline-flex; flex-direction: column; font-size: 13px; font-weight: 600; gap: 4px; margin: 4px 10px 4px 0; }
+.pdr-app .setting-card input[type=text], .pdr-app .setting-card input[type=number] { font-weight: 400; }
+.pdr-app .pf-tabs { display: flex; gap: 8px; margin: 16px 0 4px; flex-wrap: wrap; }
+.pdr-app button.pf-tab { background: #fff; color: #0f172a; border: 1.5px solid #98a2b3; border-radius: 8px; padding: 8px 14px; cursor: pointer; font-weight: 600; }
+.pdr-app button.pf-tab:hover { background: #f1f8f6; border-color: var(--pdr-brand); color: #0b4d42; }
+.pdr-app button.pf-tab:focus-visible { outline: 2px solid var(--pdr-brand); outline-offset: 2px; }
+.pdr-app button.pf-tab.active, .pdr-app button.pf-tab.active:hover { background: var(--pdr-brand); color: #fff; border-color: var(--pdr-brand); }
+.pdr-app .filename-pill { display: inline-block; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; background: #f1f8f6; border: 1px solid #cfe7e1; border-radius: 6px; padding: 3px 8px; margin: 2px 4px 2px 0; font-size: 12.5px; }
+.pdr-app .est-table input[type=checkbox] { transform: scale(1.15); }
+.pdr-app .locked-preview { position: relative; }
+.pdr-app .gate-box { border: 1px dashed #fcd34d; background: #fffbeb; border-radius: 10px; padding: 12px 14px; margin: 10px 0; }
+@media print {
+  .pdr-app .top, .pdr-app .privacy-bar, .pdr-app .steps, .pdr-app .store, .pdr-app .no-print, .site-header, .site-footer { display: none !important; }
+}
+.pdr-app .pdf-choice-label { display: block; margin: 4px 0; }
+.pdr-app .setting-card label.pdf-choice-label { display: flex; flex-direction: row; align-items: center; gap: 8px; margin: 4px 0; font-weight: 500; }

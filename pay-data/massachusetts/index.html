@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Massachusetts Workforce Data Report Builder (2027) — Steadfeed Compliance Suite</title>
+  <meta name="description" content="Browser-only Massachusetts workforce data report builder: turn payroll data into the EEO-1 Component 1 matrix and a portal-ready PDF with a compliant file name for the February 1, 2027 filing. Payroll data never leaves your computer.">
+  <meta name="theme-color" content="#0b1020">
+  <link rel="canonical" href="https://getsteadfeed.com/pay-data/massachusetts/">
+  <link rel="icon" href="/assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+  <meta property="og:url" content="https://getsteadfeed.com/pay-data/massachusetts/">
+  <meta property="og:title" content="Massachusetts Workforce Data Report Builder (2027) — Steadfeed Compliance Suite">
+  <meta property="og:description" content="Browser-only Massachusetts workforce data report builder for the February 1, 2027 filing. Payroll data never leaves your computer.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://getsteadfeed.com/assets/og-getsteadfeed.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/styles.css">
+  <link rel="stylesheet" href="../css/app.css">
+  <link rel="stylesheet" href="ma-app.css">
+  <script>document.documentElement.className="js"</script>
+</head>
+<body data-tier="free">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="/" aria-label="Steadfeed home"><img class="logo" src="/assets/getsteadfeed-logo-light.png" alt="getsteadfeed" width="210" height="42"></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg class="icon i-open" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg><svg class="icon i-close" aria-hidden="true" focusable="false"><use href="#i-x"/></svg></button>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+        <span class="nav-links"><a href="/#products">Products</a><a href="/#hr">For HR</a><a href="/pay-data/" aria-current="page">Pay data</a></span>
+        <a class="btn btn-sm" href="mailto:hello@getsteadfeed.com">Email us <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
+      </nav>
+    </div>
+  </header>
+  <svg width="0" height="0" aria-hidden="true" focusable="false"><defs>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/></symbol>
+  </defs></svg>
+
+  <div class="pdr-app" id="main">
+<header class="top">
+  <div class="brand">Steadfeed <span>Compliance Suite · Massachusetts Workforce Data Report</span></div>
+  <nav class="top-links">
+    <a href="preflight/">Free Pre-Flight Checker</a>
+    <a href="../illinois/index.html">Illinois EPRC Builder</a>
+    <a href="../index.html">California &amp; EU Builder</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#licenseBox">Have a license key?</a>
+  </nav>
+  <div class="badge-free" id="tierBadge">Demo / Free Preview · browser-only</div>
+</header>
+
+<div class="privacy-bar" id="privacyBar">
+  <strong>Your payroll data never leaves your computer — 100% client-side calculation.</strong> Your payroll file is read, checked, and turned into reports strictly on your device. Zero uploads, zero server storage, zero network requests during processing.
+</div>
+
+<div class="disclaimer" id="disclaimerTop">
+  <strong>Checking and preparation aid, not legal advice; you upload to the Secretary of the Commonwealth yourself.</strong> Built around the EEO-1 Component 1 structure and the Massachusetts submission rules published by Mass.gov and the Secretary of the Commonwealth. Review results with your HR lead or counsel before submitting.
+</div>
+
+<div class="ma-deadline-callout" id="deadlineCallout" role="note">
+  <strong>The February 1, 2027 Massachusetts deadline remains in effect.</strong> The EEOC voted on December 8, 2026 to end federal EEO-1 reporting, effective February 9, 2027. Mass.gov’s Workforce Data Reporting FAQ states that the federal change “will not take effect until after the February 1, 2027, Massachusetts workforce data reporting deadline” and that existing reporting requirements “remain in effect for the upcoming reporting cycle.” The due date is <strong>Monday, February 1, 2027</strong>.
+</div>
+
+<section class="il-hero" id="intro">
+  <p class="il-kicker">Steadfeed Compliance Suite · Massachusetts Workforce Data (100+ Massachusetts Employees)</p>
+  <h1>Turn payroll into a portal-ready EEO-1 workforce report PDF — without uploading a single employee record.</h1>
+  <p class="lede">Massachusetts asks covered employers to upload a copy of their EEO-1 report as a PDF, JPEG or PNG, with a file name that identifies the legal entity and the report type. This builder maps your payroll columns, helps you confirm the 10 EEO-1 job categories, builds the workforce matrix for each report type, and creates the PDF with a compliant file name, plus Excel/CSV working copies and a submission checklist.</p>
+  <div class="hero-actions">
+    <button type="button" id="btnHeroDemo" class="hero-btn">Try Sample Massachusetts Dataset (172 rows)</button>
+    <button type="button" id="btnHeroDrop" class="hero-btn secondary">Upload Your Payroll Sheet</button>
+    <a class="hero-link" href="preflight/">Just checking? Run the Free Pre-Flight Checker →</a>
+  </div>
+  <p class="il-warm-note"><strong>No fresh federal EEO-1?</strong> The EEOC never opened its 2025 EEO-1 collection, so many employers have no recently prepared EEO-1 to copy. Steadfeed rebuilds the EEO-1 matrix straight from your payroll or HRIS export, right inside your browser.</p>
+</section>
+
+<nav class="steps no-print" id="stepNav" aria-label="Builder steps">
+  <button type="button" class="active" data-step="load">1. Load Payroll</button>
+  <button type="button" data-step="map">2. Map Columns</button>
+  <button type="button" data-step="scope">3. Establishments &amp; Snapshot</button>
+  <button type="button" data-step="review">4. Job Categories &amp; Demographics <span class="step-badge" id="badgeReview">0</span></button>
+  <button type="button" data-step="matrix">5. EEO-1 Matrix &amp; Identifiers</button>
+  <button type="button" data-step="export">6. Export PDF &amp; Checklist</button>
+</nav>
+
+<main>
+  <!-- STEP 1 -->
+  <section class="step active" id="step-load">
+    <h2>Step 1: Load Your Payroll / HRIS Export</h2>
+    <p class="muted">Drop any CSV, XLS, or XLSX payroll export. Everything stays on your computer.</p>
+    <div class="row toolbar">
+      <label class="file">
+        <strong>Choose Payroll File (.csv, .xls, .xlsx)</strong>
+        <input type="file" id="fileInput" accept=".csv,.xls,.xlsx">
+      </label>
+      <button type="button" id="btnLoadDemo">Load Sample Massachusetts Dataset (172 rows)</button>
+      <label class="file">
+        <strong>Re-import a mapping record (.json)</strong>
+        <input type="file" id="mappingInput" accept=".json">
+      </label>
+    </div>
+    <div class="status" id="loadStatus" role="status" aria-live="polite"></div>
+
+    <div id="loadSummaryWrap" hidden>
+      <div class="kpi-grid" id="loadKpis"></div>
+      <div id="coverageBox"></div>
+      <div class="row">
+        <button type="button" id="btnGoMap">Continue to Step 2: Map Columns →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- STEP 2 -->
+  <section class="step" id="step-map">
+    <h2>Step 2: Verify Column Mapping</h2>
+    <p class="muted">Confirm which column in your file holds each field. Use either a combined Race/Ethnicity column or separate Race and Ethnicity columns.</p>
+    <div class="map-grid" id="mapGrid"></div>
+    <div id="mapAlert"></div>
+    <div class="row">
+      <button type="button" id="btnApplyMap">Apply Mapping &amp; Re-Check</button>
+      <button type="button" class="secondary" id="btnGoScope">Continue to Step 3: Establishments &amp; Snapshot →</button>
+    </div>
+  </section>
+
+  <!-- STEP 3 -->
+  <section class="step" id="step-scope">
+    <h2>Step 3: Establishments, Report Scope &amp; Snapshot Period</h2>
+    <div class="alert-box info"><strong>Multi-state employers:</strong> Mass.gov says a multi-state employer files an EEO-1 report that covers all Massachusetts establishments, and may submit the consolidation report, headquarters report, establishment report, or a similar successor report. No Massachusetts-only report is required. The Massachusetts-establishments view below is a working view to confirm coverage.</div>
+    <div class="table-wrap">
+      <table class="data est-table" id="estTable">
+        <thead><tr><th>Include</th><th>Establishment</th><th>State</th><th>Employees in file</th><th>Headquarters</th><th>Counts as Massachusetts</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <div class="setting-card">
+      <h3>Workforce Snapshot Period</h3>
+      <div class="row">
+        <label>Snapshot pay period start <input type="date" id="snapStart"></label>
+        <label>Snapshot pay period end <input type="date" id="snapEnd"></label>
+        <label>Reporting year label <input type="number" id="optYear" value="2026" min="2020" max="2030"></label>
+      </div>
+      <p class="muted small">The EEO-1 snapshot is an employer-selected pay period in the fourth quarter (October 1 – December 31) of the reporting year. Include only employees employed during that pay period.</p>
+      <div id="snapAlert"></div>
+    </div>
+    <div class="row">
+      <button type="button" id="btnGoReview">Continue to Step 4: Job Categories &amp; Demographics →</button>
+    </div>
+  </section>
+
+  <!-- STEP 4 -->
+  <section class="step" id="step-review">
+    <h2>Step 4: Confirm Job Categories &amp; Resolve Demographics</h2>
+    <h3>Job titles → 10 EEO-1 job categories</h3>
+    <p class="muted">Suggestions come from the job title and must be confirmed by you. Titles that already carry a valid EEO-1 category in your file are used as given.</p>
+    <div id="titleAlert"></div>
+    <div class="table-wrap" id="titleTableWrap">
+      <table class="data" id="titleTable">
+        <thead><tr><th>Job Title</th><th>Employees</th><th>Suggested EEO-1 Category</th><th>Confirm / Choose</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <div class="row no-print"><button type="button" id="btnAcceptSuggestions">Accept All Suggestions</button></div>
+
+    <h3>Race/ethnicity &amp; sex review</h3>
+    <p class="muted">Steadfeed never guesses or fills in demographic values. Resolve each flagged row from your employment records, or explicitly exclude it and keep a note of why. The EEO-1 matrix has only male and female columns.</p>
+    <div id="demoAlert"></div>
+    <div class="table-wrap" id="demoTableWrap" hidden>
+      <table class="data" id="demoTable">
+        <thead><tr><th>Row</th><th>Employee ID</th><th>Job Title</th><th>Establishment</th><th>Flagged Value(s)</th><th>Your Decision</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <div class="row">
+      <button type="button" id="btnGoMatrix">Continue to Step 5: EEO-1 Matrix →</button>
+    </div>
+  </section>
+
+  <!-- STEP 5 -->
+  <section class="step" id="step-matrix">
+    <h2>Step 5: EEO-1 Workforce Matrix &amp; Report Identifiers</h2>
+    <div id="matrixAlert"></div>
+    <div id="reportSelect" class="row no-print"></div>
+    <div id="matrixReports"></div>
+
+    <div class="setting-card">
+      <h3>Report Identifiers (printed on the PDF)</h3>
+      <div class="row">
+        <label>Legal name of filing entity * <input type="text" id="idLegalName" placeholder="Northshore Components, Inc." size="34"></label>
+        <label>Company address <input type="text" id="idAddress" placeholder="Street, City, State ZIP" size="34"></label>
+        <label>EIN (9 digits) <input type="text" id="idEin" placeholder="12-3456789" size="14"></label>
+        <label>NAICS (2022) <input type="text" id="idNaics" placeholder="333999" size="10"></label>
+        <label>EEOC company/unit number <input type="text" id="idUnit" size="14"></label>
+        <label>Certifying official (optional) <input type="text" id="idCertifier" size="24"></label>
+      </div>
+      <div id="idAlert"></div>
+    </div>
+    <div class="row">
+      <button type="button" id="btnGoExport">Continue to Step 6: Export →</button>
+    </div>
+  </section>
+
+  <!-- STEP 6 -->
+  <section class="step" id="step-export">
+    <h2>Step 6: Export Portal-Ready PDF, Working Copies &amp; Checklist</h2>
+    <div id="exportAlert"></div>
+    <div class="gate-box" id="exportGate">
+      <strong>Demo / Free Preview Mode:</strong> You can load data, map columns, review job categories and demographics, and view every EEO-1 matrix for free. Unlock with a <strong>Massachusetts Workforce Data Pass ($149 early bird)</strong> or <strong>Steadfeed Compliance Suite ($249 early bird)</strong> license key to download the portal-ready PDF, Excel/CSV working copies, submission checklist and mapping record.
+    </div>
+    <h3>Portal-ready PDF file names (legal entity + report type + year)</h3>
+    <div id="fileNameList"></div>
+    <div class="setting-card">
+      <h3>Which reports go in the PDF packet?</h3>
+      <div id="pdfChoices"></div>
+    </div>
+    <div class="row toolbar">
+      <button type="button" id="btnExportPdf">Download Portal-Ready PDF Packet</button>
+      <button type="button" class="secondary" id="btnExportXlsx">Download Excel Audit Workbook (.xlsx)</button>
+      <button type="button" class="secondary" id="btnExportCsv">Download Matrix Working Copy (.csv)</button>
+      <button type="button" class="secondary" id="btnExportChecklist">Download Submission Checklist (.pdf)</button>
+      <button type="button" class="secondary" id="btnExportMapping">Download Mapping Record (.json)</button>
+    </div>
+    <div class="status" id="exportStatus" role="status" aria-live="polite"></div>
+
+    <h3>Mass.gov Portal Submission Checklist</h3>
+    <ol id="checklistView"></ol>
+  </section>
+</main>
+
+  <section class="store no-print" id="pricing">
+    <div class="pricing-early">
+      <div class="price-plans">
+        <p class="price-kicker">Steadfeed Compliance Suite · Early-Bird Pricing</p>
+        <div class="price-grid four">
+          <article class="price-card" id="planMa">
+            <p class="plan-tag">Massachusetts</p>
+            <h3>Massachusetts Workforce Data Pass</h3>
+            <p class="price-amt"><b>$149</b> <span>early bird</span> <s>$179</s> <span>regular</span></p>
+            <ul class="plan-list">
+              <li>EEO-1 Component 1 workforce matrix for each report type</li>
+              <li>Portal-ready PDF with a compliant file name (legal entity + report type + year)</li>
+              <li>Excel/CSV working copies, submission checklist and mapping record</li>
+            </ul>
+            <a class="buy-btn" id="buyMa" data-plan="ma" href="https://buy.stripe.com/eVq5kDfqlcfhaji0A438404" rel="noopener">Buy Massachusetts Pass — $149</a>
+            <p class="buy-note" id="buyMaNote">Secure checkout by Stripe. Your license key arrives by email from hello@getsteadfeed.com.</p>
+          </article>
+          <article class="price-card featured" id="planSuite">
+            <p class="plan-tag">Best value · CA + IL + MA + EU</p>
+            <h3>Steadfeed Compliance Suite (CA + IL + MA + EU)</h3>
+            <p class="price-amt"><b>$249</b> <span>early bird</span> <s>$299</s> <span>regular</span></p>
+            <ul class="plan-list">
+              <li>California Pay Data Report builder and EU Article 9 export</li>
+              <li>Illinois EPRC Report Builder</li>
+              <li>Massachusetts Workforce Data Report Builder</li>
+              <li>One license key unlocks every builder in the suite</li>
+            </ul>
+            <a class="buy-btn" id="buySuite" data-plan="suite" href="https://buy.stripe.com/28EeVdgup5QT9febeI38403" rel="noopener">Buy Compliance Suite — $249</a>
+            <p class="buy-note" id="buySuiteNote">Secure checkout by Stripe. Your license key arrives by email from hello@getsteadfeed.com.</p>
+          </article>
+          <article class="price-card" id="planIl">
+            <p class="plan-tag">Illinois EPRC</p>
+            <h3>Illinois EPRC Pass</h3>
+            <p class="price-amt"><b>$149</b> <span>early bird</span> <s>$179</s> <span>regular</span></p>
+            <ul class="plan-list"><li>Illinois EPRC 16-column upload file and audit workbook</li></ul>
+            <a class="buy-btn" id="buyIl" href="../illinois/index.html#pricing">View Illinois Pass — $149</a>
+          </article>
+          <article class="price-card" id="planCa">
+            <p class="plan-tag">California</p>
+            <h3>California Pay Data Pass</h3>
+            <p class="price-amt"><b>$149</b> <span>early bird</span> <s>$179</s> <span>regular</span></p>
+            <ul class="plan-list"><li>California pay data report builder and EU options</li></ul>
+            <a class="buy-btn" id="buyCa" href="../index.html#pricing">View California Pass — $149</a>
+          </article>
+        </div>
+      </div>
+    </div>
+
+    <div class="license-box" id="licenseBox">
+      <h3>Have a Steadfeed license key?</h3>
+      <p class="muted small">Paste your Massachusetts Workforce Data Pass or Steadfeed Compliance Suite key below. Verification happens locally in your browser via Ed25519.</p>
+      <div class="row">
+        <input type="text" id="licenseInput" placeholder="SFPD1.eyJ2IjoxLCJwIjoicGF5LWRhdGEi..." size="52">
+        <button type="button" id="btnUnlock">Unlock Exports</button>
+        <button type="button" class="secondary" id="btnClearLicense" hidden>Clear Key</button>
+      </div>
+      <div class="status" id="licenseStatus" role="status" aria-live="polite"></div>
+    </div>
+  </section>
+
+<footer class="app-footer">
+  <p><strong>Checking and preparation aid, not legal advice; you upload to the Secretary of the Commonwealth yourself.</strong> Steadfeed is a software company, not a law firm, and does not file with any agency.</p>
+  <p class="muted">Aligned to the Mass.gov Workforce Data Reporting FAQs, the Secretary of the Commonwealth EEO Wage and Workforce Data Reports page, M.G.L. c. 149, § 105E, and the EEOC 2024 EEO-1 Component 1 Instruction Booklet.</p>
+  <p class="muted">Steadfeed Compliance Suite · getsteadfeed.com · hello@getsteadfeed.com · Cottage Grove, Oregon</p>
+</footer>
+</div>
+
+<script src="../vendor/xlsx.full.min.js"></script>
+<script src="../shared/eeo1/eeo1-matrix.js"></script>
+<script src="ma-engine.js"></script>
+<script src="ma-store-config.js"></script>
+<script src="ma-app.js"></script>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="wordmark" href="/" aria-label="Steadfeed home"><img class="logo" src="/assets/getsteadfeed-logo-light.png" alt="getsteadfeed" width="210" height="42"></a>
+          <p>Small, practical web and data tools. Cottage Grove, Oregon. This tool runs entirely in your browser. Payroll is not uploaded. This page uses no cookies or personal tracking — anonymous page-view counts only; your payroll files never leave your browser.</p>
+          <p>Email is the fastest way to reach us: <a href="mailto:hello@getsteadfeed.com">hello@getsteadfeed.com</a>. We reply within one business day.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="/#products">Products</a>
+          <a href="/pay-data/">Pay data</a>
+          <a href="/pay-transparency/laws/">Laws by state</a>
+          <a href="/pay-transparency/checker/">Free checker</a>
+          <a href="/#hr">For HR</a>
+          <a href="/#about">About</a>
+          <a href="/privacy.html">Privacy</a>
+          <a href="mailto:hello@getsteadfeed.com">hello@getsteadfeed.com</a>
+        </nav>
+      </div>
+      <p class="footer-legal">Product and platform names are trademarks of their respective owners. Steadfeed is not affiliated with or endorsed by them. Tool results are informational and are not legal advice or compliance certificates. This tool does not file with the Secretary of the Commonwealth or any other agency. © 2026 Steadfeed. Cottage Grove, Oregon.</p>
+    </div>
+  </footer>
+  <script src="/assets/site.js" defer></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a95febfa8f5742ebaacfa70bf321e671"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

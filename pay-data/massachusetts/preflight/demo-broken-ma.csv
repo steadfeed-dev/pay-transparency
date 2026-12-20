@@ -1,0 +1,16 @@
+Employee ID,Job Title,EEO-1 Category,Sex,Race/Ethnicity,Establishment,Establishment Address,Establishment State,Primary Work State,Headquarters,Hire Date,Termination Date,Pay Period Start,Pay Period End
+E2001,Chief Executive Officer,1,Female,White,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,1/5/2015,,11/1/2026,11/14/2026
+E2002,Plant Manager,2,Male,Asian,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,1/5/2016,,11/1/2026,11/14/2026
+E2003,Accountant,,Female,Black or African American,Boston Headquarters,,MA,MA,Y,1/5/2017,,11/1/2026,11/14/2026
+E2004,Welder,12,Male,White,Worcester Plant,,MA,MA,N,1/5/2018,,11/1/2026,11/14/2026
+E2005,Sales Representative,5,Non-Binary,White,Boston Headquarters,,MA,MA,Y,1/5/2019,,11/1/2026,11/14/2026
+E2006,Payroll Clerk,6,,Asian,Boston Headquarters,,MA,MA,Y,1/5/2019,,11/1/2026,11/14/2026
+E2007,Machine Operator,8,Male,Prefer not to say,Worcester Plant,,MA,MA,N,1/5/2019,,11/1/2026,11/14/2026
+E2008,Janitor,10,M,Martian,Boston Headquarters,,MA,MA,Y,1/5/2019,,11/1/2026,11/14/2026
+E2008,Security Guard,10,Female,White,Boston Headquarters,,MA,MA,Y,1/5/2019,,11/1/2026,11/14/2026
+E2009,Forklift Driver,8,Male,Middle Eastern or North African,Worcester Plant,,MA,MA,N,1/5/2019,,11/1/2026,11/14/2026
+E2010,Assembler,8,Female,White,Springfield Depot,,,,N,1/5/2019,,11/1/2026,11/14/2026
+E2011, Electrician,7,Male ,White,Worcester Plant,,MA,MA,N,1/5/2019,,8/1/2026,8/14/2026
+E2012,HR Specialist,3,Female,Hispanic or Latino,Hartford Office,,CT,CT,N,1/5/2019,,11/1/2026,11/14/2026
+E2013,Receptionist,6,Female,Two or More Races,Boston Headquarters,,MA,MA,Y,1/5/2019,,11/1/2026,11/14/2026
+E2014,Lab Technician,4,Male,White,Worcester Plant,,MA,MA,N,1/5/2019,3/1/2026,11/1/2026,11/14/2026
