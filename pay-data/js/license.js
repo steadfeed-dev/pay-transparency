@@ -26,7 +26,11 @@
       valid = await crypto.subtle.verify({ name: 'Ed25519' }, k, sig, new TextEncoder().encode(parts[1]));
     } catch (e) { return { ok: false, reason: 'unsupported', message: 'This browser can\u2019t check license keys. Please use a current browser.' }; }
     if (!valid) return { ok: false, reason: 'signature', message: 'That license key isn\u2019t valid. Check that you copied it exactly, or email hello@getsteadfeed.com.' };
-    if (!payload || payload.v !== 1 || payload.p !== 'pay-data' || (payload.tier !== 'ca' && payload.tier !== 'bundle'))
+    if (!payload || payload.v !== 1 || payload.p !== 'pay-data')
+      return { ok: false, reason: 'payload', message: 'That license key isn\u2019t for the Pay Data Report Builder.' };
+    if (payload.tier === 'il')
+      return { ok: false, reason: 'tier', message: 'That is an Illinois EPRC Pass key. It unlocks the Illinois EPRC Report Builder at https://getsteadfeed.com/pay-data/illinois/ and does not include California or EU exports.' };
+    if (payload.tier !== 'ca' && payload.tier !== 'bundle' && payload.tier !== 'suite')
       return { ok: false, reason: 'payload', message: 'That license key isn\u2019t for the Pay Data Report Builder.' };
     if (opts.year && Number(payload.year) !== Number(opts.year))
       return { ok: false, reason: 'year', message: 'That license key is for Reporting Year ' + payload.year + ', not ' + opts.year + '.' };

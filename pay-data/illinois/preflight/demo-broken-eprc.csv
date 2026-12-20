@@ -1,0 +1,7 @@
+FirstName,LastName,SSN,Gender,Race,Ethnicity,Wages,HoursWorked,HireDate,TerminationDate,JobClassification,JobTitle,County,PaidHS,BaseHourlyRate,CBAYN
+Elena,Patel,42,Female,Asian alone,Not Hispanic or Latino,$84321.50,2080.5,3/15/2021,,Professional,Senior Accountant,Cook,S,0,N
+Marcus,Garcia,0188,Prefer not to identify,Hispanic or Latino of any race,Hispanic or Latino,62400,2080,6/1/2022,,First/Mid-Level Official or Manager,Store Manager,Knox ,S,0,N
+Priya,Kim,4912,Female,Prefers not to identify,Not Hispanic or Latino,58125,2040,1/10/2023,,Sales Worker,Store Manager,Dupage,H ,28.50,N
+Carlos,Johnson,7731,Male,Native Hawaiian or Other Pacific Islander alone,Not Hispanic or Latino,71500,2080,4/5/2020,,Craft Worker,Maintenance Electrician,FakeCounty,Hourly,34.5,Yes
+Hannah,Wilson,8820,Female,White alone,Not Hispanic or Latino,49200,1980,9/1/2024,5/1/2024,Service Worker,Facilities Custodian,Sangamon,H,,N
+Note:  After filling data in delete all notes/options and save the file in the .csv format,,,,,,,,,,,,,,,

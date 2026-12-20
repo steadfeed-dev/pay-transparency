@@ -1,0 +1,109 @@
+First Name,Last Name,SSN Last 4,Gender,Race,Ethnicity,W-2 Box 5 Wages,Hours Worked,Hire Date,Termination Date,Job Classification,Job Title,Illinois County,Pay Type,Base Hourly Rate,CBA
+Jordan,Johnson,42,Female,White alone,Not Hispanic or Latino,"$210,801.45",,1/1/2019,8/15/2026,Executive/Senior Level Official or Manager,Chief Operating Officer,Cook,S,,N
+Taylor,Wilson,108,Male,White alone,Not Hispanic or Latino,172392,2080,2/2/2020,,Executive/Senior Level Official or Manager,VP of Operations,DuPage,S,,N
+Morgan,Martin,0009,Female,White alone,Not Hispanic or Latino,116266,2080,3/3/2021,,First/Mid-Level Official or Manager,Regional Manager,Lake,S,,N
+Casey,Allen,123-45-0077,Male,Black or African American alone,Not Hispanic or Latino,82763,,4/4/2022,,First/Mid-Level Official or Manager,Operations Supervisor,Will,S,,N
+Alex,Garcia,1292,Prefer not to identify,Black or African American alone,Not Hispanic or Latino,"$120,142.45",2080,5/5/2023,,Professional,Software Engineer,Kane,S,,N
+Riley,Davis,1365,Male,Hispanic or Latino of any race,Hispanic or Latino,98204,2080,6/6/2024,,Professional,Senior Accountant,Sangamon,S,,N
+Devon,White,1438,Non-Binary,Hispanic or Latino of any race,Hispanic or Latino,31407,960,3/1/2023,5/31/2026,Administrative Support Worker,Office Administrator,Cook,H,24.00,N
+Devon,White,1438,Non-Binary,Hispanic or Latino of any race,Hispanic or Latino,38387,1120,6/1/2026,,First/Mid-Level Official or Manager,Operations Supervisor,Cook,S,0,N
+Avery,Walker,1511,Female,Asian alone,Not Hispanic or Latino,64809,2082,8/8/2019,,Technician,Quality Technician,Peoria,H,27.50,N
+Quinn,Nguyen,1584,Male,Asian alone,Not Hispanic or Latino,"$67,603.45",1844,9/9/2020,,Technician,IT Support Specialist,McLean,H,29.25,N
+Skyler,Martinez,1657,Female,Middle Eastern or North African,Not Hispanic or Latino,101241,,10/10/2021,,Sales Worker,Account Executive,Winnebago,S,,N
+Elena,Thomas,1730,Male,Two or more races,Not Hispanic or Latino,53120,2151.5,11/11/2022,,Administrative Support Worker,Payroll Coordinator,Madison,H,25.00,N
+Marcus,Lewis,1803,Female,Prefers not to identify,Not Hispanic or Latino,52455,2035,12/12/2023,,Administrative Support Worker,Office Administrator,St Clair,H,23.00,N
+Priya,Scott,1876,Male,Native Hawaiian or Other Pacific Islander Alone,Not Hispanic or Latino,"$74,728.45",1861,1/13/2024,,Craft Worker,Maintenance Electrician,DeWitt County,H,36.50,Y
+Carlos,OConnor,1949,Non-Binary,White alone,Not Hispanic or Latino,60461,1987,2/14/2025,,Operative (formerly Operative (Semi-skilled)),CNC Machine Operator,La Salle,H,26.25,Y
+Hannah,Moore,2022,Female,White alone,Not Hispanic or Latino,42356,2155,3/15/2019,,Laborer or Helper (formerly Laborer (Unskilled)),Warehouse Handler,Knox ,H,20.50,Y
+David,Thompson,2095,Male,White alone,Not Hispanic or Latino,42162,2128.5,4/16/2020,,Service Worker,Facilities Custodian,Rock Island,H,19.00,N
+Sofia,King,2168,Female,Black or African American alone,Not Hispanic or Latino,"$218,022.45",2080,5/17/2021,,Executive/Senior Level Official or Manager,Chief Operating Officer,Cook,S,,N
+Isaiah,Kim,2241,Male,Black or African American alone,Not Hispanic or Latino,185342,2080,6/18/2022,,Executive/Senior Level Official or Manager,VP of Operations,DuPage,S,,N
+Mei,Miller,2314,Female,Hispanic or Latino of any race,Hispanic or Latino,51658,960,3/1/2023,5/31/2026,Administrative Support Worker,Office Administrator,Cook,H,24.00,N
+Mei,Miller,2314,Female,Hispanic or Latino of any race,Hispanic or Latino,63137,1120,6/1/2026,,First/Mid-Level Official or Manager,Operations Supervisor,Cook,S,0,N
+Noah,Harris,2387,Male,Hispanic or Latino of any race,Hispanic or Latino,88402,2080,8/20/2024,8/15/2026,First/Mid-Level Official or Manager,Operations Supervisor,Will,S,,N
+Camila,Young,2460,Non-Binary,Asian alone,Not Hispanic or Latino,"$121,240.45",2080,9/21/2025,,Professional,Software Engineer,Kane,S,,N
+Ethan,Patel,2533,Female,Asian alone,Not Hispanic or Latino,88659,,10/22/2019,,Professional,Senior Accountant,Sangamon,S,,N
+Nadia,Brown,2606,Male,Middle Eastern or North African,Not Hispanic or Latino,81018,2080,11/23/2020,,Professional,HR Generalist,Champaign,S,,N
+Liam,Jackson,2679,Female,Two or more races,Not Hispanic or Latino,56601,2003,12/24/2021,,Technician,Quality Technician,Peoria,H,27.50,N
+Chloe,Robinson,2752,Male,American Indian or Alaskan Native alone,Not Hispanic or Latino,"$64,876.45",1830,1/25/2022,,Technician,IT Support Specialist,McLean,H,29.25,N
+Omar,Torres,2825,Female,Native Hawaiian or Other Pacific Islander Alone,Not Hispanic or Latino,79439,2080,2/1/2023,,Sales Worker,Account Executive,Winnebago,S,,N
+Grace,Williams,2898,Male,White alone,Not Hispanic or Latino,61368,2025,3/2/2024,,Administrative Support Worker,Payroll Coordinator,Madison,H,25.00,N
+Lucas,Anderson,2971,Non-Binary,White alone,Not Hispanic or Latino,47682,1855,4/3/2025,,Administrative Support Worker,Office Administrator,St Clair,H ,23.00,N
+Aaliyah,Clark,3044,Female,White alone,Not Hispanic or Latino,"$76,947.45",2026,5/4/2019,,Craft Worker (formerly Craft Worker (Skilled)),Maintenance Electrician,DeWitt County,H,36.50,Y
+Ben,Wright,3117,Male,Black or African American alone,Not Hispanic or Latino,60623,1879,6/5/2020,,Operative (formerly Operative (Semi-skilled)),CNC Machine Operator,La Salle,H,26.25,Y
+Jordan,Johnson,3190,Female,Black or African American alone,Not Hispanic or Latino,48387,2060.5,7/6/2021,,Laborer or Helper (formerly Laborer (Unskilled)),Warehouse Handler,Knox ,H,20.50,Y
+Taylor,Wilson,3263,Male,Hispanic or Latino of any race,Hispanic or Latino,44487,1989,8/7/2022,,Service Worker,Facilities Custodian,Rock Island,H,19.00,N
+Morgan,Martin,3336,Female,Hispanic or Latino of any race,Hispanic or Latino,"$208,198.45",2080,9/8/2023,,Executive/Senior Level Official or Manager,Chief Operating Officer,Cook,S,,N
+Casey,Allen,3409,Male,Asian alone,Not Hispanic or Latino,79412,960,3/1/2023,5/31/2026,Administrative Support Worker,Office Administrator,Cook,H,24.00,N
+Casey,Allen,3409,Male,Asian alone,Not Hispanic or Latino,97060,1120,6/1/2026,,First/Mid-Level Official or Manager,Operations Supervisor,Cook,S,0,N
+Alex,Garcia,3482,Non-Binary,Asian alone,Not Hispanic or Latino,120914,2080,11/10/2025,,First/Mid-Level Official or Manager,Regional Manager,Lake,S,,N
+Riley,Davis,3555,Female,Middle Eastern or North African,Not Hispanic or Latino,81249,2080,12/11/2019,,First/Mid-Level Official or Manager,Operations Supervisor,Will,S,,N
+Devon,White,3628,Male,Two or more races,Not Hispanic or Latino,"$130,054.45",,1/12/2020,,Professional,Software Engineer,Kane,S,,N
+Avery,Walker,3701,Female,American Indian or Alaskan Native alone,Not Hispanic or Latino,92360,2080,2/13/2021,,Professional,Senior Accountant,Sangamon,S,,N
+Quinn,Nguyen,3774,Male,Native Hawaiian or Other Pacific Islander Alone,Not Hispanic or Latino,79072,2080,3/14/2022,8/15/2026,Professional,HR Generalist,Champaign,S,,N
+Skyler,Martinez,3847,Female,White alone,Not Hispanic or Latino,59249,2059,4/15/2023,,Technician,Quality Technician,Peoria,H,27.50,N
+Elena,Thomas,3920,Male,White alone,Not Hispanic or Latino,"$65,080.45",1911.5,5/16/2024,,Technician,IT Support Specialist,McLean,H,29.25,N
+Marcus,Lewis,3993,Non-Binary,White alone,Not Hispanic or Latino,98974,2080,6/17/2025,,Sales Worker,Account Executive,Winnebago,S,,N
+Priya,Scott,4066,Female,Black or African American alone,Not Hispanic or Latino,51560,1997,7/18/2019,,Administrative Support Worker,Payroll Coordinator,Madison,H,25.00,N
+Carlos,OConnor,4139,Male,Black or African American alone,Not Hispanic or Latino,53152,2101,8/19/2020,,Administrative Support Worker,Office Administrator,St Clair,H,23.00,N
+Hannah,Moore,4212,Female,Hispanic or Latino of any race,Hispanic or Latino,"$75,270.45",2098,9/20/2021,,Craft Worker (formerly Craft Worker (Skilled)),Maintenance Electrician,DeWitt County,H,36.50,Y
+David,Thompson,4285,Male,Hispanic or Latino of any race,Hispanic or Latino,57684,1931.5,10/21/2022,,Operative (formerly Operative (Semi-skilled)),CNC Machine Operator,La Salle,H ,26.25,Y
+Sofia,King,4358,Female,Asian alone,Not Hispanic or Latino,44037,1899,11/22/2023,,Laborer or Helper (formerly Laborer (Unskilled)),Warehouse Handler,Knox ,H,20.50,Y
+Isaiah,Kim,4431,Male,Asian alone,Not Hispanic or Latino,40231,1878,12/23/2024,,Service Worker,Facilities Custodian,Rock Island,H,19.00,N
+Mei,Miller,4504,Non-Binary,Middle Eastern or North African,Not Hispanic or Latino,"$209,546.45",,1/24/2025,,Executive/Senior Level Official or Manager,Chief Operating Officer,Cook,S,,N
+Noah,Harris,4577,Female,Two or more races,Not Hispanic or Latino,172541,2080,2/25/2019,,Executive/Senior Level Official or Manager,VP of Operations,DuPage,S,,N
+Camila,Young,4650,Male,American Indian or Alaskan Native alone,Not Hispanic or Latino,128541,2080,3/1/2020,,First/Mid-Level Official or Manager,Regional Manager,Lake,S,,N
+Ethan,Patel,4723,Female,Native Hawaiian or Other Pacific Islander Alone,Not Hispanic or Latino,81535,,4/2/2021,,First/Mid-Level Official or Manager,Operations Supervisor,Will,S,,N
+Nadia,Brown,4796,Male,White alone,Not Hispanic or Latino,"$120,525.45",2080,5/3/2022,,Professional,Software Engineer,Kane,S,,N
+Liam,Jackson,4869,Female,White alone,Not Hispanic or Latino,90041,2080,6/4/2023,,Professional,Senior Accountant,Sangamon,S,,N
+Chloe,Robinson,4942,Male,White alone,Not Hispanic or Latino,71513,,7/5/2024,,Professional,HR Generalist,Champaign,S,,N
+Omar,Torres,5015,Non-Binary,Black or African American alone,Not Hispanic or Latino,63115,1930.5,8/6/2025,,Technician,Quality Technician,Peoria,H,27.50,N
+Grace,Williams,5088,Female,Black or African American alone,Not Hispanic or Latino,"$62,173.45",2049,9/7/2019,,Technician,IT Support Specialist,McLean,H,29.25,N
+Lucas,Anderson,5161,Male,Hispanic or Latino of any race,Hispanic or Latino,112944,,10/8/2020,8/15/2026,Sales Worker,Account Executive,Winnebago,S,,N
+Aaliyah,Clark,5234,Female,Hispanic or Latino of any race,Hispanic or Latino,52541,1861,11/9/2021,,Administrative Support Worker,Payroll Coordinator,Madison,H,25.00,N
+Ben,Wright,5307,Male,Asian alone,Not Hispanic or Latino,49918,2115,12/10/2022,,Administrative Support Worker,Office Administrator,St Clair,H,23.00,N
+Jordan,Johnson,5380,Female,Asian alone,Not Hispanic or Latino,"$74,524.45",2064.5,1/11/2023,,Craft Worker (formerly Craft Worker (Skilled)),Maintenance Electrician,DeWitt County,H,36.50,Y
+Taylor,Wilson,5453,Male,Middle Eastern or North African,Not Hispanic or Latino,60490,2112,2/12/2024,,Operative (formerly Operative (Semi-skilled)),CNC Machine Operator,La Salle,H,26.25,Y
+Morgan,Martin,5526,Non-Binary,Two or more races,Not Hispanic or Latino,45814,2024,3/13/2025,,Laborer or Helper (formerly Laborer (Unskilled)),Warehouse Handler,Knox ,H,20.50,Y
+Casey,Allen,5599,Female,American Indian or Alaskan Native alone,Not Hispanic or Latino,40160,2125,4/14/2019,,Service Worker,Facilities Custodian,Rock Island,H ,19.00,N
+Alex,Garcia,5672,Male,Native Hawaiian or Other Pacific Islander Alone,Not Hispanic or Latino,"$222,864.45",2080,5/15/2020,,Executive/Senior Level Official or Manager,Chief Operating Officer,Cook,S,,N
+Riley,Davis,5745,Female,White alone,Not Hispanic or Latino,183974,2080,6/16/2021,,Executive/Senior Level Official or Manager,VP of Operations,DuPage,S,,N
+Devon,White,5818,Male,White alone,Not Hispanic or Latino,115786,,7/17/2022,,First/Mid-Level Official or Manager,Regional Manager,Lake,S,,N
+Avery,Walker,5891,Female,White alone,Not Hispanic or Latino,86460,2080,8/18/2023,,First/Mid-Level Official or Manager,Operations Supervisor,Will,S,,N
+Quinn,Nguyen,5964,Male,Black or African American alone,Not Hispanic or Latino,"$124,507.45",2080,9/19/2024,,Professional,Software Engineer,Kane,S,,N
+Skyler,Martinez,6037,Non-Binary,Black or African American alone,Not Hispanic or Latino,98488,,10/20/2025,,Professional,Senior Accountant,Sangamon,S,,N
+Elena,Thomas,6110,Female,Hispanic or Latino of any race,Hispanic or Latino,72881,2080,11/21/2019,,Professional,HR Generalist,Champaign,S,,N
+Marcus,Lewis,6183,Male,Hispanic or Latino of any race,Hispanic or Latino,54452,2047,12/22/2020,,Technician,Quality Technician,Peoria,H,27.50,N
+Priya,Scott,6256,Female,Asian alone,Not Hispanic or Latino,"$60,290.45",1985,1/23/2021,,Technician,IT Support Specialist,McLean,H ,29.25,N
+Carlos,OConnor,6329,Male,Asian alone,Not Hispanic or Latino,98127,2080,2/24/2022,,Sales Worker,Account Executive,Winnebago,S,,N
+Hannah,Moore,6402,Female,Middle Eastern or North African,Not Hispanic or Latino,55877,1961,3/25/2023,,Administrative Support Worker,Payroll Coordinator,Madison,H,25.00,N
+David,Thompson,6475,Male,Two or more races,Not Hispanic or Latino,52310,2107.5,4/1/2024,,Administrative Support Worker,Office Administrator,St Clair,H,23.00,N
+Sofia,King,6548,Non-Binary,American Indian or Alaskan Native alone,Not Hispanic or Latino,"$78,368.45",1988,5/2/2025,8/15/2026,Craft Worker (formerly Craft Worker (Skilled)),Maintenance Electrician,DeWitt County,H,36.50,Y
+Isaiah,Kim,6621,Female,Native Hawaiian or Other Pacific Islander Alone,Not Hispanic or Latino,60162,1941,6/3/2019,,Operative (formerly Operative (Semi-skilled)),CNC Machine Operator,La Salle,H,26.25,Y
+Mei,Miller,6694,Male,White alone,Not Hispanic or Latino,47946,1831,7/4/2020,,Laborer or Helper (formerly Laborer (Unskilled)),Warehouse Handler,Knox ,H,20.50,Y
+Noah,Harris,6767,Female,White alone,Not Hispanic or Latino,38512,2130,8/5/2021,,Service Worker,Facilities Custodian,Rock Island,H,19.00,N
+Camila,Young,6840,Male,White alone,Not Hispanic or Latino,"$195,523.45",2080,9/6/2022,,Executive/Senior Level Official or Manager,Chief Operating Officer,Cook,S,,N
+Ethan,Patel,6913,Female,Black or African American alone,Not Hispanic or Latino,173660,,10/7/2023,,Executive/Senior Level Official or Manager,VP of Operations,DuPage,S,,N
+Nadia,Brown,6986,Male,Black or African American alone,Not Hispanic or Latino,118479,2080,11/8/2024,,First/Mid-Level Official or Manager,Regional Manager,Lake,S,,N
+Liam,Jackson,7059,Non-Binary,Hispanic or Latino of any race,Hispanic or Latino,86851,2080,12/9/2025,,First/Mid-Level Official or Manager,Operations Supervisor,Will,S,,N
+Chloe,Robinson,7132,Female,Hispanic or Latino of any race,Hispanic or Latino,"$131,648.45",,1/10/2019,,Professional,Software Engineer,Kane,S,,N
+Omar,Torres,7205,Male,Asian alone,Not Hispanic or Latino,89549,2080,2/11/2020,,Professional,Senior Accountant,Sangamon,S,,N
+Grace,Williams,7278,Female,Asian alone,Not Hispanic or Latino,70215,2080,3/12/2021,,Professional,HR Generalist,Champaign,S,,N
+Lucas,Anderson,7351,Male,Middle Eastern or North African,Not Hispanic or Latino,64479,1826,4/13/2022,,Technician,Quality Technician,Peoria,H,27.50,N
+Aaliyah,Clark,7424,Female,Two or more races,Not Hispanic or Latino,"$68,362.45",2144,5/14/2023,,Technician,IT Support Specialist,McLean,H,29.25,N
+Ben,Wright,7497,Male,American Indian or Alaskan Native alone,Not Hispanic or Latino,77928,2080,6/15/2024,,Sales Worker,Account Executive,Winnebago,S,,N
+Jordan,Johnson,7570,Non-Binary,Native Hawaiian or Other Pacific Islander Alone,Not Hispanic or Latino,55834,2051.5,7/16/2025,,Administrative Support Worker,Payroll Coordinator,Madison,H ,25.00,N
+Taylor,Wilson,7643,Female,White alone,Not Hispanic or Latino,52805,1991,8/17/2019,,Administrative Support Worker,Office Administrator,St Clair,H,23.00,N
+Morgan,Martin,7716,Male,White alone,Not Hispanic or Latino,"$82,327.45",2143,9/18/2020,,Craft Worker (formerly Craft Worker (Skilled)),Maintenance Electrician,DeWitt County,H,36.50,Y
+Casey,Allen,7789,Female,White alone,Not Hispanic or Latino,63924,1869,10/19/2021,,Operative (formerly Operative (Semi-skilled)),CNC Machine Operator,La Salle,H,26.25,Y
+Alex,Garcia,7862,Male,Black or African American alone,Not Hispanic or Latino,42254,1998,11/20/2022,,Laborer or Helper (formerly Laborer (Unskilled)),Warehouse Handler,Knox ,H,20.50,Y
+Riley,Davis,7935,Female,Black or African American alone,Not Hispanic or Latino,42373,2069.5,12/21/2023,8/15/2026,Service Worker,Facilities Custodian,Rock Island,H,19.00,N
+Devon,White,8008,Male,Hispanic or Latino of any race,Hispanic or Latino,"$203,032.45",,1/22/2024,,Executive/Senior Level Official or Manager,Chief Operating Officer,Cook,S,,N
+Avery,Walker,8081,Non-Binary,Hispanic or Latino of any race,Hispanic or Latino,188077,2080,2/23/2025,,Executive/Senior Level Official or Manager,VP of Operations,DuPage,S,,N
+Quinn,Nguyen,8154,Female,Asian alone,Not Hispanic or Latino,125147,2080,3/24/2019,,First/Mid-Level Official or Manager,Regional Manager,Lake,S,,N
+Skyler,Martinez,8227,Male,Asian alone,Not Hispanic or Latino,88275,,4/25/2020,,First/Mid-Level Official or Manager,Operations Supervisor,Will,S,,N
+Elena,Thomas,8300,Female,Middle Eastern or North African,Not Hispanic or Latino,"$122,973.45",2080,5/1/2021,,Professional,Software Engineer,Kane,S,,N
+Marcus,Lewis,8373,Male,Two or more races,Not Hispanic or Latino,90232,2080,6/2/2022,,Professional,Senior Accountant,Sangamon,S,,N
+Priya,Scott,8446,Female,American Indian or Alaskan Native alone,Not Hispanic or Latino,72958,,7/3/2023,,Professional,HR Generalist,Champaign,S,,N
+Carlos,OConnor,8519,Male,Native Hawaiian or Other Pacific Islander Alone,Not Hispanic or Latino,56139,2002,8/4/2024,,Technician,Quality Technician,Peoria,H,27.50,N
+Hannah,Moore,8592,Non-Binary,White alone,Not Hispanic or Latino,"$64,359.45",2011,9/5/2025,,Technician,IT Support Specialist,McLean,H,29.25,N

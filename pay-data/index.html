@@ -154,7 +154,7 @@
   <div class="pdr-app" id="main">
 <header class="top">
   <div class="brand">Steadfeed <span>Pay Data Report Builder</span></div>
-  <nav class="top-links"><a href="soc-lookup/">Free SOC code lookup</a> <a href="#pricing">Pricing</a> <a href="#licenseBox">Have a license key?</a></nav>
+  <nav class="top-links"><a href="soc-lookup/">Free SOC code lookup</a> <a href="illinois/">Illinois EPRC Builder</a> <a href="illinois/preflight/">Free Illinois Pre-Flight Checker</a> <a href="#pricing">Pricing</a> <a href="#licenseBox">Have a license key?</a></nav>
   <div class="badge-free" id="tierBadge">Free · browser-only</div>
 </header>
 
@@ -185,9 +185,9 @@
 <section class="store" id="pricing">
   <div class="pricing-early" id="early-access">
     <div class="price-plans">
-      <p class="price-kicker">Early-bird advance order pricing</p>
+      <p class="price-kicker">Steadfeed Compliance Suite · Early-bird advance order pricing</p>
       <p class="no-pay-note">Lock in the early-bird price now. Prices shown in US dollars. Company buyers in the EU can add their VAT ID at checkout.</p>
-      <div class="price-grid two">
+      <div class="price-grid">
         <article class="price-card" id="planCa">
           <h3>California Pay Data Pass (SB 464)</h3>
           <p class="price-amt"><b>$149</b> <span>early bird</span> <s>$179</s> <span>regular</span></p>
@@ -200,7 +200,7 @@
           <a class="buy-btn" id="buyCa" data-plan="ca" href="#pricing">Buy California Pass — $149</a>
           <p class="buy-note" id="buyCaNote"></p>
         </article>
-        <article class="price-card featured" id="planBundle">
+        <article class="price-card" id="planBundle">
           <p class="plan-tag">California + EU</p>
           <h3>California + EU Bundle Pass (SB 464 + EU Article 9)</h3>
           <p class="price-amt"><b>$199</b> <span>early bird</span> <s>$229</s> <span>regular</span></p>
@@ -212,8 +212,34 @@
           <a class="buy-btn" id="buyBundle" data-plan="bundle" href="#pricing">Buy CA + EU Bundle — $199</a>
           <p class="buy-note" id="buyBundleNote"></p>
         </article>
+        <article class="price-card" id="planIl">
+          <p class="plan-tag">Illinois EPRC</p>
+          <h3>Illinois EPRC Pass</h3>
+          <p class="price-amt"><b>$149</b> <span>early bird</span> <s>$179</s> <span>regular</span></p>
+          <ul class="plan-list">
+            <li>Exact 16-column Illinois IDOL upload CSV and Excel audit workbook</li>
+            <li>Fixes SSN leading zeros, stray spaces and $100 wage rounding</li>
+            <li>102-county check and January 1, 2027 demographic blocker checklist</li>
+            <li><a href="illinois/">Open the Illinois EPRC Builder</a> · <a href="illinois/preflight/">Free Pre-Flight Checker</a></li>
+          </ul>
+          <a class="buy-btn" id="buyIl" data-plan="il" href="https://buy.stripe.com/cNicN50vr3ILfDC96A38402" rel="noopener">Buy Illinois EPRC Pass — $149</a>
+          <p class="buy-note" id="buyIlNote"></p>
+        </article>
+        <article class="price-card featured" id="planSuite">
+          <p class="plan-tag">Best value · CA + IL + EU</p>
+          <h3>Steadfeed Compliance Suite (CA + IL + EU)</h3>
+          <p class="price-amt"><b>$249</b> <span>early bird</span> <s>$299</s> <span>regular</span></p>
+          <ul class="plan-list">
+            <li>Everything in the California + EU Bundle</li>
+            <li>Full Illinois EPRC builder and Compliance Statement prep sheet</li>
+            <li>One license key unlocks both builders</li>
+            <li>Unlimited re-runs for Reporting Year 2026</li>
+          </ul>
+          <a class="buy-btn" id="buySuite" data-plan="suite" href="https://buy.stripe.com/28EeVdgup5QT9febeI38403" rel="noopener">Buy Compliance Suite — $249</a>
+          <p class="buy-note" id="buySuiteNote"></p>
+        </article>
       </div>
-      <p class="muted small">One-time passes, billed in USD by Steadfeed through Stripe. Early-bird pricing runs through the February 2027 official CRD template release; after that, $179 and $229. Your license key arrives by email from hello@getsteadfeed.com right after purchase.</p>
+      <p class="muted small">One-time passes, billed in USD by Steadfeed through Stripe. Early-bird pricing runs through the February 2027 official CRD template release; after that, $179, $229, $179 and $299. Your license key arrives by email from hello@getsteadfeed.com right after purchase.</p>
     </div>
   </div>
 

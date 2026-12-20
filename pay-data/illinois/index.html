@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Illinois EPRC Report Builder (2027) — Steadfeed Compliance Suite</title>
+  <meta name="description" content="Browser-only Illinois Equal Pay Registration Certificate (EPRC) CSV builder: exact 16-column IDOL file, leading-zero SSNs preserved, January 1, 2027 demographic checks. Employee names and last-4 SSNs never leave your browser.">
+  <meta name="theme-color" content="#0b1020">
+  <link rel="canonical" href="https://getsteadfeed.com/pay-data/illinois/">
+  <link rel="icon" href="/assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+  <meta property="og:url" content="https://getsteadfeed.com/pay-data/illinois/">
+  <meta property="og:title" content="Illinois EPRC Report Builder (2027) — Steadfeed Compliance Suite">
+  <meta property="og:description" content="Browser-only Illinois Equal Pay Registration Certificate (EPRC) CSV builder: exact 16-column IDOL file, leading-zero SSNs preserved, January 1, 2027 demographic checks. Employee names and last-4 SSNs never leave your browser.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://getsteadfeed.com/assets/og-getsteadfeed.png">
+  <meta property="og:image:alt" content="Steadfeed: small, practical web and data tools.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Illinois EPRC Report Builder (2027) — Steadfeed Compliance Suite">
+  <meta name="twitter:description" content="Browser-only Illinois Equal Pay Registration Certificate (EPRC) CSV builder: exact 16-column IDOL file, leading-zero SSNs preserved, January 1, 2027 demographic checks. Employee names and last-4 SSNs never leave your browser.">
+  <meta name="twitter:image" content="https://getsteadfeed.com/assets/og-getsteadfeed.png">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/styles.css">
+  <link rel="stylesheet" href="../css/app.css">
+  <link rel="stylesheet" href="il-app.css">
+  <script>document.documentElement.className="js"</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="/" aria-label="Steadfeed home"><img class="logo" src="/assets/getsteadfeed-logo-light.png" alt="getsteadfeed" width="210" height="42"></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg class="icon i-open" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg><svg class="icon i-close" aria-hidden="true" focusable="false"><use href="#i-x"/></svg></button>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+        <span class="nav-links"><a href="/#products">Products</a><a href="/#hr">For HR</a><a href="/autopilot/">Autopilot</a><a href="/pay-data/" aria-current="page">Pay data</a></span>
+        <a class="btn btn-sm" href="mailto:hello@getsteadfeed.com">Email us <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
+      </nav>
+    </div>
+  </header>
+  <svg width="0" height="0" aria-hidden="true" focusable="false"><defs>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/></symbol>
+  </defs></svg>
+
+  <div class="pdr-app" id="main">
+<header class="top">
+  <div class="brand">Steadfeed <span>Compliance Suite · Illinois EPRC</span></div>
+  <nav class="top-links">
+    <a href="preflight/">Free Pre-Flight Checker</a>
+    <a href="../index.html">California &amp; EU Builder</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#licenseBox">Have a license key?</a>
+  </nav>
+  <div class="badge-free" id="tierBadge">Demo / Free Preview · browser-only</div>
+</header>
+
+<div class="privacy-bar" id="privacyBar">
+  <strong>Names and last-4 SSNs never leave your browser — 100% client-side calculation.</strong> Your payroll file is read, cleaned, and exported strictly on your device. Zero uploads, zero server storage, zero network requests during processing.
+</div>
+
+<div class="disclaimer" id="disclaimerTop">
+  <strong>Formatting and checking aid, not legal advice; you upload to the IDOL portal yourself.</strong> Aligned to IDOL’s October 6, 2026 employee import template and January 1, 2027 zero-tolerance demographic rules. Review results with your HR lead or counsel before certifying.
+</div>
+
+<section class="il-hero" id="intro">
+  <p class="il-kicker">Steadfeed Compliance Suite · Illinois EPRC (100+ Illinois Employees)</p>
+  <h1>Build an upload-ready 16-column Illinois EPRC file in minutes — without uploading a single SSN.</h1>
+  <p class="lede">Automatically preserves leading-zero SSNs, scrubs stray spaces that crash IDOL uploads, rounds W-2 Box 5 wages to the nearest $100, validates all 102 Illinois counties, enforces one-title-one-category rules, and flags every Jan 1, 2027 demographic blocker before you risk your $150 filing fee.</p>
+  <div class="hero-actions">
+    <button type="button" id="btnHeroDemo" class="hero-btn">Try Sample Illinois Dataset (108 rows)</button>
+    <button type="button" id="btnHeroDrop" class="hero-btn secondary">Upload Your Payroll Sheet</button>
+    <a class="hero-link" href="preflight/">Already have an IDOL CSV? Run the Free Pre-Flight Checker →</a>
+  </div>
+  <p class="il-warm-note"><strong>We’ve got your back.</strong> You don’t need to spend $15,000 on an enterprise vendor to stay compliant. For the cost of a nice brunch with friends, Steadfeed turns a messy payroll export into a clean, IDOL-ready file right inside your browser.</p>
+</section>
+
+<nav class="steps no-print" id="stepNav" aria-label="Builder steps">
+  <button type="button" class="active" data-step="load">1. Load Payroll</button>
+  <button type="button" data-step="map">2. Map &amp; Settings</button>
+  <button type="button" data-step="demo">3. Demographics <span class="step-badge" id="badgeDemo">0</span></button>
+  <button type="button" data-step="titles">4. Job Classifications <span class="step-badge ok" id="badgeTitles">0</span></button>
+  <button type="button" data-step="statement">5. Compliance Statement</button>
+  <button type="button" data-step="export">6. Export IDOL CSV</button>
+</nav>
+
+<main>
+  <!-- STEP 1: LOAD -->
+  <section class="step active" id="step-load">
+    <h2>Step 1: Load Your Illinois Payroll Sheet</h2>
+    <p class="muted">Drop any CSV, XLS, or XLSX payroll export (or an existing IDOL template). Everything stays on your computer.</p>
+    <div class="row toolbar">
+      <label class="file">
+        <strong>Choose Payroll File (.csv, .xls, .xlsx)</strong>
+        <input type="file" id="fileInput" accept=".csv,.xls,.xlsx">
+      </label>
+      <button type="button" id="btnLoadDemo">Load Sample Illinois Dataset (108 rows)</button>
+    </div>
+    <div class="status" id="loadStatus" role="status" aria-live="polite"></div>
+
+    <div id="loadSummaryWrap" hidden>
+      <div class="kpi-grid" id="loadKpis"></div>
+      <h3>Automatic IDOL Cleanup Applied</h3>
+      <div class="fix-pills" id="fixPills"></div>
+      <div id="multiRowNotice"></div>
+      <div class="row">
+        <button type="button" id="btnGoMap">Continue to Step 2: Map &amp; Settings →</button>
+        <button type="button" class="secondary" id="btnGoDemoFromLoad">Jump to Jan 2027 Demographic Check →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- STEP 2: MAP & SETTINGS -->
+  <section class="step" id="step-map">
+    <h2>Step 2: Verify Column Mapping &amp; IDOL Rules</h2>
+    <p class="muted">Confirm each of the 16 official IDOL columns maps to the right column in your file. Termination Date is optional ("if applicable").</p>
+
+    <div class="setting-card">
+      <h3>Illinois EPRC Filing Settings</h3>
+      <div class="row">
+        <label>Reporting Calendar Year
+          <input type="number" id="optYear" value="2026" min="2023" max="2030">
+        </label>
+        <label>Salaried BaseHourlyRate Export
+          <select id="optSalariedRate">
+            <option value="zero" selected>Export 0 (Default — Oct 6, 2026 IDOL Template &amp; Slides)</option>
+            <option value="blank">Export Blank (Alternative — IDOL FAQ 12)</option>
+          </select>
+        </label>
+        <label>Salaried Hours Helper (when blank)
+          <select id="optFillSalaried">
+            <option value="yes" selected>Auto-estimate from full-time yearly hours (prorated by dates)</option>
+            <option value="no">Leave blank &amp; flag missing hours</option>
+          </select>
+        </label>
+        <label>Full-Time Salaried Annual Hours
+          <input type="number" id="optFullHours" value="2080" min="500" max="3000" step="10">
+        </label>
+      </div>
+      <p class="muted small">When salaried hours are auto-estimated, the assumption is clearly labeled in your summary so HR can adjust any part-time or custom-schedule agreements before uploading.</p>
+    </div>
+
+    <div class="map-grid" id="mapGrid"></div>
+    <div class="row">
+      <button type="button" id="btnApplyMap">Apply Mapping &amp; Re-Validate</button>
+      <button type="button" class="secondary" id="btnGoDemo">Continue to Step 3: Demographics →</button>
+    </div>
+  </section>
+
+  <!-- STEP 3: DEMOGRAPHICS (JAN 1, 2027 ZERO TOLERANCE) -->
+  <section class="step" id="step-demo">
+    <h2>Step 3: Jan 1, 2027 Zero-Tolerance Demographic Check</h2>
+    <p class="muted">Starting <strong>January 1, 2027</strong>, the IDOL portal rejects any CSV with blank demographics or <em>"Prefer(s) not to identify"</em>. Steadfeed never guesses demographic values — use this checklist to resolve flagged rows from employment records or observer identification (IDOL FAQ 21) or prepare an explanatory upload (FAQ 22).</p>
+
+    <div id="demoAlert"></div>
+    <div class="table-wrap" id="demoTableWrap" hidden>
+      <table class="data" id="demoTable">
+        <thead>
+          <tr>
+            <th>Row</th>
+            <th>Employee</th>
+            <th>SSN (Last 4)</th>
+            <th>Job Title</th>
+            <th>Flagged Value(s)</th>
+            <th>Resolve Manually (HR / Employment Record / Observer ID)</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <div class="setting-card">
+      <h3>IDOL FAQ 21 &amp; 22 Resolution Checklist</h3>
+      <ul>
+        <li><strong>Step A — Employment Records:</strong> Check onboarding, I-9/HRIS, or prior self-identification forms on file.</li>
+        <li><strong>Step B — Observer Identification:</strong> If an employee declined to self-identify, IDOL FAQ 21 permits employers to use observer identification for Gender and Race/Ethnicity.</li>
+        <li><strong>Step C — Explanatory Note (Optional):</strong> If special circumstances apply (such as remote employees never seen in person or multiple concurrent pay rates), upload a brief explanatory PDF alongside your CSV in the IDOL portal (FAQ 22).</li>
+      </ul>
+    </div>
+
+    <div class="row">
+      <button type="button" id="btnGoTitles">Continue to Step 4: Job Classifications →</button>
+    </div>
+  </section>
+
+  <!-- STEP 4: JOB CLASSIFICATIONS (ONE TITLE = ONE CATEGORY) -->
+  <section class="step" id="step-titles">
+    <h2>Step 4: Job Title → 10 IDOL Job Classifications</h2>
+    <p class="muted">IDOL enforces <strong>one unique Job Title = one Job Classification</strong> across your entire file. Review every unique title below and confirm it maps to the exact Oct 6, 2026 IDOL wording (including the <code>(formerly ...)</code> labels for Craft Worker, Operative, and Laborer or Helper).</p>
+
+    <div id="titleAlert"></div>
+    <div class="table-wrap">
+      <table class="data" id="titleTable">
+        <thead>
+          <tr>
+            <th>Job Title</th>
+            <th>Rows</th>
+            <th>Status</th>
+            <th>Assigned IDOL JobClassification (Exact Template String)</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <div class="row">
+      <button type="button" id="btnGoStatement">Continue to Step 5: Compliance Statement Prep →</button>
+    </div>
+  </section>
+
+  <!-- STEP 5: 6-POINT COMPLIANCE STATEMENT PREP SHEET -->
+  <section class="step" id="step-statement">
+    <h2>Step 5: Equal Pay Compliance Statement — 6-Point Officer Prep Sheet</h2>
+    <p class="muted">Since August 2025, the Equal Pay Compliance Statement is completed as a web form inside the IDOL portal by a corporate officer, legal counsel, or authorized agent (FAQ 17). Use this prep sheet to review your pay-gap data by category and draft your required Items 5 &amp; 6 answers before logging into the portal.</p>
+
+    <h3>Category Pay-Gap Check (Supports Item 2 Certification)</h3>
+    <p class="muted small">Compares average rounded W-2 Box 5 wages within each of the 10 IDOL job categories. Categories with a ≥5% gap are highlighted for HR/counsel review of mitigating factors (tenure, location, merit, shift, etc.).</p>
+    <div class="table-wrap">
+      <table class="data" id="gapTable">
+        <thead>
+          <tr>
+            <th>IDOL Job Classification</th>
+            <th>Rows</th>
+            <th>Male Avg</th>
+            <th>Female Avg</th>
+            <th>Gender Gap</th>
+            <th>White Non-Hisp Avg</th>
+            <th>Minority Avg</th>
+            <th>Minority Gap</th>
+            <th>Review</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <h3>The 6 Statutory Certifications (IDOL FAQ 17)</h3>
+    <div id="statementList"></div>
+
+    <div class="row no-print">
+      <button type="button" id="btnCopyStatement">Copy 6-Point Prep Sheet</button>
+      <button type="button" class="secondary" id="btnPrintStatement">Print Officer Packet</button>
+      <button type="button" id="btnGoExport">Continue to Step 6: Export IDOL CSV →</button>
+    </div>
+    <div class="status" id="stmtStatus" role="status" aria-live="polite"></div>
+  </section>
+
+  <!-- STEP 6: EXPORT -->
+  <section class="step" id="step-export">
+    <h2>Step 6: Export Exact 16-Column IDOL CSV</h2>
+    <p class="muted">Exact headers in exact IDOL order: <code class="mono">FirstName,LastName,SSN,Gender,Race,Ethnicity,Wages,HoursWorked,HireDate,TerminationDate,JobClassification,JobTitle,County,PaidHS,BaseHourlyRate,CBAYN</code></p>
+
+    <div id="exportAlert"></div>
+    <div class="gate-box" id="exportGate">
+      <strong>Demo / Free Preview Mode:</strong> You can inspect every cleaned row, resolve demographics, and run the 6-point Compliance Statement prep sheet for free. Unlock with an <strong>Illinois EPRC Pass ($149 early bird)</strong> or <strong>Steadfeed Compliance Suite ($249 early bird)</strong> license key to download the final IDOL upload CSV and Excel workbook.
+    </div>
+
+    <div class="row toolbar">
+      <button type="button" id="btnExportCsv">Download IDOL Upload CSV (16 Columns)</button>
+      <button type="button" class="secondary" id="btnExportXlsx">Download Audit Workbook (.xlsx)</button>
+      <button type="button" class="secondary" id="btnRunSelfPreflight">Run Built-In Pre-Flight Verification</button>
+    </div>
+    <div class="status" id="exportStatus" role="status" aria-live="polite"></div>
+
+    <h3>Cleaned Output Preview (First 15 Rows)</h3>
+    <div class="table-wrap">
+      <table class="data" id="previewTable">
+        <thead></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- PRICING & LICENSE -->
+  <section class="store no-print" id="pricing">
+    <div class="pricing-early">
+      <div class="price-plans">
+        <p class="price-kicker">Steadfeed Compliance Suite · Early-Bird Pricing</p>
+        <p class="no-pay-note">Simple, flat one-time passes in USD. Zero enterprise sales calls, zero per-employee fees, and zero payroll uploads.</p>
+        <div class="price-grid four">
+          <article class="price-card" id="planIl">
+            <p class="plan-tag">Illinois EPRC</p>
+            <h3>Illinois EPRC Pass</h3>
+            <p class="price-amt"><b>$149</b> <span>early bird</span> <s>$179</s> <span>regular</span></p>
+            <ul class="plan-list">
+              <li>Exact 16-column IDOL CSV &amp; Excel audit workbook</li>
+              <li>Auto-fixes SSN leading zeros, stray spaces &amp; $100 wage rounding</li>
+              <li>102-county check + Jan 1, 2027 demographic blocker checklist</li>
+              <li>6-point Compliance Statement officer prep sheet</li>
+            </ul>
+            <a class="buy-btn" id="buyIl" data-plan="il" href="https://buy.stripe.com/cNicN50vr3ILfDC96A38402" rel="noopener">Buy Illinois Pass — $149</a>
+            <p class="buy-note" id="buyIlNote">Secure checkout by Stripe. Your license key arrives by email from hello@getsteadfeed.com.</p>
+          </article>
+
+          <article class="price-card featured" id="planSuite">
+            <p class="plan-tag">Best Value · All-In-One</p>
+            <h3>Steadfeed Compliance Suite (CA + IL + EU)</h3>
+            <p class="price-amt"><b>$249</b> <span>early bird</span> <s>$299</s> <span>regular</span></p>
+            <ul class="plan-list">
+              <li>Full <strong>Illinois EPRC</strong> builder &amp; Compliance Statement prep</li>
+              <li>Full <strong>California SB 464</strong> 23-SOC Pay Data builder + audit trail</li>
+              <li>Full <strong>EU Article 9</strong> gender pay gap export &amp; printable report</li>
+              <li>Unlimited browser-only runs for Reporting Year 2026</li>
+            </ul>
+            <a class="buy-btn" id="buySuite" data-plan="suite" href="https://buy.stripe.com/28EeVdgup5QT9febeI38403" rel="noopener">Buy Compliance Suite — $249</a>
+            <p class="buy-note" id="buySuiteNote">Secure checkout by Stripe. Your license key arrives by email from hello@getsteadfeed.com.</p>
+          </article>
+
+          <article class="price-card" id="planCa">
+            <p class="plan-tag">California Only</p>
+            <h3>California Pay Data Pass (SB 464)</h3>
+            <p class="price-amt"><b>$149</b> <span>early bird</span> <s>$179</s> <span>regular</span></p>
+            <ul class="plan-list">
+              <li>Map job titles to California’s 23 SOC categories</li>
+              <li>Preliminary 22-column workbook + free Feb 2027 CRD upgrade</li>
+              <li>Defensible SOC mapping audit trail</li>
+            </ul>
+            <a class="buy-btn" id="buyCa" data-plan="ca" href="../index.html#pricing">View California Pass — $149</a>
+            <p class="buy-note">Available in the California Pay Data Builder.</p>
+          </article>
+
+          <article class="price-card" id="planBundle">
+            <p class="plan-tag">California + EU</p>
+            <h3>California + EU Bundle Pass</h3>
+            <p class="price-amt"><b>$199</b> <span>early bird</span> <s>$229</s> <span>regular</span></p>
+            <ul class="plan-list">
+              <li>Everything in the California Pay Data Pass</li>
+              <li>Full EU Article 9 gender pay gap export &amp; printable report</li>
+            </ul>
+            <a class="buy-btn" id="buyBundle" data-plan="bundle" href="../index.html#pricing">View CA + EU Bundle — $199</a>
+            <p class="buy-note">Available in the California &amp; EU Builder.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+
+    <div class="license-box" id="licenseBox">
+      <h3>Have a Steadfeed license key?</h3>
+      <p class="muted small">Paste your Illinois EPRC Pass or Steadfeed Compliance Suite key below. Verification happens locally in your browser via Ed25519.</p>
+      <div class="row">
+        <input type="text" id="licenseInput" placeholder="SFPD1.eyJ2IjoxLCJwIjoicGF5LWRhdGEi..." size="52">
+        <button type="button" id="btnUnlock">Unlock Exports</button>
+        <button type="button" class="secondary" id="btnClearLicense" hidden>Clear Key</button>
+      </div>
+      <div class="status" id="licenseStatus" role="status" aria-live="polite"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="app-footer">
+  <p><strong>Formatting and checking aid, not legal advice; you upload to the IDOL portal yourself.</strong> Steadfeed is a software company, not a law firm, and does not file with the Illinois Department of Labor.</p>
+  <p class="muted">Aligned to IDOL Employee Import Template (last modified October 6, 2026) and U.S. Census Bureau 102 Illinois Counties list. Re-verify template headers on or after January 1, 2027.</p>
+  <p class="muted">Steadfeed Compliance Suite · getsteadfeed.com · hello@getsteadfeed.com · Cottage Grove, Oregon</p>
+</footer>
+</div>
+
+<script src="../vendor/xlsx.full.min.js"></script>
+<script src="il-store-config.js"></script>
+<script src="il-engine.js"></script>
+<script src="il-app.js"></script>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="wordmark" href="/" aria-label="Steadfeed home"><img class="logo" src="/assets/getsteadfeed-logo-light.png" alt="getsteadfeed" width="210" height="42"></a>
+          <p>Small, practical web and data tools. Cottage Grove, Oregon. This tool runs entirely in your browser. Payroll is not uploaded. This page uses no cookies and no analytics.</p>
+          <p>Email is the fastest way to reach us: <a href="mailto:hello@getsteadfeed.com">hello@getsteadfeed.com</a>. We reply within one business day.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="/#products">Products</a>
+          <a href="/autopilot/">Autopilot</a>
+          <a href="/pay-data/">Pay data</a>
+          <a href="/pay-transparency/laws/">Laws by state</a>
+          <a href="/pay-transparency/checker/">Free checker</a>
+          <a href="/#hr">For HR</a>
+          <a href="/#about">About</a>
+          <a href="/privacy.html">Privacy</a>
+          <a href="mailto:hello@getsteadfeed.com">hello@getsteadfeed.com</a>
+        </nav>
+      </div>
+      <p class="footer-legal">Product and platform names are trademarks of their respective owners. Steadfeed is not affiliated with or endorsed by them. Tool results are informational and are not legal advice or compliance certificates. This tool does not file with CRD or any EU authority. © 2026 Steadfeed. Cottage Grove, Oregon.</p>
+    </div>
+  </footer>
+  <script src="/assets/site.js" defer></script>
+</body>
+</html>

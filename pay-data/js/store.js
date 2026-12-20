@@ -6,11 +6,12 @@
   const $ = (id) => document.getElementById(id);
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const LS = CFG.licenseStorageKey || 'steadfeed.paydata.license';
+  const IL_LS = CFG.ilLicenseStorageKey || 'steadfeed.ileprc.license';
   const YEAR = CFG.reportingYear || 2026;
-  const TIER_NAME = { free: 'Free', ca: 'California Pay Data Pass', bundle: 'California + EU Bundle Pass' };
+  const TIER_NAME = { free: 'Free', ca: 'California Pay Data Pass', bundle: 'California + EU Bundle Pass', suite: 'Steadfeed Compliance Suite (CA + IL + EU)' };
 
   const L = { tier: 'free', year: null, ref: '', key: '' };
-  const allows = (need) => need === 'ca' ? (L.tier === 'ca' || L.tier === 'bundle') : L.tier === 'bundle';
+  const allows = (need) => need === 'ca' ? (L.tier === 'ca' || L.tier === 'bundle' || L.tier === 'suite') : (L.tier === 'bundle' || L.tier === 'suite');
 
   // ---------- pricing links ----------
   function wireBuy(id, noteId, url, label) {
@@ -23,6 +24,8 @@
   const P = CFG.prices || { ca: { early: 149 }, bundle: { early: 199 } };
   wireBuy('buyCa', 'buyCaNote', CFG.STRIPE_LINK_CA_EARLY, 'Buy California Pass — $' + P.ca.early);
   wireBuy('buyBundle', 'buyBundleNote', CFG.STRIPE_LINK_BUNDLE_EARLY, 'Buy CA + EU Bundle — $' + P.bundle.early);
+  if (P.il) wireBuy('buyIl', 'buyIlNote', CFG.STRIPE_LINK_IL_EARLY, 'Buy Illinois EPRC Pass — $' + P.il.early);
+  if (P.suite) wireBuy('buySuite', 'buySuiteNote', CFG.STRIPE_LINK_SUITE_EARLY, 'Buy Compliance Suite — $' + P.suite.early);
 
   // ---------- hero buttons ----------
   if ($('btnHeroDemo')) $('btnHeroDemo').addEventListener('click', () => $('btnDemo').click());
@@ -70,7 +73,9 @@
   // ---------- license ----------
   function setStatus(msg, cls) { const st = $('licenseStatus'); if (st) { st.className = 'license-status ' + (cls || ''); st.textContent = msg; } }
   function unlockedMsg() {
-    return L.tier === 'bundle'
+    return L.tier === 'suite'
+      ? 'Unlocked: Steadfeed Compliance Suite (Reporting Year ' + L.year + '). California workbook, SOC audit trail, and EU Article 9 export are available. The same key also unlocks the Illinois EPRC Report Builder at /pay-data/illinois/.'
+      : L.tier === 'bundle'
       ? 'Unlocked: California + EU Bundle Pass (Reporting Year ' + L.year + '). California workbook, SOC audit trail, and EU Article 9 export are available.'
       : 'Unlocked: California Pay Data Pass (Reporting Year ' + L.year + '). California workbook and SOC audit trail are available. The EU Article 9 export needs the CA + EU Bundle.';
   }
@@ -78,13 +83,13 @@
     const res = await window.SteadfeedLicense.verify(key, CFG.licensePublicKey, { year: YEAR });
     if (!res.ok) { setStatus(res.message, 'bad'); return res; }
     L.tier = res.tier; L.year = res.year; L.ref = res.ref; L.key = res.key;
-    if (persist) { try { localStorage.setItem(LS, res.key); } catch (e) { /* private mode */ } }
+    if (persist) { try { localStorage.setItem(LS, res.key); if (res.tier === 'suite') localStorage.setItem(IL_LS, res.key); } catch (e) { /* private mode */ } }
     if ($('licenseInput')) $('licenseInput').value = res.key;
     setStatus(unlockedMsg(), 'ok'); renderGates();
     return res;
   }
   function clearKey() {
-    try { localStorage.removeItem(LS); } catch (e) { /* ignore */ }
+    try { localStorage.removeItem(LS); if (localStorage.getItem(IL_LS) === L.key) localStorage.removeItem(IL_LS); } catch (e) { /* ignore */ }
     L.tier = 'free'; L.year = null; L.ref = ''; L.key = '';
     if ($('licenseInput')) $('licenseInput').value = '';
     setStatus('License cleared. Free mode: readiness check, SOC preview and validation. Exports unlock with a license key.', '');
@@ -137,7 +142,7 @@
   // ---------- restore saved license ----------
   (async function init() {
     renderGates();
-    let saved = null; try { saved = localStorage.getItem(LS); } catch (e) { /* ignore */ }
+    let saved = null; try { saved = localStorage.getItem(LS) || localStorage.getItem(IL_LS); } catch (e) { /* ignore */ }
     if (saved) {
       const res = await applyKey(saved, false);
       if (!res.ok) { try { localStorage.removeItem(LS); } catch (e) { /* ignore */ } setStatus('Your saved license key could not be verified. Paste it again from your receipt email.', 'bad'); }
