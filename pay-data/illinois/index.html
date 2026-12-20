@@ -20,7 +20,7 @@
   <meta name="twitter:title" content="Illinois EPRC Report Builder (2027) — Steadfeed Compliance Suite">
   <meta name="twitter:description" content="Browser-only Illinois Equal Pay Registration Certificate (EPRC) CSV builder: exact 16-column IDOL file, leading-zero SSNs preserved, January 1, 2027 demographic checks. Employee names and last-4 SSNs never leave your browser.">
   <meta name="twitter:image" content="https://getsteadfeed.com/assets/og-getsteadfeed.png">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; form-action 'none'">
   <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/styles.css">
   <link rel="stylesheet" href="../css/app.css">
@@ -367,7 +367,7 @@
       <div class="footer-grid">
         <div>
           <a class="wordmark" href="/" aria-label="Steadfeed home"><img class="logo" src="/assets/getsteadfeed-logo-light.png" alt="getsteadfeed" width="210" height="42"></a>
-          <p>Small, practical web and data tools. Cottage Grove, Oregon. This tool runs entirely in your browser. Payroll is not uploaded. This page uses no cookies and no analytics.</p>
+          <p>Small, practical web and data tools. Cottage Grove, Oregon. This tool runs entirely in your browser. Payroll is not uploaded. This page uses no cookies or personal tracking — anonymous page-view counts only; your payroll files never leave your browser.</p>
           <p>Email is the fastest way to reach us: <a href="mailto:hello@getsteadfeed.com">hello@getsteadfeed.com</a>. We reply within one business day.</p>
         </div>
         <nav class="footer-nav" aria-label="Footer">
@@ -386,5 +386,6 @@
     </div>
   </footer>
   <script src="/assets/site.js" defer></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a95febfa8f5742ebaacfa70bf321e671"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
