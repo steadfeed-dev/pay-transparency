@@ -14,6 +14,21 @@
   <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/styles.css">
   <script>document.documentElement.className="js"</script>
+  <script>
+  (function(){
+    var raw = window.location.pathname || "";
+    var decoded = raw;
+    try { decoded = decodeURIComponent(raw); } catch (e) {}
+    var cleaned = decoded.replace(/[)\]\.,;:'">]+$/, "");
+    if (cleaned === "/pay-" || cleaned === "/pay" || cleaned === "/pay-data-") {
+      window.location.replace("/pay-data/" + window.location.search + window.location.hash);
+      return;
+    }
+    if (cleaned && cleaned !== decoded && cleaned.charAt(0) === "/" && cleaned.charAt(1) !== "/") {
+      window.location.replace(cleaned + window.location.search + window.location.hash);
+    }
+  })();
+  </script>
 </head>
 <body>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
@@ -48,8 +63,8 @@
       <a class="wordmark" href="/" aria-label="Steadfeed home"><img class="logo" src="/assets/getsteadfeed-logo-light.png" alt="getsteadfeed" width="210" height="42"></a>
       <p class="code" aria-hidden="true">404</p>
       <h1>That page is not here.</h1>
-      <p>The link may be out of date. Head back to the Steadfeed home page to see every tool. HR teams can go straight to the Pay Transparency Compliance Monitor.</p>
-      <div class="hero-actions"><a class="btn btn-lg" href="/">Back to home</a><a class="btn btn-lg btn-ghost" href="/pay-transparency/">Are you in HR? This way</a></div>
+      <p>The link may be out of date. Head back to the Steadfeed home page to see every tool, or jump straight to the Pay Data Report Builder.</p>
+      <div class="hero-actions"><a class="btn btn-lg" href="/">Back to home</a><a class="btn btn-lg btn-ghost" href="/pay-data/">Pay Data Report Builder</a></div>
     </div>
   </main>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a95febfa8f5742ebaacfa70bf321e671"}'></script><!-- End Cloudflare Web Analytics -->
