@@ -19,7 +19,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/styles.css">
-  <link rel="stylesheet" href="assets/home-hr.css">
+  <link rel="stylesheet" href="assets/home-hr.css?v=3">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://getsteadfeed.com/#organization","name":"Steadfeed","url":"https://getsteadfeed.com/","logo":"https://getsteadfeed.com/assets/gs-icon-512.png","description":"Steadfeed builds HR and pay compliance software: Pay Data Report Builders for California, Illinois, Massachusetts and the EU, and Pay Transparency Autopilot job-ad monitoring.","sameAs":["https://apify.com/steadfeed","https://github.com/steadfeed-dev"]},{"@type":"WebSite","@id":"https://getsteadfeed.com/#website","name":"Steadfeed","url":"https://getsteadfeed.com/","publisher":{"@id":"https://getsteadfeed.com/#organization"},"inLanguage":"en"}]}</script>
   <script>
 /* Old single-page links (getsteadfeed.com/#pricing etc.) now live on /pay-transparency/. */
@@ -109,17 +109,12 @@ document.documentElement.className="js";
         </div>
         <div class="flag-grid">
           <article class="flag" id="hr">
-            <a class="flag-media" href="/pay-data/" tabindex="-1" aria-hidden="true"><img src="/assets/products/pay-data-report-builder-suite.png" width="2400" height="1500" alt="" loading="eager" decoding="async"></a>
+            <a class="flag-media" href="/pay-data/" tabindex="-1" aria-hidden="true"><img src="/assets/products/pay-data-report-builder-suite.png?v=3" width="2400" height="1500" alt="" loading="eager" decoding="async"></a>
             <div class="flag-body">
               <div class="flag-top"><p class="flag-kind">Annual pay data reporting</p><span class="tag">Early-bird pricing open</span></div>
-              <h3>Pay Data Report Builder Suite</h3>
-              <p>Turn your payroll export into the pay-data reports each state asks for. Everything is calculated in your browser, so payroll never leaves your computer.</p>
-              <ul>
-                <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span>California SB 464 pay data (23 SOC job categories)</span></li>
-                <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span>Illinois Equal Pay Registration Certificate (EPRC)</span></li>
-                <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span>Massachusetts Workforce Data Report</span></li>
-                <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span>EU Pay Transparency Directive, Article 9 pay gaps</span></li>
-              </ul>
+              <div class="flag-title"><h3>Pay Data Report Builder Suite</h3><span class="regions" aria-label="Coverage: United States and European Union"><span class="rg">US</span><span class="rg-plus" aria-hidden="true">+</span><span class="rg eu">EU</span></span></div>
+              <p>Turn your payroll export into the pay-data reports each US state and the EU asks for. Everything is calculated in your browser, so payroll never leaves your computer.</p>
+              <div class="cov"><div class="cov-row"><p class="cov-h"><span class="rg">US</span><span>United States pay data reports</span></p><ul><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span>California SB 464 pay data (23 SOC job categories)</span></li><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span>Illinois Equal Pay Registration Certificate (EPRC)</span></li><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span>Massachusetts Workforce Data Report</span></li></ul></div><div class="cov-row eu"><p class="cov-h"><span class="rg eu">EU</span><span>European Union pay transparency</span></p><ul><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span>EU Pay Transparency Directive · Article 9 gender pay-gap reporting</span></li></ul></div></div>
               <p class="flag-price"><b>Free pre-flight checks</b> <span>· single-state passes $149 early bird ($179 regular) · full suite $249 ($299 regular)</span></p>
               <div class="actions">
                 <a class="btn" href="/pay-data/">Open Pay Data Report Builder <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
@@ -131,9 +126,9 @@ document.documentElement.className="js";
             <a class="flag-media" href="/autopilot/" tabindex="-1" aria-hidden="true"><img src="/assets/products/pay-transparency-autopilot.png" width="2400" height="1500" alt="" loading="eager" decoding="async"></a>
             <div class="flag-body">
               <div class="flag-top"><p class="flag-kind">Ongoing job-ad monitoring</p><span class="tag">Free first scan, no card</span></div>
-              <h3>Pay Transparency Autopilot</h3>
+              <div class="flag-title"><h3>Pay Transparency Autopilot</h3><span class="regions" aria-label="Coverage: United States and Canada"><span class="rg">US</span><span class="rg-plus" aria-hidden="true">+</span><span class="rg ca">Canada</span></span></div>
               <p>Paste your careers link once. Autopilot checks every new job posting within 15 minutes against US state, city and Canadian pay-range rules.</p>
-              <ul>
+              <div class="cov"><div class="cov-row"><p class="cov-h"><span class="rg">US</span><span>US state and city pay-transparency laws</span><span class="cov-sub">CA, CO, NY, WA, and more</span></p></div><div class="cov-row"><p class="cov-h"><span class="rg ca">Canada</span><span>Canadian provincial pay-range rules</span><span class="cov-sub">Ontario, British Columbia, PEI and New Brunswick</span></p></div></div><ul>
                 <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span>New job ads checked every 15 minutes</span></li>
                 <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span>Instant email when an ad is flagged, with a ready-to-use fix</span></li>
                 <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span>Daily re-check of every live posting</span></li>
@@ -233,10 +228,10 @@ document.documentElement.className="js";
       <div class="wrap">
         <p class="lbl">Coming up</p>
         <div class="dl-grid">
-          <div class="dl"><b>Jan 1, 2027</b><span>Illinois EPRC: stricter demographic checks</span></div>
-          <div class="dl"><b>Feb 1, 2027</b><span>Massachusetts Workforce Data Report due</span></div>
-          <div class="dl"><b>May 12, 2027</b><span>California SB 464 pay data, now 23 job categories</span></div>
-          <div class="dl"><b>June 7, 2027</b><span>First EU pay transparency reports due</span></div>
+          <div class="dl"><div class="dl-h"><b>Jan 1, 2027</b><span class="rg">US</span></div><span>Illinois EPRC: stricter demographic checks</span></div>
+          <div class="dl"><div class="dl-h"><b>Feb 1, 2027</b><span class="rg">US</span></div><span>Massachusetts Workforce Data Report due</span></div>
+          <div class="dl"><div class="dl-h"><b>May 12, 2027</b><span class="rg">US</span></div><span>California SB 464 pay data, now 23 job categories</span></div>
+          <div class="dl"><div class="dl-h"><b>June 7, 2027</b><span class="rg eu">EU</span></div><span>First EU pay transparency reports due</span></div>
         </div>
       </div>
     </section>
@@ -251,25 +246,25 @@ document.documentElement.className="js";
         <div class="pd-grid">
           <div class="pd-states">
             <a class="state" href="/pay-data/">
-              <span class="st-k">California · SB 464</span>
+              <span class="st-k"><span class="rg">US</span>California · SB 464</span>
               <h3>California Pay Data</h3>
               <p>Map titles to the 23 SOC job categories, preview the preliminary payroll layout and keep a SOC mapping audit trail.</p>
               <span class="go">Open California builder <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></span>
             </a>
             <a class="state" href="/pay-data/illinois/">
-              <span class="st-k">Illinois · EPRC</span>
+              <span class="st-k"><span class="rg">US</span>Illinois · EPRC</span>
               <h3>Illinois EPRC Builder</h3>
               <p>Builds the 16-column IDOL upload CSV, fixes leading-zero SSNs and wage rounding, and checks all 102 counties.</p>
               <span class="go">Open Illinois builder <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></span>
             </a>
             <a class="state" href="/pay-data/massachusetts/">
-              <span class="st-k">Massachusetts · due Feb 1, 2027</span>
+              <span class="st-k"><span class="rg">US</span>Massachusetts · due Feb 1, 2027</span>
               <h3>Massachusetts Workforce Data</h3>
               <p>Builds the EEO-1 Component 1 workforce matrix from your payroll, with a portal-ready PDF and working copies.</p>
               <span class="go">Open Massachusetts builder <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></span>
             </a>
             <a class="state" href="/pay-data/#pricing">
-              <span class="st-k">European Union · Article 9</span>
+              <span class="st-k"><span class="rg eu">EU</span>European Union · Article 9</span>
               <h3>EU Pay Transparency</h3>
               <p>Mean and median gender pay gaps, variable pay, pay quartiles and 5% category flags, with a printable report.</p>
               <span class="go">See the CA + EU bundle <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></span>
