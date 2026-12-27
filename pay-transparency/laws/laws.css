@@ -12,3 +12,7 @@
 .ap-actions .btn{min-height:44px}
 .btn-ghost{background:#fff!important;color:#5b4bf0!important;border:1px solid #5b4bf0}
 @media(max-width:640px){.lw-facts{grid-template-columns:1fr}}
+.lw-group{margin:2rem 0 .2rem;font-size:1.35rem}
+.lw-groupsub{margin:.1rem 0 .4rem;opacity:.8}
+.lw-lbl{flex-basis:100%;font-weight:700;font-size:.9rem;opacity:.75}
+.lw-tools li{margin:.35rem 0}
