@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://getsteadfeed.com/</loc><lastmod>2026-11-13</lastmod></url>
+  <url><loc>https://getsteadfeed.com/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://getsteadfeed.com/pay-data/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://getsteadfeed.com/pay-data/soc-lookup/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getsteadfeed.com/pay-data/illinois/</loc><lastmod>2026-12-19</lastmod></url>
@@ -28,4 +28,5 @@
   <url><loc>https://getsteadfeed.com/pay-transparency/laws/va/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://getsteadfeed.com/pay-transparency/laws/me/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://getsteadfeed.com/autopilot/</loc><lastmod>2026-11-17</lastmod></url>
+  <url><loc>https://getsteadfeed.com/other-tools/</loc><lastmod>2026-12-26</lastmod></url>
 </urlset>

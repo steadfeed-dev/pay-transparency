@@ -3,39 +3,43 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Steadfeed — Small, practical web and data tools</title>
-  <meta name="description" content="Steadfeed makes small, practical web and data tools: pay-transparency screening for HR, website and AI-visibility audits, page monitoring and MCP servers for AI assistants. Pay per use on Apify, no subscriptions.">
+  <title>Steadfeed — HR &amp; Pay Compliance Software</title>
+  <meta name="description" content="HR and pay compliance software for HR teams, payroll bureaus and multi-state employers: browser-only Pay Data Report Builders for California, Illinois, Massachusetts and the EU, and Pay Transparency Autopilot job-ad monitoring.">
   <meta name="theme-color" content="#0b1020">
   <link rel="canonical" href="https://getsteadfeed.com/">
   <link rel="icon" href="/assets/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
   <meta property="og:url" content="https://getsteadfeed.com/">
-  <meta property="og:title" content="Steadfeed — Small, practical web and data tools">
-  <meta property="og:description" content="Steadfeed makes small, practical web and data tools: pay-transparency screening for HR, website and AI-visibility audits, page monitoring and MCP servers for AI assistants. Pay per use on Apify, no subscriptions.">
+  <meta property="og:title" content="Steadfeed — HR &amp; Pay Compliance Software">
+  <meta property="og:description" content="HR and pay compliance software for HR teams, payroll bureaus and multi-state employers: browser-only Pay Data Report Builders for California, Illinois, Massachusetts and the EU, and Pay Transparency Autopilot job-ad monitoring.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://getsteadfeed.com/assets/og-getsteadfeed.png">
-  <meta property="og:image:alt" content="Steadfeed: small, practical web and data tools. Pay per use, no subscriptions.">
+  <meta property="og:image:alt" content="Steadfeed: HR and pay compliance software.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/styles.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://getsteadfeed.com/#organization","name":"Steadfeed","url":"https://getsteadfeed.com/","logo":"https://getsteadfeed.com/assets/gs-icon-512.png","description":"Steadfeed makes small, practical web and data tools: pay-transparency screening for HR, website and AI-visibility audits, page monitoring and MCP servers for AI assistants.","sameAs":["https://apify.com/steadfeed","https://github.com/steadfeed-dev"]},{"@type":"WebSite","@id":"https://getsteadfeed.com/#website","name":"Steadfeed","url":"https://getsteadfeed.com/","publisher":{"@id":"https://getsteadfeed.com/#organization"},"inLanguage":"en"}]}</script>
+  <link rel="stylesheet" href="assets/home-hr.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://getsteadfeed.com/#organization","name":"Steadfeed","url":"https://getsteadfeed.com/","logo":"https://getsteadfeed.com/assets/gs-icon-512.png","description":"Steadfeed builds HR and pay compliance software: Pay Data Report Builders for California, Illinois, Massachusetts and the EU, and Pay Transparency Autopilot job-ad monitoring.","sameAs":["https://apify.com/steadfeed","https://github.com/steadfeed-dev"]},{"@type":"WebSite","@id":"https://getsteadfeed.com/#website","name":"Steadfeed","url":"https://getsteadfeed.com/","publisher":{"@id":"https://getsteadfeed.com/#organization"},"inLanguage":"en"}]}</script>
   <script>
 /* Old single-page links (getsteadfeed.com/#pricing etc.) now live on /pay-transparency/. */
 (function(){var h=location.hash.slice(1),old=["who","how","features","coverage","limits","pricing","sample","faq"];
-if(old.indexOf(h)>-1){location.replace("pay-transparency/"+location.search+"#"+h);}})();
+if(old.indexOf(h)>-1){location.replace("pay-transparency/"+location.search+"#"+h);return;}
+/* Earlier homepage groups for sellers, websites and developers now live on /other-tools/. */
+var moved=["sellers","web","developers","ai-tools","monitoring"];
+if(moved.indexOf(h)>-1){location.replace("/other-tools/"+location.search+"#"+h);}})();
 document.documentElement.className="js";
-</script>
+  </script>
 </head>
-<body class="home">
+<body class="home hr-home">
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="wordmark" href="/" aria-label="Steadfeed home"><img class="logo" src="/assets/getsteadfeed-logo-light.png" alt="getsteadfeed" width="210" height="42"></a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg class="icon i-open" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg><svg class="icon i-close" aria-hidden="true" focusable="false"><use href="#i-x"/></svg></button>
       <nav class="nav" id="site-nav" aria-label="Primary">
-        <span class="nav-links"><a href="#products">Products</a><a href="pay-transparency/">For HR</a><a href="/autopilot/">Autopilot</a><a href="#about">About</a><a href="#contact">Contact</a></span>
-        <a class="btn btn-sm" href="https://apify.com/steadfeed?utm_source=steadfeed-site&amp;utm_medium=website&amp;utm_campaign=steadfeed-home&amp;utm_content=header-cta">All tools on Apify <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
+        <span class="nav-links"><a href="/pay-data/">Pay Data</a><a href="/autopilot/">Autopilot</a><a href="#free-tools">Free tools</a><a href="/pay-transparency/laws/">Laws by state</a><a href="#contact">Contact</a></span>
+        <a class="btn btn-sm" href="https://app.getsteadfeed.com/">Start a free scan <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
       </nav>
     </div>
   </header>
@@ -76,231 +80,205 @@ document.documentElement.className="js";
 <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3.5l1.9 5.1 5.1 1.9-5.1 1.9L12 17.5l-1.9-5.1L5 10.5l5.1-1.9z"/><path d="M18.5 16v4M16.5 18h4"/></symbol>
 </defs></svg>
   <main id="main">
-    <section class="hero hero-home hero-pick">
+    <section class="hero hr-hero">
       <div class="wrap">
-        <div class="hero-copy">
-          <h1>Small, practical tools. <span class="grad">Find yours in a second.</span></h1>
-          <p class="lede">Focused web and data tools that each do one job well. Pick who you are and go straight to your tools.</p>
+        <div class="hr-hero-copy">
+          <p class="hr-eyebrow">HR &amp; Pay Compliance Software</p>
+          <h1>Stay ahead of pay reporting and <span class="grad">pay-transparency rules.</span></h1>
+          <p class="lede">Built for HR teams, payroll bureaus, multi-state employers and the employment-law firms that advise them. Prepare annual pay-data reports in your browser, and have every new job ad checked for pay-range rules.</p>
         </div>
-        <nav class="picker" aria-labelledby="pick-label">
-          <p class="pick-label" id="pick-label">I’m…</p>
-          <ul><li><a class="pick pick-hr" href="#hr"><span class="pick-ico"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-users"/></svg></span><span class="pick-txt"><b>In HR or hiring</b><small>Pay-transparency checks, job boards</small></span><span class="pick-go"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></span></a></li><li><a class="pick pick-sellers" href="#sellers"><span class="pick-ico"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-store"/></svg></span><span class="pick-txt"><b>An Etsy or online seller</b><small>Listing health checks</small></span><span class="pick-go"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></span></a></li><li><a class="pick pick-web" href="#web"><span class="pick-ico"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-globe"/></svg></span><span class="pick-txt"><b>A website owner or marketer</b><small>AI visibility, SEO, speed, accessibility</small></span><span class="pick-go"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></span></a></li><li><a class="pick pick-developers" href="#developers"><span class="pick-ico"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-code"/></svg></span><span class="pick-txt"><b>A developer or AI builder</b><small>MCP servers for ChatGPT and Claude, APIs</small></span><span class="pick-go"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></span></a></li></ul>
-        </nav>
-        <p class="hr-free"><a href="pay-transparency/checker/">New: check one job posting free <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a><span>Runs in your browser. Nothing is uploaded.</span></p>
-        <ul class="hero-points">
-          <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Pay per use on Apify</li>
-          <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>No subscriptions</li>
-          <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Runs in your own Apify account</li>
+        <div class="hr-paths" id="products">
+          <article class="hr-path" id="hr">
+            <div class="hr-path-top"><span class="ico"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-file"/></svg></span><span class="tag">Early-bird pricing open</span></div>
+            <h2>Annual Pay Data Reporting</h2>
+            <p class="for">Pay Data Report Builder suite</p>
+            <p>Turn your payroll export into the pay-data reports each state asks for. Everything is calculated in your browser, so payroll never leaves your computer.</p>
+            <ul>
+              <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span>California SB 464 pay data (23 SOC job categories)</span></li>
+              <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span>Illinois Equal Pay Registration Certificate (EPRC)</span></li>
+              <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span>Massachusetts Workforce Data Report</span></li>
+              <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span>EU Pay Transparency Directive, Article 9 pay gaps</span></li>
+            </ul>
+            <p class="hr-price"><b>Free pre-flight checks</b> <span>· single-state passes $149 early bird ($179 regular) · full suite $249 ($299 regular)</span></p>
+            <div class="actions">
+              <a class="btn" href="/pay-data/">Open Pay Data Report Builder <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
+              <a class="textlink" href="/pay-data/#pricing">See pricing</a>
+            </div>
+          </article>
+          <article class="hr-path">
+            <div class="hr-path-top"><span class="ico"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-bell"/></svg></span><span class="tag">Free first scan, no card</span></div>
+            <h2>Ongoing Job-Ad Monitoring</h2>
+            <p class="for">Pay Transparency Autopilot</p>
+            <p>Paste your careers link once. Autopilot checks every new job posting within 15 minutes against US state, city and Canadian pay-range rules.</p>
+            <ul>
+              <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span>New job ads checked every 15 minutes</span></li>
+              <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span>Instant email when an ad is flagged, with a ready-to-use fix</span></li>
+              <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span>Daily re-check of every live posting</span></li>
+              <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span>Monday summary of what changed</span></li>
+            </ul>
+            <p class="hr-price"><b>Free first scan</b> <span>· paid plans from $49/month</span></p>
+            <div class="actions">
+              <a class="btn" href="https://app.getsteadfeed.com/">Start a free scan <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
+              <a class="btn-ghost" href="/autopilot/">See how it works</a>
+            </div>
+          </article>
+        </div>
+        <ul class="hr-trust">
+          <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-lock"/></svg>Payroll stays in your browser</li>
+          <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-clock"/></svg>New job ads checked every 15 minutes</li>
+          <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-shield"/></svg>Analysis aids, not legal advice</li>
         </ul>
       </div>
     </section>
 
-    <section class="section products-sec" id="products">
+    <section class="hr-deadlines" aria-label="Upcoming pay-data deadlines">
       <div class="wrap">
-        <div class="head-center"><p class="kicker">Products</p>
-          <h2 class="wide-h">Every tool, grouped by who it’s for.</h2>
-          <p class="intro">Fourteen pay-per-use tools and free browser tools, including a pay-data report builder. Every paid tool runs on the Apify platform in your own account: you pay per result at the price shown on each card, plus normal Apify platform usage. Each Store page lists exactly what is and isn’t charged.</p></div>
-        <nav class="aud-bar" aria-label="Jump to a group"><a class="aud-hr" href="#hr"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-users"/></svg><span class="lg">HR &amp; hiring</span><span class="sm" aria-hidden="true">HR</span></a><a class="aud-sellers" href="#sellers"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-store"/></svg><span class="lg">Etsy &amp; sellers</span><span class="sm" aria-hidden="true">Sellers</span></a><a class="aud-web" href="#web"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-globe"/></svg><span class="lg">Websites &amp; marketing</span><span class="sm" aria-hidden="true">Websites</span></a><a class="aud-developers" href="#developers"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-code"/></svg><span class="lg">Developers &amp; AI</span><span class="sm" aria-hidden="true">Developers</span></a></nav>
-<section class="agroup a-hr" id="hr" aria-labelledby="hr-h">
-<div class="agroup-head"><span class="aico"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-users"/></svg></span><div class="agroup-title"><h3 id="hr-h">HR &amp; hiring</h3><p>For HR, recruiting and people teams who publish job postings and want pay ranges that hold up.</p></div><span class="agroup-count">Autopilot + 3 tools + 3 free</span></div>
-<div class="ap-home"><div><p class="kicker">Pay Transparency Autopilot</p>
-<h4>New job ads checked every 15 minutes</h4>
-<p>Paste your careers link once. Autopilot checks every new posting within 15 minutes against US state, city and Canadian pay-range rules, emails you the moment an ad is flagged with a ready-to-use fix, re-checks everything daily, and sends a Monday summary. Your first scan is free, with no card needed.</p>
-</div><p class="ap-actions"><a class="btn" href="https://app.getsteadfeed.com/">Start a free scan <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a> <a class="btn btn-outline" href="/autopilot/">See pricing <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a></p></div>
-<div class="pgrid cols-4"><article class="pcard free">
-<div class="pc-top"><span class="ico soft"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-file"/></svg></span><span class="pc-badge">Early bird</span></div>
-<h4>Pay Data Report Builder</h4>
-<p>Prep California’s 2027 SB 464 pay-data report in your browser: map titles to the 23 job categories, preview the preliminary 22-column payroll layout, and see EU Article 9 pay-gap indicators. Payroll never leaves your computer. Analysis aid, not legal advice; does not file with CRD.</p>
-<div class="pc-price"><b>Free to try · passes from $149 early bird</b><span class="pc-note">Browser-only. Early-bird buyers get the official RY2026 CRD upload file free when California releases it (Feb 2027).</span></div>
-<div class="pc-actions"><a class="btn btn-sm" href="/pay-data/">Open Pay Data Report Builder <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a> <a class="pc-link" href="/pay-data/soc-lookup/">Free SOC code lookup</a></div>
-</article><article class="pcard free">
-<div class="pc-top"><span class="ico soft"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-scan"/></svg></span><span class="pc-badge free">Free</span></div>
-<h4>Free Checker &amp; Job Ad Fixer</h4>
-<p>Paste one job ad. The checker shows which US pay-transparency laws apply; the fixer rewrites the ad with your pay range and benefits and explains every change. Helps you meet posting rules; not legal advice.</p>
-<div class="pc-price"><b>Free, no sign-up</b><span class="pc-note">Runs in your browser. Nothing is uploaded.</span></div>
-<div class="pc-actions"><a class="btn btn-sm" href="pay-transparency/fixer/">Fix my ad free <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a><a class="pc-link" href="pay-transparency/checker/">Just check it <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a></div>
-</article><article class="pcard featured">
-<div class="pc-top"><span class="ico soft"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-shield"/></svg></span><span class="pc-badge">For HR teams</span></div>
-<h4>Pay Transparency Compliance Monitor</h4>
-<p>Screens Greenhouse, Lever and Ashby postings against 2026 US, Canadian and EU pay-transparency rules, re-checks weekly and alerts you when a pay range disappears. Potential issues for human review, not legal advice.</p>
-<div class="pc-price"><b>$0.02 per posting checked</b><span class="pc-note">$0.005 per unchanged re-check</span></div>
-<div class="pc-actions"><a class="btn btn-sm" href="pay-transparency/">Learn more <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a><a class="pc-link" href="https://apify.com/steadfeed/pay-transparency-compliance-monitor?utm_source=steadfeed-site&amp;utm_medium=website&amp;utm_campaign=steadfeed-home&amp;utm_content=card-pay-transparency-compliance-monitor">View on Apify Store<span class="sr-only"> (Pay Transparency Compliance Monitor)</span> <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a></div>
-</article><article class="pcard">
-<div class="pc-top"><span class="ico soft"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-dollar"/></svg></span></div>
-<h4>Job Pay-Transparency Extractor</h4>
-<p>Pulls pay ranges from public Greenhouse, Lever and Ashby job feeds, with evidence and per-company summaries. Flags postings with no range found. Informational, not legal advice.</p>
-<div class="pc-price"><b>$0.002 per job checked</b></div>
-<div class="pc-actions"><a class="pc-link" href="https://apify.com/steadfeed/pay-transparency-extractor?utm_source=steadfeed-site&amp;utm_medium=website&amp;utm_campaign=steadfeed-home&amp;utm_content=card-pay-transparency-extractor">View on Apify Store<span class="sr-only"> (Job Pay-Transparency Extractor)</span> <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a></div>
-</article><article class="pcard">
-<div class="pc-top"><span class="ico soft"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-briefcase"/></svg></span></div>
-<h4>ATS Job Board Monitor</h4>
-<p>Watches company job boards on Greenhouse, Lever, Ashby, Workable and SmartRecruiters and returns only new, changed and closed jobs since your last run, in one format.</p>
-<div class="pc-price"><b>$0.001 per job row</b><span class="pc-note">$0.0005 per board checked, first check of each board free</span></div>
-<div class="pc-actions"><a class="pc-link" href="https://apify.com/steadfeed/ats-job-board-monitor?utm_source=steadfeed-site&amp;utm_medium=website&amp;utm_campaign=steadfeed-home&amp;utm_content=card-ats-job-board-monitor">View on Apify Store<span class="sr-only"> (ATS Job Board Monitor)</span> <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a></div>
-</article></div><p class="agroup-x"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-link"/></svg><span>New guide: how to write a pay-transparent job ad, state by state (Columbus, Ohio starts Jan 1, 2027). <a href="guides/pay-transparent-job-ads/">Read the guide <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a></span></p><p class="agroup-x"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-link"/></svg><span>Using an AI assistant? The Site Audit MCP Server can run these posting checks too. <a href="#ai-tools">See AI assistant tools <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a></span></p>
-</section>
-<section class="agroup a-sellers" id="sellers" aria-labelledby="sellers-h">
-<div class="agroup-head"><span class="aico"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-store"/></svg></span><div class="agroup-title"><h3 id="sellers-h">Etsy &amp; online sellers</h3><p>For makers and small shops who want their listings found, clicked and bought.</p></div><span class="agroup-count">1 tool</span></div>
-<article class="pcard mcp">
-<div class="mcp-main">
-<div class="pc-top"><span class="ico soft"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-store"/></svg></span></div>
-<h4>Etsy Listing Health Checker</h4>
-<p>Scores each of your listings on titles, photos, tags and descriptions, then puts the fixes that matter most at the top, in plain English. Built to work from your own shop’s listing export.</p>
-<div class="pc-price"><b>$0.005 per listing scored</b><span class="pc-note">Paste your Shop Manager CSV export. Paste-a-link coming soon.</span></div>
-<div class="pc-actions"><a class="pc-link" href="https://apify.com/steadfeed/etsy-listing-health-checker?utm_source=steadfeed-site&amp;utm_medium=website&amp;utm_campaign=steadfeed-home&amp;utm_content=card-etsy-listing-health-checker">View on Apify Store<span class="sr-only"> (Etsy Listing Health Checker)</span> <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a></div>
-<p class="pc-fine">Steadfeed is not affiliated with or endorsed by Etsy, Inc. Etsy is a trademark of Etsy, Inc.</p>
-</div>
-<div class="mcp-side">
-<p class="mcp-label">Useful today</p>
-<ul class="mcp-list">
-<li><a href="#web">Have your own shop website? <span>Check its speed, accessibility and structured data</span></a></li>
-<li><a href="#ai-tools">Can AI assistants find your site? <span>Ask ChatGPT or Claude with the AI Visibility MCP Server</span></a></li>
-<li><a href="#monitoring">Watch a competitor’s public site <span>Page Change Monitor sends short diffs when it changes</span></a></li>
-</ul>
-</div>
-</article>
-</section>
-<section class="agroup a-web" id="web" aria-labelledby="web-h">
-<div class="agroup-head"><span class="aico"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-globe"/></svg></span><div class="agroup-title"><h3 id="web-h">Website owners &amp; marketers</h3><p>For anyone responsible for a website: see how it looks to people, search engines and AI assistants, and know when pages change.</p></div><span class="agroup-count">7 tools</span></div>
-<div class="pgrid cols-4"><article class="pcard">
-<div class="pc-top"><span class="ico soft"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-search"/></svg></span></div>
-<h4>AI Search Visibility Tracker</h4>
-<p>Asks ChatGPT and Perplexity the questions your buyers ask, then shows brand mentions, rank in the answer, competitor share of voice and cited domains.</p>
-<div class="pc-price"><b>$0.01 per answer analyzed</b><span class="pc-note">Bring your own AI provider API keys</span></div>
-<div class="pc-actions"><a class="pc-link" href="https://apify.com/steadfeed/ai-search-visibility-tracker?utm_source=steadfeed-site&amp;utm_medium=website&amp;utm_campaign=steadfeed-home&amp;utm_content=card-ai-search-visibility-tracker">View on Apify Store<span class="sr-only"> (AI Search Visibility Tracker)</span> <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a></div>
-</article><article class="pcard">
-<div class="pc-top"><span class="ico soft"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-bot"/></svg></span></div>
-<h4>AI Crawler Access Auditor</h4>
-<p>Shows whether your robots.txt, noindex or X-Robots-Tag rules block ChatGPT, Perplexity, Claude, Google AI or Apple crawlers, with copy-paste fixes.</p>
-<div class="pc-price"><b>$0.005 per website audited</b><span class="pc-note">No API key needed</span></div>
-<div class="pc-actions"><a class="pc-link" href="https://apify.com/steadfeed/ai-crawler-access-auditor?utm_source=steadfeed-site&amp;utm_medium=website&amp;utm_campaign=steadfeed-home&amp;utm_content=card-ai-crawler-access-auditor">View on Apify Store<span class="sr-only"> (AI Crawler Access Auditor)</span> <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a></div>
-</article><article class="pcard">
-<div class="pc-top"><span class="ico soft"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-code"/></svg></span></div>
-<h4>Schema &amp; AI-Readiness Validator</h4>
-<p>Checks JSON-LD, Open Graph, canonical tags, llms.txt and AI robots.txt cues, with a plain-English readiness score. Informational, not a ranking guarantee.</p>
-<div class="pc-price"><b>$0.003 per page checked</b></div>
-<div class="pc-actions"><a class="pc-link" href="https://apify.com/steadfeed/schema-ai-readiness-validator?utm_source=steadfeed-site&amp;utm_medium=website&amp;utm_campaign=steadfeed-home&amp;utm_content=card-schema-ai-readiness-validator">View on Apify Store<span class="sr-only"> (Schema and AI-Readiness Validator)</span> <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a></div>
-</article><article class="pcard">
-<div class="pc-top"><span class="ico soft"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-access"/></svg></span></div>
-<h4>Accessibility WCAG / EAA Checker</h4>
-<p>Bulk axe-core checks against WCAG 2.x A/AA rules to support EAA readiness reviews. Not a legal compliance certificate.</p>
-<div class="pc-price"><b>$0.005 per page checked</b></div>
-<div class="pc-actions"><a class="pc-link" href="https://apify.com/steadfeed/accessibility-wcag-checker?utm_source=steadfeed-site&amp;utm_medium=website&amp;utm_campaign=steadfeed-home&amp;utm_content=card-accessibility-wcag-checker">View on Apify Store<span class="sr-only"> (Accessibility WCAG / EAA Checker)</span> <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a></div>
-</article><article class="pcard">
-<div class="pc-top"><span class="ico soft"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-gauge"/></svg></span></div>
-<h4>Bulk PageSpeed / Lighthouse Audit</h4>
-<p>Runs Google PageSpeed Insights on many URLs at once: Core Web Vitals, Lighthouse scores and sitemap discovery.</p>
-<div class="pc-price"><b>$0.004 per URL audited</b><span class="pc-note">Bring your own free Google API key</span></div>
-<div class="pc-actions"><a class="pc-link" href="https://apify.com/steadfeed/bulk-pagespeed-audit?utm_source=steadfeed-site&amp;utm_medium=website&amp;utm_campaign=steadfeed-home&amp;utm_content=card-bulk-pagespeed-audit">View on Apify Store<span class="sr-only"> (Bulk PageSpeed / Lighthouse Audit)</span> <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a></div>
-</article><article class="pcard">
-<div class="pc-top"><span class="ico soft"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-layers"/></svg></span></div>
-<h4>Website Tech-Stack Detector</h4>
-<p>Detects CMS, JavaScript frameworks, analytics, marketing tags and CDNs from public HTML and response headers.</p>
-<div class="pc-price"><b>$0.002 per domain checked</b></div>
-<div class="pc-actions"><a class="pc-link" href="https://apify.com/steadfeed/website-tech-stack-detector?utm_source=steadfeed-site&amp;utm_medium=website&amp;utm_campaign=steadfeed-home&amp;utm_content=card-website-tech-stack-detector">View on Apify Store<span class="sr-only"> (Website Tech-Stack Detector)</span> <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a></div>
-</article><article class="pcard" id="monitoring">
-<div class="pc-top"><span class="ico soft"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-eye"/></svg></span></div>
-<h4>Page Change Monitor</h4>
-<p>Snapshots public pricing, terms or policy pages, compares them on a schedule and returns short text diffs. Respects robots.txt and never logs in.</p>
-<div class="pc-price"><b>$0.002 per page checked</b></div>
-<div class="pc-actions"><a class="pc-link" href="https://apify.com/steadfeed/page-change-monitor?utm_source=steadfeed-site&amp;utm_medium=website&amp;utm_campaign=steadfeed-home&amp;utm_content=card-page-change-monitor">View on Apify Store<span class="sr-only"> (Page Change Monitor)</span> <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a></div>
-</article><article class="pcard xcard">
-<div class="pc-top"><span class="ico soft"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-spark"/></svg></span></div>
-<h4>Rather just ask ChatGPT or Claude?</h4>
-<p>The AI Visibility MCP Server runs these checks from inside your AI assistant and returns one 0-100 report with the top fixes.</p>
-<div class="pc-actions"><a class="pc-link" href="#ai-tools">See AI assistant tools <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a></div>
-</article></div>
-</section>
-<section class="agroup a-developers" id="developers" aria-labelledby="developers-h">
-<div class="agroup-head"><span class="aico"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-code"/></svg></span><div class="agroup-title"><h3 id="developers-h">Developers &amp; AI assistants</h3><p>For builders who want Steadfeed inside ChatGPT, Claude, Cursor or their own code.</p></div><span class="agroup-count">2 MCP servers + API</span></div>
-<div class="mcp-pair" id="ai-tools">
-<article class="pcard mcp">
-<div class="mcp-main">
-<div class="pc-top"><span class="ico"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-bot"/></svg></span><span class="pc-badge">MCP server · New</span></div>
-<h4>AI Visibility MCP Server</h4>
-<p>Add it to ChatGPT, Claude or Cursor and ask in plain English: can AI assistants find, read and understand my website? One call returns a 0-100 score and the fixes that matter most, from AI-crawler access, structured data, speed and accessibility checks.</p>
-<div class="pc-price"><b>$0.01 per report</b><span class="pc-note">Plus the checks it runs, about $0.03 per site in total. Single checks: $0.001 per call</span></div>
-<div class="pc-actions"><a class="pc-link" href="https://apify.com/steadfeed/ai-visibility-mcp?utm_source=steadfeed-site&amp;utm_medium=website&amp;utm_campaign=steadfeed-home&amp;utm_content=card-ai-visibility-mcp">View on Apify Store<span class="sr-only"> (AI Visibility MCP Server)</span> <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a></div>
-</div>
-<div class="mcp-side">
-<p class="mcp-label">Connect it to</p>
-<ul class="mcp-list">
-<li><span class="mcp-plain">ChatGPT <span>custom MCP server, OAuth</span></span></li>
-<li><span class="mcp-plain">Claude <span>custom connector, OAuth</span></span></li>
-<li><span class="mcp-plain">Cursor and VS Code <span>MCP URL plus Apify token</span></span></li>
-<li><a href="https://github.com/steadfeed-dev/steadfeed-site-audit-mcp">GitHub <span>open source</span></a></li>
-</ul>
-</div>
-</article>
-<article class="pcard mcp">
-<div class="mcp-main">
-<div class="pc-top"><span class="ico"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-plug"/></svg></span><span class="pc-badge">MCP server</span></div>
-<h4>Site Audit MCP Server</h4>
-<p>One MCP server that lets AI agents run every Steadfeed audit, including the AI visibility report: schema and AI-readiness, accessibility, tech stack, PageSpeed, AI-crawler access, page changes and pay-transparency posting checks. Runs through your own Apify account.</p>
-<div class="pc-price"><b>$0.001 per tool call</b><span class="pc-note">Each underlying Steadfeed tool run is billed at its own price</span></div>
-<div class="pc-actions"><a class="pc-link" href="https://apify.com/steadfeed/steadfeed-site-audit-mcp?utm_source=steadfeed-site&amp;utm_medium=website&amp;utm_campaign=steadfeed-home&amp;utm_content=card-steadfeed-site-audit-mcp">View on Apify Store<span class="sr-only"> (Site Audit MCP Server)</span> <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a></div>
-</div>
-<div class="mcp-side">
-<p class="mcp-label">Also listed on</p>
-<ul class="mcp-list">
-<li><a href="https://github.com/steadfeed-dev/steadfeed-site-audit-mcp">GitHub <span>source and setup</span></a></li>
-<li><a href="https://glama.ai/mcp/servers/steadfeed-dev/steadfeed-site-audit-mcp">Glama <span>MCP directory</span></a></li>
-<li><a href="https://mcp.so/servers/site-audit-mcp-server">mcp.so <span>MCP directory</span></a></li>
-<li><span class="mcp-plain">Official MCP Registry <span>io.github.steadfeed-dev/steadfeed-site-audit-mcp</span></span></li>
-</ul>
-</div>
-</article>
-</div><div class="pgrid cols-2 dev-grid"><article class="pcard">
-<div class="pc-top"><span class="ico soft"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-camera"/></svg></span></div>
-<h4>Screenshot &amp; PDF API</h4>
-<p>Batch screenshots and PDFs of public pages, full-page or a single element, with optional cookie-banner hiding.</p>
-<div class="pc-price"><b>$0.002 per screenshot</b><span class="pc-note">$0.004 per PDF</span></div>
-<div class="pc-actions"><a class="pc-link" href="https://apify.com/steadfeed/screenshot-pdf-api?utm_source=steadfeed-site&amp;utm_medium=website&amp;utm_campaign=steadfeed-home&amp;utm_content=card-screenshot-pdf-api">View on Apify Store<span class="sr-only"> (Screenshot and PDF API)</span> <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a></div>
-</article><article class="pcard xcard">
-<div class="pc-top"><span class="ico soft"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-webhook"/></svg></span></div>
-<h4>An API for every tool</h4>
-<p>All 14 Steadfeed tools are Apify Actors. Call them from your own code with the Apify API or client libraries, schedule them, or send results to a webhook.</p>
-<div class="pc-actions"><a class="pc-link" href="https://apify.com/steadfeed?utm_source=steadfeed-site&amp;utm_medium=website&amp;utm_campaign=steadfeed-home&amp;utm_content=dev-api-card">Browse the tools and their APIs <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a></div>
-</article></div>
-</section>
-
-      </div>
-    </section>
-
-    <section class="section soft" id="how-we-work">
-      <div class="wrap">
-        <div class="head-center"><p class="kicker">How we build</p>
-          <h2>Plain tools, honest output.</h2></div>
-        <div class="grid-3">
-          <article class="card"><span class="ico"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-dollar"/></svg></span><h3>Pay per result</h3><p>No plans, seats or subscriptions. Each tool lists its price per result on its Apify Store page, and you can set a maximum cost per run.</p></article>
-          <article class="card"><span class="ico"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-lock"/></svg></span><h3>Your account, your data</h3><p>Runs happen in your own Apify account. Our tools work from public pages, public feeds and any API keys you choose to add. They do not log in to your systems or get around paywalls.</p></article>
-          <article class="card"><span class="ico"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-shield"/></svg></span><h3>Careful wording</h3><p>Findings are labeled as signals to review, not verdicts. Nothing here is legal advice or a compliance certificate.</p></article>
+        <p class="lbl">Coming up</p>
+        <div class="dl-grid">
+          <div class="dl"><b>Jan 1, 2027</b><span>Illinois EPRC: stricter demographic checks</span></div>
+          <div class="dl"><b>Feb 1, 2027</b><span>Massachusetts Workforce Data Report due</span></div>
+          <div class="dl"><b>May 12, 2027</b><span>California SB 464 pay data, now 23 job categories</span></div>
+          <div class="dl"><b>June 7, 2027</b><span>First EU pay transparency reports due</span></div>
         </div>
       </div>
     </section>
 
-    <section class="section" id="about">
-      <div class="wrap about-grid">
+    <section class="hr-sec" id="pay-data" aria-labelledby="pd-h">
+      <div class="wrap">
+        <div class="hr-head">
+          <p class="kicker">Pay Data Report Builder</p>
+          <h2 id="pd-h">One payroll file, the reports each jurisdiction expects.</h2>
+          <p class="intro">Upload your payroll sheet, map job titles, and review the checks before you build. Start with a free pre-flight check, then unlock the full builder for the states you report in. Analysis and formatting aid, not legal advice; you file with each agency yourself.</p>
+        </div>
+        <div class="pd-grid">
+          <div class="pd-states">
+            <a class="state" href="/pay-data/">
+              <span class="st-k">California · SB 464</span>
+              <h3>California Pay Data</h3>
+              <p>Map titles to the 23 SOC job categories, preview the preliminary payroll layout and keep a SOC mapping audit trail.</p>
+              <span class="go">Open California builder <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></span>
+            </a>
+            <a class="state" href="/pay-data/illinois/">
+              <span class="st-k">Illinois · EPRC</span>
+              <h3>Illinois EPRC Builder</h3>
+              <p>Builds the 16-column IDOL upload CSV, fixes leading-zero SSNs and wage rounding, and checks all 102 counties.</p>
+              <span class="go">Open Illinois builder <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></span>
+            </a>
+            <a class="state" href="/pay-data/massachusetts/">
+              <span class="st-k">Massachusetts · due Feb 1, 2027</span>
+              <h3>Massachusetts Workforce Data</h3>
+              <p>Builds the EEO-1 Component 1 workforce matrix from your payroll, with a portal-ready PDF and working copies.</p>
+              <span class="go">Open Massachusetts builder <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></span>
+            </a>
+            <a class="state" href="/pay-data/#pricing">
+              <span class="st-k">European Union · Article 9</span>
+              <h3>EU Pay Transparency</h3>
+              <p>Mean and median gender pay gaps, variable pay, pay quartiles and 5% category flags, with a printable report.</p>
+              <span class="go">See the CA + EU bundle <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></span>
+            </a>
+          </div>
+          <aside class="price-card" aria-labelledby="pd-price-h">
+            <h3 id="pd-price-h">Early-bird pricing</h3>
+            <p class="sub">Reporting Year 2026. Prices in US dollars.</p>
+            <ul>
+              <li><span>Free Pre-Flight checks</span><b>$0</b></li>
+              <li><span>Single-state pass (CA, IL or MA)</span><b>$149<small>$179 regular</small></b></li>
+              <li><span>California + EU bundle</span><b>$199<small>$229 regular</small></b></li>
+              <li class="best"><span>Compliance Suite (CA + IL + MA + EU)</span><b>$249<small>$299 regular</small></b></li>
+            </ul>
+            <p class="note">Secure checkout by Stripe. Your license key arrives by email from hello@getsteadfeed.com.</p>
+            <a class="btn" href="/pay-data/#pricing">See Pay Data pricing <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="hr-sec soft" id="autopilot" aria-labelledby="ap-h">
+      <div class="wrap">
+        <div class="hr-head">
+          <p class="kicker">Pay Transparency Autopilot</p>
+          <h2 id="ap-h">Every new job ad checked within 15 minutes.</h2>
+          <p class="intro">Stop re-reading every posting. Autopilot reads the public job feeds you already use and lists potential issues for a person to review, with a ready-to-use fix.</p>
+        </div>
+        <ol class="ap-steps">
+          <li><h3>Paste a careers link</h3><p>Add your public careers page or job-board link once. That’s the setup.</p></li>
+          <li><h3>Every posting is checked</h3><p>New postings are checked within 15 minutes, and every live posting is re-checked daily, against the pay-range rules we track.</p></li>
+          <li><h3>Flags with a ready-to-use fix</h3><p>Each potential issue is listed by jurisdiction with a plain-English reason and a drafted fix. Autopilot never makes up pay.</p></li>
+          <li><h3>Monday summary</h3><p>A weekly email covers what changed, and you can run a check anytime with Scan now.</p></li>
+        </ol>
+        <p class="boards">Works with public Greenhouse, Lever, Ashby, Workable, Breezy HR and JazzHR boards.</p>
+        <div class="ap-plans">
+          <span><b>Free first scan</b> · 1 board, up to 25 postings, no card</span>
+          <span><b>Starter</b> $49/mo</span>
+          <span><b>Growth</b> $99/mo</span>
+          <span><b>Multi-brand</b> $249/mo</span>
+          <a class="btn" href="https://app.getsteadfeed.com/">Start a free scan <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
+          <a href="/autopilot/">Autopilot pricing and details</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="hr-sec" id="free-tools" aria-labelledby="free-h">
+      <div class="wrap">
+        <div class="hr-head">
+          <p class="kicker">Free HR tools &amp; guides</p>
+          <h2 id="free-h">Try it on one job ad or one payroll file, free.</h2>
+          <p class="intro">No sign-up. The browser tools run on your device, and nothing you paste or upload is sent anywhere.</p>
+        </div>
+        <div class="free-grid">
+          <a class="free-card" href="/pay-transparency/checker/"><span class="ico"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-scan"/></svg></span><span><h3>Pay Transparency Checker <span class="free-tag">Free</span></h3><p>Paste one job ad to see which US pay-transparency laws apply and whether a pay range was found.</p></span></a>
+          <a class="free-card" href="/pay-transparency/fixer/"><span class="ico"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-spark"/></svg></span><span><h3>Job Ad Fixer <span class="free-tag">Free</span></h3><p>Rewrites a flagged job ad with your pay range and benefits, and explains every change.</p></span></a>
+          <a class="free-card" href="/pay-data/illinois/preflight/"><span class="ico"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span><span><h3>Illinois Pre-Flight Checker <span class="free-tag">Free</span></h3><p>Check an Illinois EPRC file for upload problems before you submit it.</p></span></a>
+          <a class="free-card" href="/pay-data/massachusetts/preflight/"><span class="ico"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span><span><h3>Massachusetts Pre-Flight <span class="nw">Checker <span class="free-tag">Free</span></span></h3><p>Check your Massachusetts workforce data before the Feb 1, 2027 deadline.</p></span></a>
+          <a class="free-card" href="/pay-data/soc-lookup/"><span class="ico"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-search"/></svg></span><span><h3>SOC Code Lookup <span class="free-tag">Free</span></h3><p>Find the SOC code and California job category for a job title.</p></span></a>
+          <a class="free-card" href="/pay-transparency/laws/"><span class="ico"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-pin"/></svg></span><span><h3>State Pay-Range Laws <span class="free-tag">Free</span></h3><p>Plain-English summaries of state pay-transparency posting rules, with official sources.</p></span></a>
+          <a class="free-card" href="/guides/pay-transparent-job-ads/"><span class="ico"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-file"/></svg></span><span><h3>Pay-Transparent Job Ads <span class="nw">Guide <span class="free-tag">Free</span></span></h3><p>How to write a pay-transparent job ad, state by state.</p></span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="hr-sec soft" id="trust" aria-labelledby="trust-h">
+      <div class="wrap">
+        <div class="hr-head">
+          <p class="kicker">Why teams trust Steadfeed</p>
+          <h2 id="trust-h">Careful with your data, and careful with claims.</h2>
+        </div>
+        <div class="trust-grid">
+          <div class="trust"><span class="ico"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-lock"/></svg></span><h3>Payroll stays on your device</h3><p>Pay Data builders calculate in your browser. Payroll files are not uploaded, stored on a server or sent anywhere.</p></div>
+          <div class="trust"><span class="ico"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-eye"/></svg></span><h3>Public job feeds only</h3><p>Autopilot reads the public careers pages and job boards you link. It does not log in to your HR systems.</p></div>
+          <div class="trust"><span class="ico"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-shield"/></svg></span><h3>Analysis aids, not legal advice</h3><p>Results are potential issues for a person to review. They are not legal advice or a compliance certificate.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="hr-sec" id="about" aria-labelledby="about-h">
+      <div class="wrap hr-about">
         <div>
           <p class="kicker">About</p>
-          <h2>A small software studio in Cottage Grove, Oregon.</h2>
-          <p class="intro">Steadfeed makes small, dependable tools for the repetitive checks that eat up a week: are our job posts showing pay, can AI assistants see our site, did that policy page change? Each tool is built to do that one job, explain what it found in plain English and charge by the result, not by the month.</p>
+          <h2 id="about-h">HR and pay compliance software from Cottage Grove, Oregon.</h2>
+          <p class="intro">Steadfeed builds focused software for the pay compliance work that fills HR’s calendar: annual pay-data reports and job ads that must show pay. Each product explains what it found in plain English, so your team can decide what to fix.</p>
         </div>
-        <aside class="note-panel" id="contact"><span class="ico"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-mail"/></svg></span><h3>Contact</h3><p>Questions about a tool, pricing or a feature you need? Email is the fastest way to reach us: <a href="mailto:hello@getsteadfeed.com" style="color:#fff">hello@getsteadfeed.com</a>. We reply within one business day. For a specific tool, you can also use the Issues tab on its Apify Store page.</p></aside>
+        <div class="contact-card" id="contact">
+          <h3>Contact</h3>
+          <p>Questions about a product, pricing or a feature you need? Email is the fastest way to reach us:</p>
+          <a class="mail" href="mailto:hello@getsteadfeed.com"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-mail"/></svg>hello@getsteadfeed.com</a>
+          <p>We reply within one business day.</p>
+        </div>
       </div>
     </section>
 
-    <section class="cta">
+    <section class="hr-cta" aria-labelledby="cta-h">
       <div class="wrap">
-        <div class="cta-band">
-          <h2>Are you in HR? Start a free Autopilot scan.</h2>
-          <p>Paste your careers link once. Autopilot checks every new posting within 15 minutes against US state, city and Canadian pay-range rules, and emails you the moment an ad is flagged with a ready-to-use fix. Your first scan is free, no card needed. Potential issues for human review, not legal advice.</p>
-          <a class="btn btn-light btn-lg" href="https://app.getsteadfeed.com/">Start a free scan <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
-          <p class="fine">Want the details first? <a href="/autopilot/" style="color:#d3d9f2">See Autopilot pricing and how it works</a></p>
-          <p class="fine">Just one posting? <a href="pay-transparency/checker/" style="color:#d3d9f2">Try the free pay transparency checker</a></p>
-          <p class="fine">Preparing California’s 2027 pay-data report? <a href="/pay-data/" style="color:#d3d9f2">Try the browser-only Pay Data Report Builder</a> or the <a href="/pay-data/soc-lookup/" style="color:#d3d9f2">free SOC code lookup</a></p>
-          <p class="fine">Not in HR? <a href="#products" style="color:#d3d9f2">Find the tools for you</a> or <a href="https://apify.com/steadfeed?utm_source=steadfeed-site&amp;utm_medium=website&amp;utm_campaign=steadfeed-home&amp;utm_content=footer-band-cta" style="color:#d3d9f2">browse all Steadfeed tools on the Apify Store</a></p>
+        <div class="box">
+          <h2 id="cta-h">Start with a free check today.</h2>
+          <p>Run a free Autopilot scan of your job board, or try a free Pay Data pre-flight check on your payroll file. No card needed.</p>
+          <div class="row">
+            <a class="btn btn-light btn-lg" href="https://app.getsteadfeed.com/">Start a free scan</a>
+            <a class="btn-ghost" href="/pay-data/">Try Pay Data free <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
+          </div>
+          <p class="fine">Potential issues for human review, not legal advice.</p>
         </div>
+        <p class="quiet-other">Looking for our earlier website, Etsy and developer tools? <a href="/other-tools/">Other tools</a></p>
       </div>
     </section>
   </main>
@@ -309,21 +287,20 @@ document.documentElement.className="js";
       <div class="footer-grid">
         <div>
           <a class="wordmark" href="/" aria-label="Steadfeed home"><img class="logo" src="/assets/getsteadfeed-logo-light.png" alt="getsteadfeed" width="210" height="42"></a>
-          <p>Small, practical web and data tools, offered on the Apify Store. Cottage Grove, Oregon. This site uses no cookies. We use Cloudflare Web Analytics, a cookie-free service that counts visits in aggregate without tracking individuals.</p>
+          <p>HR and pay compliance software. Cottage Grove, Oregon. This site uses no cookies. We use Cloudflare Web Analytics, a cookie-free service that counts visits in aggregate without tracking individuals.</p>
           <p>Email is the fastest way to reach us: <a href="mailto:hello@getsteadfeed.com">hello@getsteadfeed.com</a>. We reply within one business day.</p>
         </div>
         <nav class="footer-nav" aria-label="Footer">
-        <a href="#hr">HR &amp; hiring</a>
+        <a href="/pay-data/">Pay Data</a>
         <a href="/autopilot/">Autopilot</a>
-        <a href="/pay-data/">Pay data</a>
+        <a href="/pay-transparency/checker/">Free checker</a>
+        <a href="/pay-transparency/fixer/">Job Ad Fixer</a>
         <a href="/pay-data/soc-lookup/">SOC code lookup</a>
-        <a href="#sellers">Etsy &amp; sellers</a>
-        <a href="#web">Websites &amp; marketing</a>
-        <a href="#developers">Developers &amp; AI</a>
-        <a href="pay-transparency/">For HR</a>
-        <a href="https://apify.com/steadfeed?utm_source=steadfeed-site&amp;utm_medium=website&amp;utm_campaign=steadfeed-home&amp;utm_content=footer-link">Apify Store</a>
+        <a href="/pay-transparency/laws/">Laws by state</a>
+        <a href="/guides/pay-transparent-job-ads/">Job ad guide</a>
         <a href="#about">About</a>
-        <a href="privacy.html">Privacy</a>
+        <a href="/privacy.html">Privacy</a>
+        <a href="/other-tools/">Other tools</a>
         <a href="mailto:hello@getsteadfeed.com">hello@getsteadfeed.com</a>
       </nav>
       </div>
