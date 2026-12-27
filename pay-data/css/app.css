@@ -142,3 +142,6 @@ body.pdr-standalone{margin:0;background:var(--pdr-bg);color:var(--pdr-ink);font:
 .pdr-app button.secondary.locked{background:#f1f5f9;color:#475569;border:1px solid #cbd5e1}
 @media (max-width:900px){.pdr-app .store{grid-template-columns:1fr}.pdr-app .price-grid.two{grid-template-columns:1fr} }
 @media (max-width:640px){.pdr-app h1.hero-title{font-size:1.6rem}.pdr-app .top{flex-wrap:wrap;gap:8px}.pdr-app .top-links{margin-left:0;width:100%;flex-wrap:wrap}.pdr-app .pdr-hero,.pdr-app .store,.pdr-app main,.pdr-app .intro-panel{padding-left:16px;padding-right:16px}}
+
+/* EUR checkout option on the Compliance Suite card */
+.pdr-app a.buy-btn.buy-eur{margin-top:8px;background:#fff;color:var(--pdr-brand);border:1px solid var(--pdr-brand);padding:9px 15px}

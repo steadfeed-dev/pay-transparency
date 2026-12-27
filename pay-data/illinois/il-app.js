@@ -433,6 +433,9 @@
     if (payload.tier === 'ca' || payload.tier === 'bundle') {
       return { ok: false, message: 'This is a ' + (payload.tier === 'ca' ? 'California Pay Data Pass' : 'California + EU Bundle') + ' key, which does not include Illinois EPRC. To unlock Illinois, get the Illinois EPRC Pass ($149 early bird) or upgrade to the Steadfeed Compliance Suite (CA + IL + EU, $249 early bird) \u2014 see pricing below, or email hello@getsteadfeed.com.' };
     }
+    if (payload.tier === 'eu') {
+      return { ok: false, message: 'This is an EU Pay Transparency Pass key, which does not include Illinois EPRC. To unlock Illinois, get the Illinois EPRC Pass ($149 early bird) or the Steadfeed Compliance Suite ($249 early bird), or email hello@getsteadfeed.com.' };
+    }
     if (payload.tier !== 'il' && payload.tier !== 'suite') {
       return { ok: false, message: 'This license key is not valid for Illinois EPRC (requires Illinois Pass or Compliance Suite).' };
     }

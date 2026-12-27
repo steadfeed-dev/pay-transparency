@@ -30,7 +30,9 @@
       return { ok: false, reason: 'payload', message: 'That license key isn\u2019t for the Pay Data Report Builder.' };
     if (payload.tier === 'il')
       return { ok: false, reason: 'tier', message: 'That is an Illinois EPRC Pass key. It unlocks the Illinois EPRC Report Builder at https://getsteadfeed.com/pay-data/illinois/ and does not include California or EU exports.' };
-    if (payload.tier !== 'ca' && payload.tier !== 'bundle' && payload.tier !== 'suite')
+    if (payload.tier === 'ma')
+      return { ok: false, reason: 'tier', message: 'That is a Massachusetts Workforce Data Pass key. It unlocks the Massachusetts Report Builder at https://getsteadfeed.com/pay-data/massachusetts/ and does not include California or EU exports.' };
+    if (payload.tier !== 'ca' && payload.tier !== 'bundle' && payload.tier !== 'eu' && payload.tier !== 'suite')
       return { ok: false, reason: 'payload', message: 'That license key isn\u2019t for the Pay Data Report Builder.' };
     if (opts.year && Number(payload.year) !== Number(opts.year))
       return { ok: false, reason: 'year', message: 'That license key is for Reporting Year ' + payload.year + ', not ' + opts.year + '.' };

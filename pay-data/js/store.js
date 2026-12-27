@@ -8,10 +8,11 @@
   const LS = CFG.licenseStorageKey || 'steadfeed.paydata.license';
   const IL_LS = CFG.ilLicenseStorageKey || 'steadfeed.ileprc.license';
   const YEAR = CFG.reportingYear || 2026;
-  const TIER_NAME = { free: 'Free', ca: 'California Pay Data Pass', bundle: 'California + EU Bundle Pass', suite: 'Steadfeed Compliance Suite (CA + IL + EU)' };
+  const TIER_NAME = { free: 'Free', ca: 'California Pay Data Pass', bundle: 'California + EU Bundle Pass', eu: 'EU Pay Transparency Pass', suite: 'Steadfeed Compliance Suite (CA + IL + MA + EU)' };
 
   const L = { tier: 'free', year: null, ref: '', key: '' };
-  const allows = (need) => need === 'ca' ? (L.tier === 'ca' || L.tier === 'bundle' || L.tier === 'suite') : (L.tier === 'bundle' || L.tier === 'suite');
+  // California exports: ca, bundle, suite. EU Article 9 exports: eu, bundle, suite (the standalone EU Pass never unlocks US state exports).
+  const allows = (need) => need === 'ca' ? (L.tier === 'ca' || L.tier === 'bundle' || L.tier === 'suite') : (L.tier === 'eu' || L.tier === 'bundle' || L.tier === 'suite');
 
   // ---------- pricing links ----------
   function wireBuy(id, noteId, url, label) {
@@ -39,9 +40,10 @@
   function gateHtml(need) {
     if (allows(need)) return '';
     const what = need === 'ca' ? 'California workbook and SOC audit trail exports' : 'EU Article 9 export and printable report';
-    const plan = need === 'ca' ? 'a California Pass or the CA + EU Bundle' : 'the CA + EU Bundle';
-    const upsell = L.tier === 'ca' && need === 'bundle' ? ' Your California Pass does not include the EU export; the Bundle does.' : '';
-    return '<div class="gate-box" data-gate="' + need + '"><strong>Locked in free mode.</strong> ' + what.charAt(0).toUpperCase() + what.slice(1) +
+    const plan = need === 'ca' ? 'a California Pass or the CA + EU Bundle' : 'the EU Pay Transparency Pass or the CA + EU Bundle';
+    const upsell = L.tier === 'ca' && need === 'bundle' ? ' Your California Pass does not include the EU export; the Bundle does.'
+      : L.tier === 'eu' && need === 'ca' ? ' Your EU Pay Transparency Pass covers the EU Article 9 export only; California exports need a California Pass, the CA + EU Bundle or the Compliance Suite.' : '';
+    return '<div class="gate-box" data-gate="' + need + '"><strong>' + (L.tier === 'free' ? 'Locked in free mode.' : 'Locked with your current pass.') + '</strong> ' + what.charAt(0).toUpperCase() + what.slice(1) +
       ' unlock with ' + plan + '.' + upsell + ' <a href="#pricing">See pricing</a> · <a href="#licenseBox">Have a license key?</a></div>';
   }
   function renderGates() {
@@ -66,7 +68,7 @@
     ev.preventDefault(); ev.stopImmediatePropagation();
     window.dispatchEvent(new CustomEvent('pdr:blocked', { detail: { button: b.id, need } }));
     const st = $('licenseStatus');
-    if (st) { st.className = 'license-status warn'; st.textContent = (need === 'ca' ? 'That export needs a California Pass or the CA + EU Bundle.' : 'The EU Article 9 export needs the CA + EU Bundle.') + ' Paste your license key here, or see pricing above.'; }
+    if (st) { st.className = 'license-status warn'; st.textContent = (need === 'ca' ? 'That export needs a California Pass, the CA + EU Bundle or the Compliance Suite.' : 'The EU Article 9 export needs the EU Pay Transparency Pass, the CA + EU Bundle or the Compliance Suite.') + ' Paste your license key here, or see pricing above.'; }
     const box = $('licenseBox'); if (box) box.scrollIntoView({ behavior: 'smooth', block: 'center' });
   }, true);
 
@@ -77,6 +79,8 @@
       ? 'Unlocked: Steadfeed Compliance Suite (Reporting Year ' + L.year + '). California workbook, SOC audit trail, and EU Article 9 export are available. The same key also unlocks the Illinois EPRC Report Builder at /pay-data/illinois/.'
       : L.tier === 'bundle'
       ? 'Unlocked: California + EU Bundle Pass (Reporting Year ' + L.year + '). California workbook, SOC audit trail, and EU Article 9 export are available.'
+      : L.tier === 'eu'
+      ? 'Unlocked: EU Pay Transparency Pass (Reporting Year ' + L.year + '). The EU Article 9 export and printable report are available. California exports are not included in this pass.'
       : 'Unlocked: California Pay Data Pass (Reporting Year ' + L.year + '). California workbook and SOC audit trail are available. The EU Article 9 export needs the CA + EU Bundle.';
   }
   async function applyKey(key, persist) {

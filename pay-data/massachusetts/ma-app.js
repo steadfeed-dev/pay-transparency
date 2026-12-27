@@ -526,8 +526,8 @@
     if (!valid) return { ok: false, message: 'License key signature is not valid.' };
     if (!payload || payload.v !== 1 || payload.p !== 'pay-data') return { ok: false, message: 'That license key isn\u2019t for a Steadfeed Compliance Suite product.' };
     if (payload.tier !== 'ma' && payload.tier !== 'suite') {
-      const names = { ca: 'California Pay Data Pass', bundle: 'California + EU Bundle', il: 'Illinois EPRC Pass' };
-      return { ok: false, message: 'This is a ' + (names[payload.tier] || payload.tier) + ' key, which does not include Massachusetts. To unlock Massachusetts, get the Massachusetts Workforce Data Pass ($149 early bird) or the Steadfeed Compliance Suite (CA + IL + MA + EU, $249 early bird).' };
+      const names = { ca: 'California Pay Data Pass', bundle: 'California + EU Bundle', il: 'Illinois EPRC Pass', eu: 'EU Pay Transparency Pass' };
+      return { ok: false, message: 'This is ' + (/^[aeiou]/i.test(names[payload.tier] || payload.tier) ? 'an ' : 'a ') + (names[payload.tier] || payload.tier) + ' key, which does not include Massachusetts. To unlock Massachusetts, get the Massachusetts Workforce Data Pass ($149 early bird) or the Steadfeed Compliance Suite (CA + IL + MA + EU, $249 early bird).' };
     }
     if (payload.year && Number(payload.year) !== Number(CFG.reportingYear || 2026)) return { ok: false, message: 'That license key is for Reporting Year ' + payload.year + ', not ' + (CFG.reportingYear || 2026) + '.' };
     return { ok: true, tier: payload.tier, year: payload.year, key: raw };
