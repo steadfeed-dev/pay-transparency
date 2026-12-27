@@ -165,3 +165,87 @@
 }
 
 .nw{white-space:nowrap}
+
+/* Three-tier product layout + product visuals — added 2026-12-26 */
+.tier-jump{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;max-width:980px;margin:2.4rem auto 0;text-align:left}
+.tier-jump a{display:flex;align-items:center;gap:.85rem;padding:.85rem 1rem;border-radius:16px;background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.14);text-decoration:none;color:#fff;transition:background .18s,border-color .18s,transform .18s}
+.tier-jump a:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.28);color:#fff;transform:translateY(-1px)}
+.tier-jump .n{flex:none;display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:10px;background:rgba(124,58,237,.32);border:1px solid rgba(255,255,255,.14);color:#dcd8ff;font-weight:700;font-size:.9rem}
+.tier-jump b{display:block;font-size:.98rem;font-weight:650;letter-spacing:-.01em}
+.tier-jump small{display:block;margin-top:.1rem;color:#aeb7dc;font-size:.82rem}
+
+.tier-head{max-width:760px}
+.tier-num{font-size:.76rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-ink)}
+.tier-head h2{margin-top:.45rem;font-size:clamp(1.8rem,3.6vw,2.5rem);line-height:1.14;font-weight:720;letter-spacing:-.03em;color:var(--ink)}
+.tier-platforms{margin-top:.45rem;font-style:italic;font-size:.92rem;color:#5b6484}
+.tier-intro{margin-top:.8rem;color:var(--muted);font-size:1.02rem;max-width:68ch}
+
+/* Tier 1: flagships */
+.tier-products{padding:4.6rem 0 4.8rem;background:#fff;scroll-margin-top:70px}
+.flag-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem;margin-top:2.2rem}
+.flag{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:0 24px 50px -28px rgba(30,41,90,.28),0 2px 6px rgba(30,41,90,.05);scroll-margin-top:80px}
+.flag-media{display:block;background:#fff;border-bottom:1px solid var(--line);padding:0}
+.flag-media img{display:block;width:100%;height:auto}
+.flag-body{display:flex;flex-direction:column;flex:1;padding:1.6rem 1.8rem 1.7rem}
+.flag-top{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.flag-kind{font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.flag .tag{font-size:.76rem;font-weight:650;letter-spacing:.03em;color:var(--ok);background:var(--ok-bg);border:1px solid var(--ok-line);padding:.22rem .68rem;border-radius:999px;white-space:nowrap}
+.flag h3{margin:.55rem 0 0;font-size:1.6rem;line-height:1.2;font-weight:730;letter-spacing:-.025em;color:var(--ink)}
+.flag-body>p:not(.flag-price){margin-top:.7rem;color:var(--muted);font-size:.99rem;line-height:1.55}
+.flag ul{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.45rem}
+.flag li{display:flex;gap:.6rem;align-items:flex-start;color:var(--text);font-size:.95rem}
+.flag li .icon{color:var(--ok);margin-top:.22rem;width:1.05em;height:1.05em;stroke-width:2.4}
+.flag-price{margin-top:auto;padding-top:1.1rem;color:var(--ink);font-size:.95rem}
+.flag ul + .flag-price{margin-top:1.15rem;border-top:1px solid var(--line)}
+.flag-price b{font-weight:700}
+.flag-price span{color:var(--muted)}
+.flag .actions{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem 1.1rem;margin-top:1.1rem}
+.flag .btn-ghost{display:inline-flex;align-items:center;gap:.4rem;color:var(--ink);font-weight:600;text-decoration:none;border:1px solid var(--line-strong);background:#fff;padding:.75rem 1.2rem;border-radius:999px;font-size:.95rem;box-shadow:none}
+.flag .btn-ghost:hover{background:var(--bg-soft);color:var(--ink)}
+.flag .textlink{color:var(--accent-ink);font-weight:600;text-decoration:none}
+.flag .textlink:hover{text-decoration:underline}
+
+/* Tier 2: components, quieter */
+.tier-components{padding:4rem 0 4.2rem;background:var(--bg-soft);border-block:1px solid var(--line);scroll-margin-top:70px}
+.tier-components .tier-head h2{font-size:clamp(1.55rem,3vw,2.05rem)}
+.comp-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:1rem;margin-top:1.8rem}
+.comp{grid-column:span 2;display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--shadow-sm);transition:box-shadow .2s,border-color .2s,transform .2s}
+.comp:hover{box-shadow:var(--shadow);border-color:var(--line-strong);transform:translateY(-2px)}
+.comp:nth-child(4){grid-column:2 / span 2}
+.comp:nth-child(5){grid-column:4 / span 2}
+.comp-media{display:block;background:#fff;border-bottom:1px solid #eef0f7}
+.comp-media img{display:block;width:100%;height:auto}
+.comp-body{display:flex;flex-direction:column;flex:1;padding:1.05rem 1.2rem 1.15rem}
+.comp h3{margin:0;font-size:1.04rem;color:var(--ink);letter-spacing:-.012em;line-height:1.3}
+.comp h3 .plat{font-weight:500;color:var(--muted);font-size:.9em}
+.comp-body>p:not(.c-price){margin-top:.35rem;color:var(--muted);font-size:.9rem;line-height:1.45}
+.c-price{margin-top:auto;padding-top:.75rem;font-size:.9rem;color:var(--ink)}
+.c-price b{font-weight:680}
+.c-price .c-note{display:block;color:var(--muted);font-size:.82rem;margin-top:.1rem}
+.c-links{display:flex;flex-wrap:wrap;gap:.4rem 1rem;margin-top:.6rem;font-size:.9rem}
+.c-link{display:inline-flex;align-items:center;gap:.3rem;font-weight:620;color:var(--accent-ink);text-decoration:none}
+.c-link:hover{text-decoration:underline}
+.c-link.quiet{color:var(--muted);font-weight:550}
+.tier-more{margin-top:1.3rem;font-size:.9rem;color:var(--muted)}
+.tier-more a{color:#3d4a6b}
+
+/* Tier 3 */
+.tier-free .tier-head h2{margin-top:.45rem}
+
+@media (max-width:1000px){
+  .tier-jump{grid-template-columns:1fr;max-width:520px}
+  .flag-grid{grid-template-columns:1fr;max-width:640px;margin-inline:auto}
+  .comp-grid{grid-template-columns:repeat(2,1fr)}
+  .comp,.comp:nth-child(4),.comp:nth-child(5){grid-column:auto}
+  .comp:nth-child(5){grid-column:1 / -1;max-width:calc(50% - .5rem);justify-self:center;width:100%}
+}
+@media (max-width:760px){
+  .tier-products{padding:3.2rem 0 3.4rem}
+  .tier-components{padding:3rem 0 3.2rem}
+  .flag-body{padding:1.3rem 1.25rem 1.4rem}
+  .flag h3{font-size:1.38rem}
+  .flag-top{flex-wrap:wrap;gap:.5rem}
+  .comp-grid{grid-template-columns:1fr}
+  .comp:nth-child(5){grid-column:auto;max-width:none}
+}
+
