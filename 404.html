@@ -24,6 +24,14 @@
       window.location.replace("/pay-data/" + window.location.search + window.location.hash);
       return;
     }
+    if (/^\/autopilot\/.+/.test(cleaned)) {
+      window.location.replace("/autopilot/" + window.location.search + window.location.hash);
+      return;
+    }
+    if (/^\/pay-transparency\/checker\/.+/.test(cleaned)) {
+      window.location.replace("/pay-transparency/checker/" + window.location.search + window.location.hash);
+      return;
+    }
     if (cleaned && cleaned !== decoded && cleaned.charAt(0) === "/" && cleaned.charAt(1) !== "/") {
       window.location.replace(cleaned + window.location.search + window.location.hash);
     }
