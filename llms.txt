@@ -34,6 +34,7 @@ Key facts (as of December 2026):
 - [How to write a pay-transparent job ad](https://getsteadfeed.com/guides/pay-transparent-job-ads/)
 
 ## Free checkers
+- [Pay Transparency Report Card](https://getsteadfeed.com/report-card/): share of public job postings that show a clear numeric pay range, by jurisdiction and role family, from a scan of public job boards. Machine-readable data: https://getsteadfeed.com/report-card/data.json
 
 - [Illinois Pre-Flight Checker](https://getsteadfeed.com/pay-data/illinois/preflight/): checks an Illinois EPRC file before upload.
 - [Massachusetts Pre-Flight Checker](https://getsteadfeed.com/pay-data/massachusetts/preflight/): checks Massachusetts workforce data, upload file type and file name.
