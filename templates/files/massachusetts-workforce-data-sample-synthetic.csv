@@ -1,0 +1,173 @@
+Employee ID,Job Title,EEO-1 Category,Sex,Race/Ethnicity,Establishment,Establishment Address,Establishment State,Primary Work State,Headquarters,Hire Date,Termination Date,Pay Period Start,Pay Period End
+E1001,Chief Executive Officer,1,Female,White,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,2/15/2017,,11/1/2026,11/14/2026
+E1002,Chief Financial Officer,1,Female,Hispanic or Latino,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,1/7/2022,,11/1/2026,11/14/2026
+E1003,Software Developer,3,Male,White,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,5/19/2015,,11/1/2026,11/14/2026
+E1004,Maintenance Technician,4,Male,White,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,12/12/2012,,11/1/2026,11/14/2026
+E1005,HR Manager,2,Male,Asian,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,9/5/2021,,11/1/2026,11/14/2026
+E1006,Forklift Driver,8,Female,Two or More Races,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,10/9/2014,,11/1/2026,11/14/2026
+E1007,Maintenance Technician,4,Female,White,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,3/16/2023,,11/1/2026,11/14/2026
+E1008,Account Executive,5,Male,Asian,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,6/21/2018,,11/1/2026,11/14/2026
+E1009,Mechanical Engineer,3,Female,Native Hawaiian or Other Pacific Islander,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,12/27/2015,,11/1/2026,11/14/2026
+E1010,HR Specialist,3,Female,American Indian or Alaska Native,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,1/6/2024,,11/1/2026,11/14/2026
+E1011,Accountant,3,Female,Asian,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,7/24/2023,,11/1/2026,11/14/2026
+E1012,Forklift Driver,8,Male,Native Hawaiian or Other Pacific Islander,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,4/20/2016,,11/1/2026,11/14/2026
+E1013,Software Developer,3,Male,White,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,2/6/2020,,11/1/2026,11/14/2026
+E1014,Janitor,10,Female,White,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,1/7/2024,,11/1/2026,11/14/2026
+E1015,Forklift Driver,8,Female,Hispanic or Latino,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,3/11/2023,,11/1/2026,11/14/2026
+E1016,Operations Manager,2,Female,Hispanic or Latino,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,11/15/2017,,11/1/2026,11/14/2026
+E1017,Welder,7,Male,Black or African American,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,11/12/2021,,11/1/2026,11/14/2026
+E1018,Welder,7,Female,American Indian or Alaska Native,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,11/15/2015,,11/1/2026,11/14/2026
+E1019,Sales Representative,5,Male,Native Hawaiian or Other Pacific Islander,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,12/15/2015,,11/1/2026,11/14/2026
+E1020,Account Executive,5,Female,Black or African American,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,10/15/2025,,11/1/2026,11/14/2026
+E1021,HR Manager,2,Female,White,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,10/27/2024,,11/1/2026,11/14/2026
+E1022,Receptionist,6,Male,White,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,1/24/2020,,11/1/2026,11/14/2026
+E1023,Software Developer,3,Male,White,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,2/8/2016,,11/1/2026,11/14/2026
+E1024,Operations Manager,2,Male,White,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,8/16/2018,,11/1/2026,11/14/2026
+E1025,Software Developer,3,Male,Asian,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,8/24/2024,,11/1/2026,11/14/2026
+E1026,Janitor,10,Female,Native Hawaiian or Other Pacific Islander,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,9/20/2012,,11/1/2026,11/14/2026
+E1027,Software Developer,3,Male,White,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,12/13/2013,,11/1/2026,11/14/2026
+E1028,Forklift Driver,8,Male,White,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,7/25/2025,,11/1/2026,11/14/2026
+E1029,Account Executive,5,Female,White,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,1/2/2021,,11/1/2026,11/14/2026
+E1030,HR Specialist,3,Male,Native Hawaiian or Other Pacific Islander,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,4/17/2012,,11/1/2026,11/14/2026
+E1031,Financial Analyst,3,Female,Asian,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,10/11/2016,,11/1/2026,11/14/2026
+E1032,Operations Manager,2,Female,Asian,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,9/25/2024,,11/1/2026,11/14/2026
+E1033,HR Manager,2,Male,American Indian or Alaska Native,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,2/4/2022,,11/1/2026,11/14/2026
+E1034,Accountant,3,Female,American Indian or Alaska Native,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,6/14/2016,,11/1/2026,11/14/2026
+E1035,Lab Technician,4,Male,American Indian or Alaska Native,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,10/13/2024,,11/1/2026,11/14/2026
+E1036,Machinist,7,Female,Two or More Races,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,1/16/2014,,11/1/2026,11/14/2026
+E1037,Forklift Driver,8,Female,American Indian or Alaska Native,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,2/12/2013,,11/1/2026,11/14/2026
+E1038,Janitor,10,Male,Black or African American,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,10/3/2023,,11/1/2026,11/14/2026
+E1039,Administrative Assistant,6,Female,White,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,8/20/2016,,11/1/2026,11/14/2026
+E1040,Account Executive,5,Male,White,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,7/6/2015,,11/1/2026,11/14/2026
+E1041,Sales Representative,5,Female,Black or African American,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,1/9/2018,,11/1/2026,11/14/2026
+E1042,Material Handler,9,Male,Black or African American,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,7/6/2013,,11/1/2026,11/14/2026
+E1043,Security Guard,10,Male,Black or African American,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,11/21/2019,,11/1/2026,11/14/2026
+E1044,Maintenance Technician,4,Male,Native Hawaiian or Other Pacific Islander,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,5/11/2021,,11/1/2026,11/14/2026
+E1045,Sales Representative,5,Female,Black or African American,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,11/6/2020,,11/1/2026,11/14/2026
+E1046,Lab Technician,4,Female,White,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,2/19/2013,,11/1/2026,11/14/2026
+E1047,Janitor,10,Male,Asian,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,4/6/2013,,11/1/2026,11/14/2026
+E1048,Accountant,3,Female,White,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,12/14/2019,,11/1/2026,11/14/2026
+E1049,Software Developer,3,Female,Native Hawaiian or Other Pacific Islander,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,10/11/2012,,11/1/2026,11/14/2026
+E1050,Maintenance Technician,4,Female,American Indian or Alaska Native,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,4/25/2014,,11/1/2026,11/14/2026
+E1051,Security Guard,10,Male,White,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,4/20/2016,,11/1/2026,11/14/2026
+E1052,Machine Operator,8,Female,Asian,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,1/12/2022,,11/1/2026,11/14/2026
+E1053,Sales Representative,5,Female,Hispanic or Latino,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,12/12/2022,,11/1/2026,11/14/2026
+E1054,Lab Technician,4,Female,Two or More Races,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,5/21/2016,,11/1/2026,11/14/2026
+E1055,Payroll Clerk,6,Female,American Indian or Alaska Native,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,2/8/2013,,11/1/2026,11/14/2026
+E1056,Payroll Clerk,6,Female,White,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,7/21/2019,,11/1/2026,11/14/2026
+E1057,Financial Analyst,3,Female,Native Hawaiian or Other Pacific Islander,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,9/16/2012,,11/1/2026,11/14/2026
+E1058,Software Developer,3,Female,White,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,4/2/2024,,11/1/2026,11/14/2026
+E1059,Mechanical Engineer,3,Female,White,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,4/1/2020,,11/1/2026,11/14/2026
+E1060,Shift Supervisor,2,Male,Black or African American,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,4/16/2024,,11/1/2026,11/14/2026
+E1061,Maintenance Technician,4,Female,Asian,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,3/22/2024,,11/1/2026,11/14/2026
+E1062,Janitor,10,Female,White,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,11/15/2025,,11/1/2026,11/14/2026
+E1063,Shift Supervisor,2,Female,Hispanic or Latino,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,11/5/2025,,11/1/2026,11/14/2026
+E1064,Assembler,8,Male,Two or More Races,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,6/7/2013,,11/1/2026,11/14/2026
+E1065,Welder,7,Female,White,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,4/4/2014,,11/1/2026,11/14/2026
+E1066,Software Developer,3,Male,American Indian or Alaska Native,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,3/13/2013,,11/1/2026,11/14/2026
+E1067,Lab Technician,4,Male,Hispanic or Latino,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,9/16/2017,,11/1/2026,11/14/2026
+E1068,Administrative Assistant,6,Male,American Indian or Alaska Native,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,6/5/2021,,11/1/2026,11/14/2026
+E1069,Quality Technician,4,Male,Hispanic or Latino,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,5/20/2016,,11/1/2026,11/14/2026
+E1070,Mechanical Engineer,3,Male,American Indian or Alaska Native,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,8/13/2015,,11/1/2026,11/14/2026
+E1071,Sales Representative,5,Male,White,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,4/17/2016,,11/1/2026,11/14/2026
+E1072,HR Manager,2,Female,American Indian or Alaska Native,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,7/10/2017,,11/1/2026,11/14/2026
+E1073,Administrative Assistant,6,Female,Native Hawaiian or Other Pacific Islander,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,8/25/2016,,11/1/2026,11/14/2026
+E1074,Plant Manager,2,Female,Black or African American,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,8/23/2019,,11/1/2026,11/14/2026
+E1075,Payroll Clerk,6,Female,Hispanic or Latino,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,7/9/2019,,11/1/2026,11/14/2026
+E1076,Payroll Clerk,6,Female,Hispanic or Latino,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,9/19/2021,,11/1/2026,11/14/2026
+E1077,Account Executive,5,Male,White,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,12/27/2014,,11/1/2026,11/14/2026
+E1078,Operations Manager,2,Female,Hispanic or Latino,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,4/19/2012,,11/1/2026,11/14/2026
+E1079,Payroll Clerk,6,Female,Hispanic or Latino,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,2/15/2019,,11/1/2026,11/14/2026
+E1080,Maintenance Technician,4,Male,Black or African American,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,7/10/2015,,11/1/2026,11/14/2026
+E1081,Electrician,7,Male,White,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,8/18/2021,,11/1/2026,11/14/2026
+E1082,HR Manager,2,Male,Asian,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,4/11/2020,,11/1/2026,11/14/2026
+E1083,HR Specialist,3,Male,Asian,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,10/3/2019,,11/1/2026,11/14/2026
+E1084,Material Handler,9,Male,Hispanic or Latino,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,4/9/2019,,11/1/2026,11/14/2026
+E1085,Security Guard,10,Female,Native Hawaiian or Other Pacific Islander,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,4/11/2025,,11/1/2026,11/14/2026
+E1086,Account Executive,5,Male,Hispanic or Latino,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,4/19/2014,,11/1/2026,11/14/2026
+E1087,Accountant,3,Female,White,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,6/5/2012,,11/1/2026,11/14/2026
+E1088,Security Guard,10,Female,Hispanic or Latino,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,4/26/2023,,11/1/2026,11/14/2026
+E1089,Machinist,7,Female,Native Hawaiian or Other Pacific Islander,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,6/7/2018,,11/1/2026,11/14/2026
+E1090,Shift Supervisor,2,Female,Black or African American,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,10/14/2013,,11/1/2026,11/14/2026
+E1091,Shift Supervisor,2,Male,Asian,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,1/18/2019,,11/1/2026,11/14/2026
+E1092,Warehouse Associate,9,Female,Asian,Boston Headquarters,"100 Harbor St, Boston, MA",MA,MA,Y,10/5/2016,,11/1/2026,11/14/2026
+E1093,Plant Manager,2,Female,Two or More Races,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,7/20/2015,,11/1/2026,11/14/2026
+E1094,Welder,7,Female,White,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,1/5/2012,,11/1/2026,11/14/2026
+E1095,Financial Analyst,3,Male,White,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,11/1/2017,,11/1/2026,11/14/2026
+E1096,Security Guard,10,Male,Asian,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,9/2/2024,,11/1/2026,11/14/2026
+E1097,Welder,7,Male,White,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,10/26/2018,,11/1/2026,11/14/2026
+E1098,Operations Manager,2,Male,Asian,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,1/19/2019,,11/1/2026,11/14/2026
+E1099,Machinist,7,Male,White,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,9/17/2014,,11/1/2026,11/14/2026
+E1100,Forklift Driver,8,Male,American Indian or Alaska Native,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,1/3/2023,,11/1/2026,11/14/2026
+E1101,Mechanical Engineer,3,Female,Hispanic or Latino,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,5/16/2019,,11/1/2026,11/14/2026
+E1102,Administrative Assistant,6,Female,Hispanic or Latino,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,1/12/2016,,11/1/2026,11/14/2026
+E1103,Financial Analyst,3,Male,Asian,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,11/10/2023,,11/1/2026,11/14/2026
+E1104,Material Handler,9,Male,Two or More Races,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,10/3/2016,,11/1/2026,11/14/2026
+E1105,Shift Supervisor,2,Female,White,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,3/17/2015,,11/1/2026,11/14/2026
+E1106,Plant Manager,2,Male,White,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,10/3/2023,,11/1/2026,11/14/2026
+E1107,Assembler,8,Male,White,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,4/24/2020,,11/1/2026,11/14/2026
+E1108,Material Handler,9,Female,White,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,6/15/2015,,11/1/2026,11/14/2026
+E1109,Plant Manager,2,Female,White,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,12/19/2023,,11/1/2026,11/14/2026
+E1110,Forklift Driver,8,Male,White,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,7/6/2018,,11/1/2026,11/14/2026
+E1111,Quality Technician,4,Male,Two or More Races,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,5/13/2020,,11/1/2026,11/14/2026
+E1112,Shift Supervisor,2,Male,Black or African American,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,7/3/2014,,11/1/2026,11/14/2026
+E1113,Account Executive,5,Male,American Indian or Alaska Native,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,7/12/2014,,11/1/2026,11/14/2026
+E1114,Administrative Assistant,6,Female,Hispanic or Latino,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,12/1/2019,,11/1/2026,11/14/2026
+E1115,Electrician,7,Female,Asian,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,1/19/2021,,11/1/2026,11/14/2026
+E1116,Machine Operator,8,Female,White,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,2/3/2024,,11/1/2026,11/14/2026
+E1117,Janitor,10,Male,Black or African American,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,1/11/2016,,11/1/2026,11/14/2026
+E1118,Administrative Assistant,6,Female,White,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,6/24/2024,,11/1/2026,11/14/2026
+E1119,Assembler,8,Female,Two or More Races,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,1/16/2014,,11/1/2026,11/14/2026
+E1120,Maintenance Technician,4,Female,Hispanic or Latino,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,5/26/2019,,11/1/2026,11/14/2026
+E1121,Welder,7,Male,Asian,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,5/27/2023,,11/1/2026,11/14/2026
+E1122,Welder,7,Male,Native Hawaiian or Other Pacific Islander,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,7/21/2022,,11/1/2026,11/14/2026
+E1123,Sales Representative,5,Male,White,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,12/12/2015,,11/1/2026,11/14/2026
+E1124,Payroll Clerk,6,Male,Asian,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,11/20/2022,,11/1/2026,11/14/2026
+E1125,Accountant,3,Male,Two or More Races,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,5/9/2012,,11/1/2026,11/14/2026
+E1126,HR Specialist,3,Male,White,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,5/18/2023,,11/1/2026,11/14/2026
+E1127,Payroll Clerk,6,Male,Black or African American,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,4/18/2016,,11/1/2026,11/14/2026
+E1128,Lab Technician,4,Female,Hispanic or Latino,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,12/8/2017,,11/1/2026,11/14/2026
+E1129,Software Developer,3,Female,White,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,6/16/2021,,11/1/2026,11/14/2026
+E1130,Administrative Assistant,6,Female,White,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,3/22/2023,,11/1/2026,11/14/2026
+E1131,Electrician,7,Male,White,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,4/10/2016,,11/1/2026,11/14/2026
+E1132,Janitor,10,Female,Asian,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,12/18/2013,,11/1/2026,11/14/2026
+E1133,Machinist,7,Female,White,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,7/18/2024,,11/1/2026,11/14/2026
+E1134,Welder,7,Male,American Indian or Alaska Native,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,10/10/2013,,11/1/2026,11/14/2026
+E1135,Security Guard,10,Female,White,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,4/1/2018,,11/1/2026,11/14/2026
+E1136,Welder,7,Female,Native Hawaiian or Other Pacific Islander,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,7/20/2017,,11/1/2026,11/14/2026
+E1137,Mechanical Engineer,3,Female,White,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,11/12/2023,,11/1/2026,11/14/2026
+E1138,Software Developer,3,Male,White,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,1/11/2023,,11/1/2026,11/14/2026
+E1139,Electrician,7,Female,Native Hawaiian or Other Pacific Islander,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,12/21/2018,,11/1/2026,11/14/2026
+E1140,HR Manager,2,Male,American Indian or Alaska Native,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,5/16/2015,,11/1/2026,11/14/2026
+E1141,Forklift Driver,8,Female,White,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,2/26/2017,,11/1/2026,11/14/2026
+E1142,Operations Manager,2,Male,Native Hawaiian or Other Pacific Islander,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,9/13/2021,,11/1/2026,11/14/2026
+E1143,Security Guard,10,Male,White,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,4/25/2023,,11/1/2026,11/14/2026
+E1144,Operations Manager,2,Female,White,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,2/23/2019,,11/1/2026,11/14/2026
+E1145,HR Manager,2,Female,Two or More Races,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,7/19/2017,,11/1/2026,11/14/2026
+E1146,Electrician,7,Female,White,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,5/7/2017,,11/1/2026,11/14/2026
+E1147,Lab Technician,4,Male,White,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,7/2/2015,,11/1/2026,11/14/2026
+E1148,Shift Supervisor,2,Female,White,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,12/8/2013,,11/1/2026,11/14/2026
+E1149,Lab Technician,4,Male,White,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,7/6/2013,,11/1/2026,11/14/2026
+E1150,Receptionist,6,Male,White,Worcester Plant,"45 Mill St, Worcester, MA",MA,MA,N,1/7/2018,,11/1/2026,11/14/2026
+E1151,Plant Manager,2,Female,Two or More Races,Hartford Office,"12 Main St, Hartford, CT",CT,MA,N,10/20/2018,,11/1/2026,11/14/2026
+E1152,Software Developer,3,Female,American Indian or Alaska Native,Hartford Office,"12 Main St, Hartford, CT",CT,MA,N,1/22/2023,,11/1/2026,11/14/2026
+E1153,Quality Technician,4,Male,Native Hawaiian or Other Pacific Islander,Hartford Office,"12 Main St, Hartford, CT",CT,MA,N,4/27/2023,,11/1/2026,11/14/2026
+E1154,Warehouse Associate,9,Male,White,Hartford Office,"12 Main St, Hartford, CT",CT,CT,N,5/12/2019,,11/1/2026,11/14/2026
+E1155,Account Executive,5,Male,American Indian or Alaska Native,Hartford Office,"12 Main St, Hartford, CT",CT,CT,N,7/10/2015,,11/1/2026,11/14/2026
+E1156,Electrician,7,Female,Black or African American,Hartford Office,"12 Main St, Hartford, CT",CT,CT,N,7/26/2014,,11/1/2026,11/14/2026
+E1157,HR Specialist,3,Female,Two or More Races,Hartford Office,"12 Main St, Hartford, CT",CT,CT,N,7/3/2023,,11/1/2026,11/14/2026
+E1158,Warehouse Associate,9,Male,White,Hartford Office,"12 Main St, Hartford, CT",CT,CT,N,2/8/2013,,11/1/2026,11/14/2026
+E1159,Quality Technician,4,Male,Hispanic or Latino,Hartford Office,"12 Main St, Hartford, CT",CT,CT,N,12/18/2020,,11/1/2026,11/14/2026
+E1160,Electrician,7,Female,Native Hawaiian or Other Pacific Islander,Hartford Office,"12 Main St, Hartford, CT",CT,CT,N,4/4/2024,,11/1/2026,11/14/2026
+E1161,Janitor,10,Male,Two or More Races,Hartford Office,"12 Main St, Hartford, CT",CT,CT,N,1/10/2020,,11/1/2026,11/14/2026
+E1162,HR Specialist,3,Female,Black or African American,Hartford Office,"12 Main St, Hartford, CT",CT,CT,N,7/1/2016,,11/1/2026,11/14/2026
+E1163,Welder,7,Male,White,Hartford Office,"12 Main St, Hartford, CT",CT,CT,N,4/11/2024,,11/1/2026,11/14/2026
+E1164,Administrative Assistant,6,Male,White,Hartford Office,"12 Main St, Hartford, CT",CT,CT,N,11/25/2023,,11/1/2026,11/14/2026
+E1165,HR Specialist,3,Male,Asian,Hartford Office,"12 Main St, Hartford, CT",CT,CT,N,1/15/2013,,11/1/2026,11/14/2026
+E1166,Machine Operator,8,Female,Asian,Hartford Office,"12 Main St, Hartford, CT",CT,CT,N,8/24/2015,,11/1/2026,11/14/2026
+E1167,Operations Manager,2,Male,Black or African American,Hartford Office,"12 Main St, Hartford, CT",CT,CT,N,10/21/2016,,11/1/2026,11/14/2026
+E1168,Mechanical Engineer,3,Female,White,Hartford Office,"12 Main St, Hartford, CT",CT,CT,N,5/21/2021,,11/1/2026,11/14/2026
+E1169,Assembler,8,Male,Two or More Races,Hartford Office,"12 Main St, Hartford, CT",CT,CT,N,9/12/2018,,11/1/2026,11/14/2026
+E1170,Material Handler,9,Male,Hispanic or Latino,Hartford Office,"12 Main St, Hartford, CT",CT,CT,N,7/17/2014,,11/1/2026,11/14/2026
+E1171,Plant Manager,2,Male,Black or African American,Hartford Office,"12 Main St, Hartford, CT",CT,CT,N,6/22/2022,,11/1/2026,11/14/2026
+E1172,Administrative Assistant,6,Male,White,Hartford Office,"12 Main St, Hartford, CT",CT,CT,N,6/2/2018,,11/1/2026,11/14/2026

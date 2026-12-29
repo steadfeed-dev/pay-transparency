@@ -1,0 +1,57 @@
+# Steadfeed
+
+> Steadfeed builds HR and pay compliance software. Pay Data Report Builders prepare California CRD pay data, Illinois Equal Pay Registration Certificate (EPRC), Massachusetts workforce data and EU Pay Transparency Directive Article 9 reports in the browser, so payroll files are not uploaded. Pay Transparency Autopilot checks job postings against US state, city and Canadian pay-range rules. Free pre-flight checkers, templates and guides are available with no sign-up. Tools are formatting and checking aids, not legal advice.
+
+Key facts (as of December 2026):
+- Free pre-flight checks: $0. Single-jurisdiction pass (California, Illinois or Massachusetts): $149 early bird ($179 regular). California + EU bundle: $199 early bird. Compliance Suite (CA + IL + MA + EU): $249 early bird ($299 regular). EU Pay Transparency Pass: €139 early bird.
+- Pay Transparency Autopilot: free first scan; Starter $49/month, Growth $99/month, Multi-brand $249/month.
+- Deadlines: Illinois EPRC stricter demographic checks from January 1, 2027; Massachusetts Workforce Data Report due February 1, 2027; California pay data report due May 12, 2027 (23 SOC-based job categories); first EU Article 9 reports due June 7, 2027.
+- Contact: hello@getsteadfeed.com
+
+## Free templates
+
+- [Free pay data templates and job-posting pay wording](https://getsteadfeed.com/templates/): starter CSV templates, synthetic samples and copy-paste pay-range wording for Illinois, Massachusetts, California, the EU, Ontario, British Columbia, Columbus and Cleveland.
+- [Illinois EPRC starter template (CSV)](https://getsteadfeed.com/templates/files/illinois-eprc-starter-template.csv): exact 16 IDOL columns: FirstName, LastName, SSN, Gender, Race, Ethnicity, Wages, HoursWorked, HireDate, TerminationDate, JobClassification, JobTitle, County, PaidHS, BaseHourlyRate, CBAYN.
+- [Illinois EPRC synthetic sample (CSV)](https://getsteadfeed.com/templates/files/illinois-eprc-sample-synthetic.csv): made-up employees using exact IDOL values.
+- [Massachusetts workforce data starter template (CSV)](https://getsteadfeed.com/templates/files/massachusetts-workforce-data-starter-template.csv): payroll columns the Massachusetts builder reads.
+- [Massachusetts synthetic sample (CSV)](https://getsteadfeed.com/templates/files/massachusetts-workforce-data-sample-synthetic.csv)
+- [California pay data payroll starter template (CSV)](https://getsteadfeed.com/templates/files/california-pay-data-payroll-starter-template.csv)
+- [California establishments starter template (CSV)](https://getsteadfeed.com/templates/files/california-pay-data-establishments-starter-template.csv)
+- [California synthetic sample payroll (CSV)](https://getsteadfeed.com/templates/files/california-pay-data-sample-synthetic.csv)
+- [CRD Reporting Year 2025 payroll employee report headers (CSV)](https://getsteadfeed.com/templates/files/california-crd-ry2025-payroll-employee-report-headers.csv)
+- [CRD Reporting Year 2026 preliminary headers, do not file (CSV)](https://getsteadfeed.com/templates/files/california-crd-ry2026-preliminary-headers-do-not-file.csv)
+- [EU pay transparency payroll starter template (CSV)](https://getsteadfeed.com/templates/files/eu-pay-transparency-payroll-starter-template.csv)
+- [EU synthetic sample payroll (CSV)](https://getsteadfeed.com/templates/files/eu-pay-transparency-sample-synthetic.csv)
+
+## Guides
+
+- [Pay data filing guides](https://getsteadfeed.com/guides/): index of all guides.
+- [Pay data filing checklist, side by side](https://getsteadfeed.com/guides/pay-data-filing-checklist/): California, Illinois, Massachusetts and EU reporting compared, plus job-posting pay rules by place.
+- [Illinois EPRC file errors and how to fix them](https://getsteadfeed.com/guides/illinois-eprc-file-errors/)
+- [Massachusetts workforce data report errors and how to fix them](https://getsteadfeed.com/guides/massachusetts-workforce-data-errors/)
+- [California pay data report errors and how to fix them](https://getsteadfeed.com/guides/california-pay-data-errors/)
+- [EU pay transparency reporting, explained plainly](https://getsteadfeed.com/guides/eu-pay-transparency-reporting/)
+- [How to write a pay-transparent job ad](https://getsteadfeed.com/guides/pay-transparent-job-ads/)
+
+## Free checkers
+
+- [Illinois Pre-Flight Checker](https://getsteadfeed.com/pay-data/illinois/preflight/): checks an Illinois EPRC file before upload.
+- [Massachusetts Pre-Flight Checker](https://getsteadfeed.com/pay-data/massachusetts/preflight/): checks Massachusetts workforce data, upload file type and file name.
+- [Pay Transparency Checker](https://getsteadfeed.com/pay-transparency/checker/): paste one job ad to see which pay-range rules may apply.
+- [Job Ad Fixer](https://getsteadfeed.com/pay-transparency/fixer/): rewrites a flagged job ad with your pay range and benefits.
+- [SOC code lookup](https://getsteadfeed.com/pay-data/soc-lookup/): SOC code and California job category for a job title.
+- [Client checkup for consultants and counsel](https://getsteadfeed.com/consultants/): a free 60-second client pay transparency and filing readiness check.
+
+## Products
+
+- [Pay Data Report Builder](https://getsteadfeed.com/pay-data/): California CRD pay data and EU Article 9 reports from a payroll export.
+- [Illinois EPRC Builder](https://getsteadfeed.com/pay-data/illinois/)
+- [Massachusetts Report Builder](https://getsteadfeed.com/pay-data/massachusetts/)
+- [Pay Transparency Autopilot](https://getsteadfeed.com/autopilot/): monitors job boards for pay-range rules.
+- [Pay-transparency laws by state](https://getsteadfeed.com/pay-transparency/laws/)
+
+## Optional
+
+- [Other tools](https://getsteadfeed.com/other-tools/)
+- [Privacy](https://getsteadfeed.com/privacy.html)
+- [Sitemap](https://getsteadfeed.com/sitemap.xml)

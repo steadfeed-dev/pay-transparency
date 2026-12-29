@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Massachusetts Workforce Data Report Errors and Fixes (Due Feb 1, 2027) — Steadfeed</title>
+  <meta name="description" content="Plain-English troubleshooting guide for the Massachusetts workforce data report: EEO-1 job categories, sex and race/ethnicity values, duplicates, Q4 snapshot period, and portal file type and file name rules.">
+  <meta name="theme-color" content="#0b1020">
+  <link rel="canonical" href="https://getsteadfeed.com/guides/massachusetts-workforce-data-errors/">
+  <link rel="icon" href="/assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+  <meta property="og:url" content="https://getsteadfeed.com/guides/massachusetts-workforce-data-errors/">
+  <meta property="og:title" content="Massachusetts Workforce Data Report Errors and Fixes (Due Feb 1, 2027) — Steadfeed">
+  <meta property="og:description" content="Plain-English troubleshooting guide for the Massachusetts workforce data report: EEO-1 job categories, sex and race/ethnicity values, duplicates, Q4 snapshot period, and portal file type and file name rules.">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="https://getsteadfeed.com/assets/og-getsteadfeed.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/styles.css">
+  <link rel="stylesheet" href="/assets/magnets.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://getsteadfeed.com/#organization", "name": "Steadfeed", "url": "https://getsteadfeed.com/"}, {"@type": "Article", "headline": "Massachusetts workforce data report errors and how to fix them", "description": "Plain-English troubleshooting guide for the Massachusetts workforce data report: EEO-1 job categories, sex and race/ethnicity values, duplicates, Q4 snapshot period, and portal file type and file name rules.", "datePublished": "2026-12-28", "dateModified": "2026-12-28", "author": {"@id": "https://getsteadfeed.com/#organization"}, "publisher": {"@id": "https://getsteadfeed.com/#organization"}, "mainEntityOfPage": "https://getsteadfeed.com/guides/massachusetts-workforce-data-errors/", "inLanguage": "en"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://getsteadfeed.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://getsteadfeed.com/guides/"}, {"@type": "ListItem", "position": 3, "name": "Massachusetts workforce data report errors and how to fix them", "item": "https://getsteadfeed.com/guides/massachusetts-workforce-data-errors/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "When is the Massachusetts workforce data report due?", "acceptedAnswer": {"@type": "Answer", "text": "The Massachusetts Workforce Data Report is due Monday, February 1, 2027."}}, {"@type": "Question", "name": "Can I upload a CSV or Excel file to the Massachusetts portal?", "acceptedAnswer": {"@type": "Answer", "text": "No. The portal accepts PDF, JPEG or PNG. Spreadsheet exports, Word files and HEIC photos cannot be uploaded."}}, {"@type": "Question", "name": "Which pay period is used for the Massachusetts workforce snapshot?", "acceptedAnswer": {"@type": "Answer", "text": "The EEO-1 snapshot is an employer-selected pay period in the fourth quarter (October 1 – December 31) of the reporting year, and includes only employees employed during that pay period."}}, {"@type": "Question", "name": "How should the Massachusetts upload file be named?", "acceptedAnswer": {"@type": "Answer", "text": "The Secretary of the Commonwealth requires the file name to clearly identify the legal name of the filing entity and the type of report."}}]}]}</script>
+  <script>document.documentElement.className="js"</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="/" aria-label="Steadfeed home"><img class="logo" src="/assets/getsteadfeed-logo-light.png" alt="getsteadfeed" width="210" height="42"></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg class="icon i-open" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg><svg class="icon i-close" aria-hidden="true" focusable="false"><use href="#i-x"/></svg></button>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+        <span class="nav-links"><a href="/pay-data/">Pay Data</a><a href="/autopilot/">Autopilot</a><a href="/templates/">Templates</a><a href="/guides/">Guides</a><a href="/pay-transparency/laws/">Laws by state</a></span>
+        <a class="btn btn-sm" href="/pay-data/">Try Pay Data free <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
+      </nav>
+    </div>
+  </header>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.4 3.2-5.5 6.5-5.5s5.9 2.1 6.5 5.5"/><path d="M16 4.7a3.5 3.5 0 010 6.6M18.5 14.9c1.8.7 2.9 2.3 3.3 4.6"/></symbol>
+<symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M8.5 7V5.5A1.5 1.5 0 0110 4h4a1.5 1.5 0 011.5 1.5V7M3 13h18"/></symbol>
+<symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></symbol>
+<symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 005.7 0l3-3a4 4 0 00-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 00-5.7 0l-3 3A4 4 0 0011 18.7l1-1"/></symbol>
+<symbol id="i-scan" viewBox="0 0 24 24"><path d="M4 8V6a2 2 0 012-2h2M16 4h2a2 2 0 012 2v2M20 16v2a2 2 0 01-2 2h-2M8 20H6a2 2 0 01-2-2v-2M7 12h10"/></symbol>
+<symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 9a6 6 0 1112 0c0 6 2.5 7.5 2.5 7.5h-17S6 15 6 9zM10 20a2 2 0 004 0"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6 7-11.5A7 7 0 005 9.5C5 15 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+<symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.7 3.9 5.7 3.9 9s-1.3 6.3-3.9 9c-2.6-2.7-3.9-5.7-3.9-9S9.4 5.7 12 3z"/></symbol>
+<symbol id="i-building" viewBox="0 0 24 24"><path d="M4 21V5a1 1 0 011-1h8a1 1 0 011 1v16M14 10h5a1 1 0 011 1v10M2 21h20M8 8h2M8 12h2M8 16h2"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol>
+<symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></symbol>
+<symbol id="i-webhook" viewBox="0 0 24 24"><path d="M12 9a3 3 0 100-6 3 3 0 000 6zM7.5 21a3 3 0 100-6 3 3 0 000 6zM16.5 21a3 3 0 100-6 3 3 0 000 6z"/><path d="M12 9l-3.8 6.2M9 18h6M12.8 9.7L16 15"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5.5c0 4.2-2.9 7.9-7 9.5-4.1-1.6-7-5.3-7-9.5V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-dollar" viewBox="0 0 24 24"><path d="M12 3v18M16.5 7.5C15.8 6.4 14.2 5.7 12 5.7c-2.5 0-4 1.1-4 2.7 0 4 8.5 1.9 8.5 6 0 1.7-1.7 2.9-4.5 2.9-2.2 0-4-.8-4.8-2.2"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V8a4 4 0 018 0v2.5"/></symbol>
+<symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 4l9 16H3z"/><path d="M12 10v4.5M12 17.6v.1"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/></symbol>
+<symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2.5"/><circle cx="9" cy="10" r="1.6"/><path d="M21 16l-5-5-8 8"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></symbol>
+<symbol id="i-gauge" viewBox="0 0 24 24"><path d="M4.5 17a8.5 8.5 0 1115 0"/><path d="M12 13l4-4"/><circle cx="12" cy="13" r="1.3"/></symbol>
+<symbol id="i-code" viewBox="0 0 24 24"><path d="M8.5 7L3.5 12l5 5M15.5 7l5 5-5 5"/></symbol>
+<symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8h3l1.6-2.5h6.8L17 8h3a1 1 0 011 1v9a1 1 0 01-1 1H4a1 1 0 01-1-1V9a1 1 0 011-1z"/><circle cx="12" cy="13.2" r="3.4"/></symbol>
+<symbol id="i-bot" viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="11" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01M9.5 16.2h5"/></symbol>
+<symbol id="i-access" viewBox="0 0 24 24"><circle cx="12" cy="4.8" r="1.8"/><path d="M5 8.5l7 1.5 7-1.5M12 10v4.5l-3 6M12 14.5l3 6"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.4-4.4"/></symbol>
+<symbol id="i-plug" viewBox="0 0 24 24"><path d="M9 3v5M15 3v5M6.5 8h11v3a5.5 5.5 0 01-11 0zM12 16.5V21"/></symbol>
+<symbol id="i-store" viewBox="0 0 24 24"><path d="M4 9.5L5.5 4h13L20 9.5"/><path d="M4 9.5a2.7 2.7 0 005.33 0 2.7 2.7 0 005.34 0 2.7 2.7 0 005.33 0"/><path d="M5.5 12.2V20h13v-7.8M10 20v-4.5h4V20"/></symbol>
+<symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3.5l1.9 5.1 5.1 1.9-5.1 1.9L12 17.5l-1.9-5.1L5 10.5l5.1-1.9z"/><path d="M18.5 16v4M16.5 18h4"/></symbol>
+</defs></svg>
+  <main id="main">
+    <section class="page-hero mg-hero"><div class="wrap">
+      <p class="pill"><span class="dot" aria-hidden="true"></span>Massachusetts troubleshooting guide</p>
+      <h1>Massachusetts workforce data report errors and how to fix them</h1>
+      <p class="sub">Massachusetts employers submit EEO-1 workforce data to the Secretary of the Commonwealth, due February 1, 2027. Here are the problems the Steadfeed Massachusetts checker flags, what causes them, and how to fix each one.</p>
+      <ul class="mg-toc" aria-label="On this page"><li><a href="#columns">Payroll columns the Massachusetts builder reads</a></li><li><a href="#errors">Common Massachusetts issues, causes and fixes</a></li><li><a href="#reports">Which reports to submit</a></li><li><a href="#check">Check your data for free</a></li><li><a href="#faq">FAQ</a></li></ul>
+    </div></section>
+
+    <section class="mg-sec" id="columns" aria-labelledby="columns-h"><div class="wrap">
+      <h2 id="columns-h">Payroll columns the Massachusetts builder reads</h2>
+      <div class="mg-cols">Employee ID,Job Title,EEO-1 Category,Sex,Race/Ethnicity,Establishment,Establishment Address,Establishment State,Primary Work State,Headquarters,Hire Date,Termination Date,Pay Period Start,Pay Period End</div>
+      <p style="margin-top:.8rem">Sex, race/ethnicity, and an EEO-1 job category or job title are required. Free template and sample: <a href="/templates/#massachusetts">Massachusetts workforce data template</a>.</p>
+    </div></section>
+    <section class="mg-sec" id="errors" aria-labelledby="errors-h"><div class="wrap">
+      <h2 id="errors-h">Common Massachusetts issues, causes and fixes</h2>
+<div class="guide-table-wrap"><table class="guide-table mg-table "><thead><tr><th>Check</th><th>Level</th><th>Message you may see</th><th>Usual cause</th><th>How to fix it</th></tr></thead><tbody>
+<tr><td>missing_column</td><td>Fail</td><td><code>Required column not found: Sex / Gender.</code> (also Race/Ethnicity, or EEO-1 Job Category or Job Title)</td><td>The payroll export lacks a column the matrix needs.</td><td>Add the column or rename it so it can be mapped.</td></tr>
+<tr><td>bad_job_category / missing_job_category</td><td>Fail</td><td>EEO-1 job category missing or not 1–10.</td><td>A blank category, or a value outside 1 to 10.</td><td>Assign one of the 10 EEO-1 job categories. The builder suggests a category from the job title for you to confirm.</td></tr>
+<tr><td>bad_sex / missing_sex</td><td>Fail</td><td><code>Sex value is not recognized.</code></td><td>A blank or unexpected sex value.</td><td>Correct the value (Male/Female) using your records.</td></tr>
+<tr><td>nonbinary_sex</td><td>Warning</td><td>The EEO-1 matrix has only male and female columns.</td><td>An employee recorded as non-binary.</td><td>This needs the employer’s own decision; the tool never assigns one. Decide using your records and EEO-1 instructions, or document the exclusion.</td></tr>
+<tr><td>bad_race / missing_race / race_conflict</td><td>Fail</td><td><code>Race/ethnicity value does not match the 7 EEO-1 categories.</code> or <code>Race says Hispanic or Latino but ethnicity says Not Hispanic or Latino.</code></td><td>Race values outside the 7 EEO-1 groups, or race and ethnicity answers that disagree.</td><td>Correct the value using your records.</td></tr>
+<tr><td>ethnicity_missing</td><td>Warning</td><td><code>Ethnicity (Hispanic or Latino?) is missing…</code></td><td>Race is given but the Hispanic-or-Latino answer is not.</td><td>Add the ethnicity answer from your records.</td></tr>
+<tr><td>duplicate_id</td><td>Fail</td><td>The same employee appears more than once.</td><td>Duplicate rows, or an employee listed at two establishments.</td><td>Each employee is counted once, at one establishment.</td></tr>
+<tr><td>terminated_before_snapshot</td><td>Warning</td><td><code>Employee terminated before the snapshot pay period.</code></td><td>Former employees left in the export.</td><td>Include only employees employed during the snapshot pay period.</td></tr>
+<tr><td>snapshot_outside_q4</td><td>Warning</td><td><code>Pay period is outside the fourth quarter (October 1 - December 31) snapshot window.</code></td><td>A snapshot period outside Q4.</td><td>Use an employer-selected pay period in Q4 of the reporting year.</td></tr>
+<tr><td>missing_id_column / missing_establishment_column / missing_state_column</td><td>Warning</td><td><code>No Employee ID column found…</code></td><td>Optional but useful columns are missing.</td><td>Add an employee ID, establishment and state column where you can.</td></tr>
+<tr><td>file_type</td><td>Fail</td><td><code>Spreadsheet exports (CSV, XLS, XLSX), Word files and HEIC photos cannot be uploaded.</code></td><td>The portal upload is a spreadsheet or Word file.</td><td>Save or print the EEO-1 report as a PDF, or export a clear JPEG/PNG.</td></tr>
+<tr><td>file name</td><td>Warning</td><td>The file name doesn’t clearly identify the filing entity and report type.</td><td>A generic name like report.pdf.</td><td>Rename it so it clearly identifies the legal name of the filing entity and the type of report.</td></tr>
+<tr><td>image_low_res / file_small / pdf_scanned</td><td>Warning</td><td>The image may be hard to read.</td><td>Low-resolution images or scans.</td><td>Use a higher-resolution export or a PDF. Mass.gov reported submissions that could not be processed because they were illegible.</td></tr>
+</tbody></table></div>
+    </div></section>
+    <section class="mg-sec" id="reports" aria-labelledby="reports-h"><div class="wrap">
+      <h2 id="reports-h">Which reports to submit</h2>
+      <p>Mass.gov says a multi-state employer files an EEO-1 report that covers all Massachusetts establishments, and may submit the consolidation report, headquarters report, establishment report, or a similar successor report. No Massachusetts-only report is required. For multi-establishment employers, check that the headquarters and establishment reports add up to the consolidated report.</p>
+      <p>Coverage depends on your Massachusetts headcount and on being subject to federal EEO-1 filing. The checker’s coverage note is informational, not a legal determination.</p>
+    </div></section>
+    <section class="mg-sec" id="check" aria-labelledby="check-h"><div class="wrap">
+      <h2 id="check-h">Check your data for free</h2>
+      <p>The <a href="/pay-data/massachusetts/preflight/">free Massachusetts Pre-Flight Checker</a> checks payroll rows, a finished EEO-1 matrix, and the upload file. The <a href="/pay-data/massachusetts/">Massachusetts Report Builder</a> builds the matrix and portal-ready PDF (Massachusetts Workforce Data Pass $149 early bird, or the Compliance Suite at $249 early bird).</p>
+    </div></section>
+
+    <section class="mg-sec" id="faq" aria-labelledby="faq-h">
+      <div class="wrap">
+        <h2 id="faq-h">Frequently asked questions</h2>
+        <div class="mg-faq">
+        <details><summary>When is the Massachusetts workforce data report due?</summary><div class="ans"><p>The Massachusetts Workforce Data Report is due Monday, February 1, 2027.</p></div></details>
+        <details><summary>Can I upload a CSV or Excel file to the Massachusetts portal?</summary><div class="ans"><p>No. The portal accepts PDF, JPEG or PNG. Spreadsheet exports, Word files and HEIC photos cannot be uploaded.</p></div></details>
+        <details><summary>Which pay period is used for the Massachusetts workforce snapshot?</summary><div class="ans"><p>The EEO-1 snapshot is an employer-selected pay period in the fourth quarter (October 1 – December 31) of the reporting year, and includes only employees employed during that pay period.</p></div></details>
+        <details><summary>How should the Massachusetts upload file be named?</summary><div class="ans"><p>The Secretary of the Commonwealth requires the file name to clearly identify the legal name of the filing entity and the type of report.</p></div></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="mg-sec"><div class="wrap">
+      <div class="cta-band mg-cta"><h2>Check your Massachusetts data for free.</h2><p>Free, no sign-up, and your file stays in your browser.</p><a class="btn btn-light btn-lg" href="/pay-data/massachusetts/preflight/">Start the free check</a><p class="fine">Potential issues for human review, not legal advice.</p></div>
+      <p class="mg-small" style="margin-top:1.2rem"><b>Related:</b> <a href="/templates/#massachusetts">Massachusetts template</a> · <a href="/guides/pay-data-filing-checklist/">Pay data filing checklist by jurisdiction</a> · <a href="/pay-transparency/laws/ma/">Massachusetts pay transparency law</a> · <a href="/guides/">All guides</a></p>
+      <p class="mg-small" style="margin-top:1.2rem">This guide is a formatting and checking aid, not legal advice. Messages quoted here are the ones shown by Steadfeed’s own checkers. Agency rules and templates change; confirm against the agency’s current instructions before filing.</p>
+    </div></section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="wordmark" href="/" aria-label="Steadfeed home"><img class="logo" src="/assets/getsteadfeed-logo-light.png" alt="getsteadfeed" width="210" height="42"></a>
+          <p>HR and pay compliance software. This site uses no cookies. We use Cloudflare Web Analytics, a cookie-free service that counts visits in aggregate without tracking individuals.</p>
+          <p>Email is the fastest way to reach us: <a href="mailto:hello@getsteadfeed.com">hello@getsteadfeed.com</a>. We reply within one business day.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer">
+        <a href="/pay-data/">Pay Data</a>
+        <a href="/autopilot/">Autopilot</a>
+        <a href="/pay-transparency/checker/">Free checker</a>
+        <a href="/pay-transparency/fixer/">Job Ad Fixer</a>
+        <a href="/pay-data/soc-lookup/">SOC code lookup</a>
+        <a href="/pay-transparency/laws/">Laws by state</a>
+        <a href="/guides/pay-transparent-job-ads/">Job ad guide</a>
+        <a href="/templates/">Free templates</a>
+        <a href="/guides/">Filing guides</a>
+        <a href="/consultants/">For consultants</a>
+        <a href="/#about">About</a>
+        <a href="/privacy.html">Privacy</a>
+        <a href="/other-tools/">Other tools</a>
+        <a href="mailto:hello@getsteadfeed.com">hello@getsteadfeed.com</a>
+      </nav>
+      </div>
+      <p class="footer-legal">Product and platform names are trademarks of their respective owners. Steadfeed is not affiliated with or endorsed by them. Tool results are informational and are not legal advice or compliance certificates. © 2026 Steadfeed.</p>
+    </div>
+  </footer>
+  <script src="/assets/site.js" defer></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a95febfa8f5742ebaacfa70bf321e671"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

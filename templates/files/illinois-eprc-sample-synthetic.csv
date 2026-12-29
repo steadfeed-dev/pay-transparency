@@ -1,0 +1,13 @@
+FirstName,LastName,SSN,Gender,Race,Ethnicity,Wages,HoursWorked,HireDate,TerminationDate,JobClassification,JobTitle,County,PaidHS,BaseHourlyRate,CBAYN
+Avery,Chen,0042,Female,Asian alone,Not Hispanic or Latino,118400,2080,3/15/2019,,Executive/Senior Level Official or Manager,Chief Operating Officer,Cook,S,0,N
+Jordan,Brooks,0188,Male,White alone,Not Hispanic or Latino,96500,2080,6/1/2018,,First/Mid-Level Official or Manager,Operations Manager,DuPage,S,0,N
+Morgan,Diaz,4912,Female,Hispanic or Latino of any race,Hispanic or Latino,72400,2080,1/10/2021,,Professional,Senior Accountant,Lake,S,0,N
+Riley,Patel,7731,Male,Asian alone,Not Hispanic or Latino,68900,2040,4/5/2020,,Professional,Software Developer,Kane,S,0,N
+Casey,Nguyen,0307,Non-Binary,Two or more races,Not Hispanic or Latino,54300,2080,8/22/2022,,Technician,Lab Technician,Will,H,26.10,N
+Taylor,Johnson,6650,Female,Black or African American alone,Not Hispanic or Latino,47800,1920,2/14/2023,,Sales Worker,Sales Associate,Sangamon,H,24.90,Y
+Quinn,Miller,1204,Male,White alone,Not Hispanic or Latino,41200,2080,9/6/2021,,Administrative Support Worker,Office Coordinator,McLean,H,19.80,N
+Skyler,Adams,0875,Female,Middle Eastern or North African,Not Hispanic or Latino,39600,1760,11/3/2023,6/30/2026,Service Worker,Customer Service Representative,Cook,H,22.50,N
+Rowan,Garcia,5521,Male,Hispanic or Latino of any race,Hispanic or Latino,58900,2080,5/19/2017,,Craft Worker (formerly Craft Worker (Skilled)),Maintenance Electrician,Peoria,H,28.30,Y
+Jamie,Wilson,3390,Female,Native Hawaiian or Other Pacific Islander Alone,Not Hispanic or Latino,44500,2080,7/8/2022,,Operative (formerly Operative (Semi-skilled)),Machine Operator,Winnebago,H,21.40,Y
+Drew,Thompson,9012,Male,American Indian or Alaskan Native alone,Not Hispanic or Latino,38700,2080,1/16/2024,,Laborer or Helper (formerly Laborer (Unskilled)),Warehouse Associate,Madison,H,18.60,N
+Reese,Clark,2468,Female,Some other race alone,Not Hispanic or Latino,61200,2080,10/2/2020,,First/Mid-Level Official or Manager,Shift Supervisor,St. Clair,S,0,N

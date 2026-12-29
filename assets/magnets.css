@@ -1,0 +1,45 @@
+/* Steadfeed templates, guides and consultants pages (shared page styles). */
+.mg-hero h1{max-width:24ch}
+.mg-hero .hero-actions{margin-top:1.6rem;display:flex;flex-wrap:wrap;gap:.8rem}
+.mg-toc{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.4rem 0 0;padding:0;list-style:none}
+.mg-toc a{display:inline-block;padding:.4rem .85rem;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:.9rem;font-weight:600;text-decoration:none;color:var(--ink)}
+.mg-toc a:hover{border-color:#cfc9ff;color:var(--accent-ink)}
+.mg-sec{padding:3.2rem 0;border-top:1px solid var(--line)}
+.mg-sec:first-of-type{border-top:0}
+.mg-sec h2{font-size:clamp(1.5rem,3vw,2rem);letter-spacing:-.02em;color:var(--ink);margin:0 0 .6rem}
+.mg-sec h3{font-size:1.12rem;color:var(--ink);margin:1.6rem 0 .4rem}
+.mg-sec p{max-width:74ch}
+.mg-lead{color:var(--muted);font-size:1.05rem}
+.mg-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.1rem;margin-top:1.4rem}
+.mg-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:1.4rem 1.4rem 1.3rem;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;gap:.55rem}
+.mg-card h3{margin:0;font-size:1.08rem}
+.mg-card p{margin:0;font-size:.95rem;color:var(--muted)}
+.mg-card .mg-actions{margin-top:auto;padding-top:.6rem;display:flex;flex-wrap:wrap;gap:.5rem}
+.mg-dl{display:inline-flex;align-items:center;gap:.4rem;padding:.5rem .9rem;border-radius:10px;background:var(--accent);color:#fff!important;font-weight:650;font-size:.9rem;text-decoration:none}
+.mg-dl:hover{background:var(--accent-2)}
+.mg-dl.alt{background:#fff;color:var(--accent-ink)!important;border:1px solid #cfc9ff}
+.mg-dl.alt:hover{background:#f1effe}
+.mg-tag{display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--accent-ink);background:#f1effe;border-radius:6px;padding:.15rem .45rem;align-self:flex-start}
+.mg-tag.warn{color:#8a4b00;background:#fff4e0}
+.mg-next{margin-top:1.4rem;padding:1rem 1.2rem;border-radius:14px;background:var(--bg-soft);border:1px solid var(--line);font-size:.96rem}
+.mg-next b{color:var(--ink)}
+.mg-cols{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.84rem;background:#0b1020;color:#dbe2ff;border-radius:12px;padding:.8rem 1rem;overflow-x:auto;white-space:pre-wrap;word-break:break-word;margin:.6rem 0 0}
+.mg-word{margin-top:1rem;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff;box-shadow:var(--shadow-sm)}
+.mg-word-h{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.7rem 1.1rem;background:var(--bg-soft);border-bottom:1px solid var(--line);font-weight:650;color:var(--ink)}
+.mg-word pre{margin:0;padding:1rem 1.1rem;white-space:pre-wrap;font-family:inherit;font-size:.96rem;line-height:1.55;color:#0d3b27}
+.mg-word .mg-why{margin:0;padding:.7rem 1.1rem;border-top:1px dashed var(--line);font-size:.9rem;color:var(--muted)}
+.mg-copy{border:1px solid #cfc9ff;background:#fff;color:var(--accent-ink);border-radius:8px;padding:.3rem .7rem;font-size:.84rem;font-weight:650;cursor:pointer}
+.mg-copy:hover{background:#f1effe}
+.mg-steps{counter-reset:s;list-style:none;padding:0;margin:1.2rem 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem}
+.mg-steps li{counter-increment:s;background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.2rem 1.2rem 1.1rem;box-shadow:var(--shadow-sm)}
+.mg-steps li::before{content:counter(s);display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--accent);color:#fff;font-weight:700;margin-bottom:.6rem}
+.mg-steps h3{margin:.1rem 0 .3rem;font-size:1.02rem}
+.mg-steps p{margin:0;font-size:.94rem;color:var(--muted)}
+.mg-faq{margin-top:1.2rem;display:grid;gap:.7rem;max-width:860px}
+.mg-faq details{background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow-sm)}
+.mg-faq summary{cursor:pointer;padding:1rem 1.2rem;font-weight:650;color:var(--ink)}
+.mg-faq .ans{padding:0 1.2rem 1.1rem;color:var(--muted)}
+.mg-small{font-size:.88rem;color:var(--muted)}
+.mg-cta{margin:3rem 0 0}
+.guide .prose code,.mg-sec code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.88em;background:#f1effe;color:var(--accent-ink);padding:.05rem .35rem;border-radius:6px}
+.mg-table td code{white-space:nowrap}
