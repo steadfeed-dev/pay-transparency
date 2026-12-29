@@ -1,0 +1,34 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "Steadfeed",
+    "identifier": "https://getsteadfeed.com",
+    "documentationUrl": "https://getsteadfeed.com/other-tools/"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:getsteadfeed.com:mcp:pay-transparency",
+      "displayName": "Pay Transparency MCP Server",
+      "description": "Check job ads for pay-transparency issues, extract salary ranges, look up US and Canada pay laws.",
+      "type": "application/mcp-server-card+json",
+      "url": "https://getsteadfeed.com/mcp/pay-transparency/server-card.json",
+      "version": "0.1.0"
+    },
+    {
+      "identifier": "urn:air:getsteadfeed.com:mcp:site-audit",
+      "displayName": "Site Audit MCP Server",
+      "description": "Website audits for AI agents: one-call AI visibility report, schema, WCAG, PageSpeed, AI crawlers.",
+      "type": "application/mcp-server-card+json",
+      "url": "https://getsteadfeed.com/mcp/site-audit/server-card.json",
+      "version": "0.3.0"
+    },
+    {
+      "identifier": "urn:air:getsteadfeed.com:mcp:ai-visibility",
+      "displayName": "AI Visibility MCP Server",
+      "description": "One-call AI visibility report: can ChatGPT, Claude and Perplexity reach and understand your site?",
+      "type": "application/mcp-server-card+json",
+      "url": "https://getsteadfeed.com/mcp/ai-visibility/server-card.json",
+      "version": "0.3.0"
+    }
+  ]
+}

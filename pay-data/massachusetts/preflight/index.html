@@ -21,7 +21,7 @@
   <link rel="stylesheet" href="/assets/styles.css">
   <link rel="stylesheet" href="../../css/app.css">
   <link rel="stylesheet" href="../ma-app.css">
-  <link rel="stylesheet" href="preflight.css">
+  <link rel="stylesheet" href="preflight.css?v=20261228">
   <script>document.documentElement.className="js"</script>
 </head>
 <body>
@@ -97,6 +97,33 @@
 
     <div id="pfResultsWrap" hidden>
       <div class="pf-verdict" id="pfVerdict"></div>
+      <aside class="pf-next" id="pfNext" aria-label="Next step after the check">
+        <p class="pf-next-kicker">Next step</p>
+        <h2>This free check finds the problems. The Report Builder builds the report Massachusetts accepts.</h2>
+        <div class="pf-compare">
+          <div>
+            <h3>Free Pre-Flight Checker (this page)</h3>
+            <ul>
+              <li>Checks your payroll or HRIS export, or the file you plan to upload</li>
+              <li>Lists rows that cannot be placed, coverage questions and file-name or file-type problems</li>
+              <li>Shows a matrix preview, but does not create the upload file</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Massachusetts Workforce Data Report Builder (paid)</h3>
+            <ul>
+              <li>Maps your payroll columns and helps you confirm the 10 EEO-1 job categories</li>
+              <li>Builds the EEO-1 matrix for each report type</li>
+              <li>Creates the portal-ready PDF with a compliant file name, Excel/CSV working copies and a submission checklist</li>
+            </ul>
+          </div>
+        </div>
+        <p class="small">Try the builder free with the sample Massachusetts dataset or your own payroll before buying. Massachusetts Workforce Data Pass $149 early bird, or the Steadfeed Compliance Suite (CA + IL + MA + EU) $249 early bird. Due Monday, February 1, 2027.</p>
+        <div class="cta-actions">
+          <a class="cta-btn" href="../index.html">Try the Massachusetts Report Builder free</a>
+          <a class="cta-btn secondary" href="../index.html#pricing">See pricing and buy</a>
+        </div>
+      </aside>
       <div class="alert-box" id="pfCoverage"></div>
       <div class="pf-cat-grid" id="pfCatGrid"></div>
 
@@ -176,9 +203,20 @@
   <section class="cta-band" id="cta">
     <h2>Need to build the EEO-1 matrix from payroll?</h2>
     <p>The EEOC never opened its 2025 EEO-1 collection, so many employers have no freshly prepared EEO-1 to copy. The <strong>Massachusetts Workforce Data Report Builder</strong> maps your payroll columns, helps you confirm job categories, builds the EEO-1 matrix for each report type (Single-Establishment, Headquarters, Establishment-Level, Consolidated and a Massachusetts-establishments view), and creates a <strong>portal-ready PDF with a compliant file name</strong>, plus Excel/CSV working copies and a Mass.gov portal submission checklist — all in your browser.</p>
+    <div class="pf-compare">
+      <div>
+        <h3>Free check</h3>
+        <p>Tells you whether your payroll data or upload file has problems before the February 1, 2027 deadline.</p>
+      </div>
+      <div>
+        <h3>Paid builder</h3>
+        <p>Builds the EEO-1 matrix from payroll and produces the portal-ready PDF with a compliant file name. Free to try; a license unlocks the exports.</p>
+      </div>
+    </div>
     <div class="cta-actions">
-      <a class="cta-btn" href="../index.html">Open the Massachusetts Report Builder ($149 early bird)</a>
-      <a class="hero-link" href="../index.html#pricing">See the Steadfeed Compliance Suite (CA + IL + MA + EU — $249 early bird) →</a>
+      <a class="cta-btn" href="../index.html">Try the Massachusetts Report Builder free</a>
+      <a class="cta-btn secondary" href="../index.html#pricing">Massachusetts Pass $149 early bird · pricing</a>
+      <a class="hero-link" href="../index.html#pricing">Steadfeed Compliance Suite (CA + IL + MA + EU) $249 early bird →</a>
     </div>
     <p class="muted small pf-privacy-note"><strong>100% browser-based, zero-upload privacy.</strong> Your payroll data never leaves your computer.</p>
   </section>

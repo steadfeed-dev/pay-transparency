@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "io.github.steadfeed-dev/steadfeed-pay-transparency-mcp",
+  "title": "Pay Transparency MCP Server",
+  "description": "Check job ads for pay-transparency issues, extract salary ranges, look up US and Canada pay laws.",
+  "version": "0.1.0",
+  "websiteUrl": "https://apify.com/steadfeed/pay-transparency-mcp",
+  "repository": {
+    "url": "https://github.com/steadfeed-dev/steadfeed-pay-transparency-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://steadfeed--pay-transparency-mcp.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <your Apify API token>",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

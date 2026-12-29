@@ -25,7 +25,7 @@
   <link rel="stylesheet" href="/assets/styles.css">
   <link rel="stylesheet" href="../../css/app.css">
   <link rel="stylesheet" href="../il-app.css">
-  <link rel="stylesheet" href="preflight.css">
+  <link rel="stylesheet" href="preflight.css?v=20261228">
   <script>document.documentElement.className="js"</script>
 </head>
 <body>
@@ -88,6 +88,33 @@
 
   <div id="pfResultsWrap" hidden>
     <div class="pf-verdict" id="pfVerdict"></div>
+    <aside class="pf-next" id="pfNext" aria-label="Next step after the check">
+      <p class="pf-next-kicker">Next step</p>
+      <h2>This free check finds the problems. The Report Builder fixes them and builds the file.</h2>
+      <div class="pf-compare">
+        <div>
+          <h3>Free Pre-Flight Checker (this page)</h3>
+          <ul>
+            <li>Checks an Illinois EPRC file you already have</li>
+            <li>Lists every row and column the IDOL portal would reject, with a plain-English fix</li>
+            <li>Does not change your file or create a new one</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Illinois EPRC Report Builder (paid)</h3>
+          <ul>
+            <li>Starts from your payroll export, or an existing IDOL file</li>
+            <li>Fixes leading-zero SSNs, stray spaces, wage rounding, counties and job-title conflicts</li>
+            <li>Builds the 16-column IDOL upload CSV, an Excel audit workbook and the 6-point Compliance Statement prep sheet</li>
+          </ul>
+        </div>
+      </div>
+      <p class="small">Try the builder free with the sample Illinois dataset, or with your own payroll: every cleaned row, the demographic check and the prep sheet are free to review. A license unlocks the final IDOL CSV and workbook download. Illinois EPRC Pass $149 early bird, or the Steadfeed Compliance Suite (CA + IL + MA + EU) $249 early bird.</p>
+      <div class="cta-actions">
+        <a class="cta-btn" href="../index.html">Try the Illinois EPRC Report Builder free</a>
+        <a class="cta-btn secondary" href="../index.html#pricing">See pricing and buy</a>
+      </div>
+    </aside>
     <div class="pf-cat-grid" id="pfCatGrid"></div>
 
     <h3>Row-by-Row Rejection Blockers &amp; Fixes</h3>
@@ -111,10 +138,21 @@
 
   <section class="cta-band" id="cta">
     <h2>Don’t want to fix these rows by hand in Notepad and Excel?</h2>
-    <p>You don’t need to spend a fortune to stay compliant — we’ve got your back. The <strong>Illinois EPRC Report Builder</strong> automatically preserves leading-zero SSNs, scrubs stray spaces, rounds W-2 Box 5 wages to the nearest $100, validates all 102 Illinois counties, enforces one-title-one-category mapping, and builds your 6-point Compliance Statement prep sheet right in your browser.</p>
+    <p>The free checker tells you what IDOL would reject. The <strong>Illinois EPRC Report Builder</strong> does the cleanup and builds the upload file: it preserves leading-zero SSNs, scrubs stray spaces, rounds W-2 Box 5 wages to the nearest $100, validates all 102 Illinois counties, enforces one-title-one-category mapping, and prepares your 6-point Compliance Statement prep sheet, right in your browser.</p>
+    <div class="pf-compare">
+      <div>
+        <h3>Free check</h3>
+        <p>Finds and explains every rejection blocker in a file you already have.</p>
+      </div>
+      <div>
+        <h3>Paid builder</h3>
+        <p>Cleans your payroll export and produces the 16-column IDOL CSV, audit workbook and prep sheet. Free to try; a license unlocks the downloads.</p>
+      </div>
+    </div>
     <div class="cta-actions">
-      <a class="cta-btn" href="../index.html">Open Illinois EPRC Report Builder ($149 early bird)</a>
-      <a class="hero-link" href="../index.html#pricing">See Steadfeed Compliance Suite (CA + IL + EU — $249 early bird) →</a>
+      <a class="cta-btn" href="../index.html">Try the Illinois EPRC Report Builder free</a>
+      <a class="cta-btn secondary" href="../index.html#pricing">Illinois Pass $149 early bird · pricing</a>
+      <a class="hero-link" href="../index.html#pricing">Steadfeed Compliance Suite (CA + IL + MA + EU) $249 early bird →</a>
     </div>
     <p class="muted small pf-privacy-note"><strong>100% browser-based, zero-upload privacy.</strong> Names and last-4 SSNs stay on your device.</p>
   </section>

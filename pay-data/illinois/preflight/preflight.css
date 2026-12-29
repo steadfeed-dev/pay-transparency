@@ -98,3 +98,28 @@
 
 .pdr-app .pf-controls { margin: 0; }
 .pdr-app .pf-privacy-note { margin-top: 10px; }
+
+/* Free-to-paid handoff (Dec 28, 2026): the site-wide .cta-band rules center the text,
+   cap the heading at 20ch and tint paragraphs pale; reset them inside the tool. */
+.pdr-app .cta-band { text-align: left; }
+.pdr-app .cta-band h2 { max-width: none; margin-left: 0; margin-right: 0; text-align: left; }
+.pdr-app .cta-band p { max-width: 78ch; margin-left: 0; margin-right: 0; color: #1e293b; text-align: left; }
+.pdr-app .cta-band p.pf-privacy-note { color: #475569; }
+.pdr-app .pf-next {
+  margin: 14px 0 18px;
+  padding: 18px 22px;
+  background: #fff;
+  border: 2px solid var(--pdr-brand);
+  border-radius: 12px;
+}
+.pdr-app .pf-next-kicker { margin: 0 0 4px; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--pdr-brand); }
+.pdr-app .pf-next h2 { margin: 0 0 10px; font-size: 1.2rem; max-width: none; color: #0f172a; }
+.pdr-app .pf-compare { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 12px 0; }
+.pdr-app .pf-compare > div { background: #f8fafc; border: 1px solid var(--pdr-line); border-radius: 10px; padding: 12px 14px; }
+.pdr-app .pf-compare > div:last-child { background: #f1f8f6; border-color: #cfe7e1; }
+.pdr-app .pf-compare h3 { margin: 0 0 6px; font-size: 1rem; color: #0f172a; }
+.pdr-app .pf-compare ul { margin: 0; padding-left: 18px; }
+.pdr-app .pf-compare li { margin: 3px 0; }
+.pdr-app .pf-compare p { margin: 0; max-width: none; }
+.pdr-app a.cta-btn.secondary { background: #fff; color: var(--pdr-brand); border: 1px solid var(--pdr-brand); }
+@media (max-width: 720px) { .pdr-app .pf-compare { grid-template-columns: 1fr; } }
