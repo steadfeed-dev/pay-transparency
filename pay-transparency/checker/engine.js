@@ -11,7 +11,8 @@ export const CHECKER_REVIEWED_ON = '2026-11-15';
 
 // ---- Checker-only rule updates (re-verified 2026-11-15; to be folded back into the actor source) ----
 // Virginia: effective date and all-employer scope confirmed by the Virginia DOLI notice and Code s.40.1-28.7:12.
-if (RULES['US-VA']) RULES['US-VA'].ruleCaveat = 'The statute does not say whether postings for remote roles outside Virginia are covered; verify.';
+// The Virginia caveat now lives in lib/rules.js, based on the Virginia DOLI fact sheet updated 2026-11-16.
+if (RULES['US-VA']) RULES['US-VA'].ruleCaveat += ' ' + RULES['US-VA'].remoteNote;
 // Westchester County: the county Human Rights Law covers employers with 4 or more employees (county law and 2022 summaries).
 if (RULES['US-NY-WES']) Object.assign(RULES['US-NY-WES'], { min: 4, employerCoverage: '4 or more employees (the county government is excluded)', remoteNote: 'Covers jobs performed in whole or in part in Westchester County, including remotely (summaries of the 2022 amendment).' });
 // Ithaca, NY (City Code s.215-3(F)), in force since 2022-09-01. New York State law also covers Ithaca.

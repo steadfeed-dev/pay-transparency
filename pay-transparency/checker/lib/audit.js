@@ -128,6 +128,11 @@ export function auditPosting(row, opts) {
         if (rule.benefits && sig.mentionsBenefits === false) {
             findings.push(finding(rule, basis, 'missing_benefits', basis === 'remote_exposure' ? 'low' : 'medium', 'No benefits or other-compensation wording was detected in the posting text, which this law also asks for. The check is keyword-based; confirm on the live posting.'));
         }
+        if (rule.locationSpecificPay && basis === 'listed_location') {
+            const distinct = [...new Set((row.locations ?? []).map((x) => String(x).trim().toLowerCase()).filter(Boolean))];
+            if (distinct.length > 1) findings.push(finding(rule, basis, 'location_specific_pay', 'low',
+                'This posting lists multiple locations. Give the wage, salary or pay range for each location; if the pay is the same everywhere, state that it applies to all listed locations.'));
+        }
         if (rule.closeDate && sig.mentionsApplicationClose === false) {
             findings.push(finding(rule, basis, 'missing_application_close', basis === 'remote_exposure' ? 'low' : 'medium', 'No application close date or window was detected; Colorado asks for the date applications are expected to close. The check is keyword-based; confirm on the live posting.'));
         }

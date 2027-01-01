@@ -255,6 +255,9 @@ export function fixJobAd(input = {}) {
         block.push('Benefits: [ADD BENEFITS, e.g. medical insurance, 401(k), paid time off]');
         out.needsInput.push({ field: 'benefits', blocking: true, question: 'Which benefits come with this job? (Choose “none” if there are none.)', why: `${names(benLaws)} ${v(benLaws,'asks','ask')} for a general description of benefits. ${found.benefitsVague.length ? 'Phrases like “great benefits” don’t say what they are.' : 'Your ad doesn’t list any.'}`, laws: refs(benLaws) });
     }
+    if (laws.some(({ rule, basis }) => rule.code === 'US-VA' && basis === 'listed_location') && new Set(result.locations.map((x) => String(x).trim().toLowerCase())).size > 1) {
+        out.notes.push({ title: 'Virginia: pay for each location', body: 'For a job in several locations, give the pay or pay range for each location. If the pay is the same everywhere, say so and name the locations, for example “$60,000 annual salary at all locations including Richmond and Norfolk.”', laws: refs(['US-VA']) });
+    }
     const dc = has('healthcareBeforeInterview');
     if (dc.length) out.notes.push({ title: 'D.C.: healthcare benefits before the first interview', body: 'D.C. also asks you to tell applicants whether healthcare benefits come with the job before the first interview. Listing them in the ad is an easy way to do that.', laws: refs(dc) });
 
